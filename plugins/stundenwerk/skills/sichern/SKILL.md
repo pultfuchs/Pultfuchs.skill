@@ -11,7 +11,7 @@ Erstelle eine Sicherung des Schulordners. Ziel: $ARGUMENTS (ohne Angabe: `Backup
 
 Vorgehen:
 1. Schulordner finden (der Ordner mit `_Schule/`, aktuell oder übergeordnet).
-2. ZIP-Datei erstellen: `Schule_JJJJ-MM-TT_HHMM.zip`
+2. ZIP-Archiv erstellen, Name: Schule_JJJJ-MM-TT_HHMM
    - mit den Bordmitteln des Betriebssystems
    - **Ausschließen:** den Backup-Ordner selbst, versteckte Systemordner, Ordner `Schuelerdaten/`, `Noten/`, Dateien `*Notenliste*`, `Foerderplan*`
 3. Größe und Anzahl der Dateien melden.

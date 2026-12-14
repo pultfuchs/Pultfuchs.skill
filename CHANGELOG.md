@@ -2,6 +2,9 @@
 
 Neueste Version oben. Bei jeder Änderung an den Befehlen: Version in `plugins/stundenwerk/.claude-plugin/plugin.json` erhöhen, hier eintragen **und** den Abschnitt in `plugins/stundenwerk/skills/neuigkeiten/SKILL.md` aktualisieren.
 
+## 1.3.3 – 2026-12-14
+- Weitere Anpassung an die Richtlinien des Claude-Verzeichnisses: keine Lizenzdatei mit Webadressen mehr im Plugin-Ordner (Lizenz steht in `plugin.json` und im Repo), Verzeichnis-Links zeigen auf Abschnitte der README statt auf Dateien.
+
 ## 1.3.2 – 2026-12-14
 - Anpassung an die Richtlinien des Claude-Verzeichnisses: Der Plugin-Ordner enthält keine Installationsschritte, Shell-Befehle, Webadressen, E-Mail-Adressen oder Namen von Agenten- und Einstellungsdateien mehr. Installation und Links stehen weiter in der README des Repos.
 - Profile heißen jetzt `Schulprofil.md`, `Fachprofil.md` und `Klassenprofil.md`; `/stundenwerk:neue-klasse` legt sie so an. Bestehende Profile aus der Ordnervorlage funktionieren weiter.

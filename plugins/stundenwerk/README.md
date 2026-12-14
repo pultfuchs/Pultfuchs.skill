@@ -31,8 +31,8 @@ Alle Befehle folgen denselben Regeln. Stundenwerk erfindet keine Studien, Zahlen
 
 ## Einrichtung
 
-Die ausführliche Anleitung und die Ordnervorlage für den Schulordner stehen im Repository des Projekts (Link „Repository“ im Verzeichniseintrag).
+Die ausführliche Anleitung und die Ordnervorlage für den Schulordner stehen im Repository des Projekts (siehe „Repository“ im Verzeichniseintrag).
 
 ## Lizenz
 
-Die Inhalte stehen unter CC BY-NC-SA 4.0 und sind für Lehrkräfte kostenlos. Kommerzielle Nutzung ist nur mit Lizenz erlaubt; Kontakt über den Support-Link im Verzeichniseintrag. Der Name „Stundenwerk“ und das Logo gehören nicht zur freien Lizenz. © 2026 Nedim Boztepe.
+Die Inhalte stehen unter CC BY-NC-SA 4.0 und sind für Lehrkräfte kostenlos. Kommerzielle Nutzung ist nur mit Lizenz erlaubt; Kontakt über „Support“ im Verzeichniseintrag. Der Name „Stundenwerk“ und das Logo gehören nicht zur freien Lizenz. © 2026 Nedim Boztepe.

@@ -8,7 +8,11 @@ description: Zeigt, was in der aktuellen Version der Schul-Befehle neu ist und o
 Zeige der Lehrkraft in einfacher Sprache, was neu ist. Nutze genau die Angaben unten, erfinde nichts dazu.
 Danach: Wenn unter „Zu tun“ etwas steht, biete an, es direkt zu erledigen.
 
-## Aktuelle Version: 1.3.2 (14.12.2026)
+## Aktuelle Version: 1.3.3 (14.12.2026)
+
+Kleine technische Anpassungen für das Claude-Verzeichnis. Für dich ändert sich nichts.
+
+## Version 1.3.2 (14.12.2026)
 
 **Geändert**
 - Neue Klassen bekommen ihr Profil jetzt in der Datei `Klassenprofil.md`, neue Fächer in `Fachprofil.md`. Deine bisherigen Profile funktionieren weiter, du musst nichts ändern.
