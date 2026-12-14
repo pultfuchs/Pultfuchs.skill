@@ -13,6 +13,7 @@ Damit die Vorbereitung am Schreibtisch schneller geht.</p>
 <p align="center">
   <img alt="Version 1.3.4" src="https://img.shields.io/badge/version-1.3.4-2F4A3A">
   <img alt="Claude Code Plugin" src="https://img.shields.io/badge/Claude%20Code-Plugin-F2C14E">
+  <img alt="Im Claude-Verzeichnis" src="https://img.shields.io/badge/Claude--Verzeichnis-gelistet-F2C14E">
   <img alt="16 Bundesländer" src="https://img.shields.io/badge/Bundesl%C3%A4nder-16-2F4A3A">
   <img alt="25 Befehle" src="https://img.shields.io/badge/Befehle-25-2F4A3A">
   <img alt="Datenschutz eingebaut" src="https://img.shields.io/badge/Datenschutz-eingebaut-2F4A3A">
@@ -32,6 +33,7 @@ Stundenwerk ist ein Plugin für Claude Code. Es liest deine Fächer, Klassen, St
 1. [So funktioniert Stundenwerk](#1-so-funktioniert-stundenwerk)
    - [Qualitätsregeln](#1a-qualitätsregeln)
 2. [Einrichtung in 15 Minuten](#2-einrichtung-in-15-minuten)
+   - [Aus dem Claude-Verzeichnis (am einfachsten)](#aus-dem-claude-verzeichnis-am-einfachsten)
    - [In der Claude-Desktop-App, ohne Konsole](#einrichtung-in-der-claude-desktop-app-ohne-konsole)
    - [Mit dem Terminal und der Ordnervorlage](#einrichtung-mit-dem-terminal-und-der-ordnervorlage)
 3. [Updates und Neuigkeiten](#3-updates-und-neuigkeiten)
@@ -118,9 +120,28 @@ Lieber Annahmen statt Rückfragen? Schreib „mach einfach“. Stundenwerk triff
 
 ## 2. Einrichtung in 15 Minuten
 
-Programmierkenntnisse brauchst du nicht. Es gibt zwei Wege: Die Claude-Desktop-App kommt ganz ohne Konsole aus und eignet sich auch, wenn du schon einen eigenen Schulordner hast. Der Weg über das Terminal bringt zusätzlich die fertige Ordnervorlage und die Datenschutz-Sperren mit.
+Programmierkenntnisse brauchst du nicht. Am einfachsten installierst du Stundenwerk direkt aus dem offiziellen Claude-Verzeichnis. Der Weg über das Terminal bringt zusätzlich die fertige Ordnervorlage und die Datenschutz-Sperren mit.
+
+### Aus dem Claude-Verzeichnis (am einfachsten)
+
+Stundenwerk ist im offiziellen Claude-Verzeichnis gelistet, für Claude Code, Cowork und die Claude-Apps. Du brauchst ein bezahltes Claude-Abo, z. B. Pro.
+
+In der Claude-Desktop-App:
+1. Oben auf **Code** klicken und als Umgebung **Local** wählen.
+2. Deinen Schulordner auswählen, z. B. `Dokumente/Schule`.
+3. Auf das **+** neben dem Eingabefeld klicken, dann **Plugins → Browse plugins**.
+4. Nach **Stundenwerk** suchen und installieren. Bei der Frage nach dem Umfang „für dich“ wählen, dann gilt Stundenwerk in allen Ordnern.
+5. Testen: `/stund` tippen. Erscheinen die Stundenwerk-Befehle, ist das Plugin eingerichtet.
+
+Im Terminal geht es genauso: `claude` starten, `/plugin` tippen, im Reiter **Discover** nach Stundenwerk suchen und installieren.
+
+Danach weiter wie im nächsten Abschnitt ab „Einmalig danach, im Schulordner“: Profil mit Bundesland anlegen, Klassen anlegen, loslegen.
+
+Unter Windows braucht der Code-Reiter einmalig Git für Windows (von git-scm.com, Standardeinstellungen, danach die App neu starten).
 
 ### Einrichtung in der Claude-Desktop-App, ohne Konsole
+
+Diesen Weg brauchst du nur, wenn Stundenwerk im Verzeichnis noch nicht angezeigt wird. Er installiert das Plugin direkt aus diesem Repository.
 
 Du brauchst die Claude-Desktop-App (claude.ai/download) und ein bezahltes Claude-Abo, z. B. Pro. Unter Windows braucht der Code-Reiter einmalig Git für Windows: von git-scm.com herunterladen, mit den Standardeinstellungen installieren, danach die App neu starten.
 
@@ -779,7 +800,8 @@ Die Aufteilung hat drei Gründe:
 
 ### B.2 Wo Stundenwerk veröffentlicht ist
 - GitHub: https://github.com/stundenwerk-skill/Stundenwerk.skill (öffentlich). Lehrkräfte brauchen kein GitHub-Konto, Updates laufen ohne Anmeldung. Das Repo enthält keine personenbezogenen Daten.
-- Claude-Verzeichnis: Das Plugin ist über das Entwicklerportal unter claude.ai/directory/manage eingereicht (Ordner `plugins/stundenwerk`, Branch `main`). Nach der Freigabe finden Lehrkräfte es direkt in Claude. Neue Commits auf `main` holt das Verzeichnis etwa alle 6 Stunden ab; mit der Claude GitHub App geht es schneller.
+- Claude-Verzeichnis: Das Plugin ist seit 14.12.2026 veröffentlicht (Version 1.3.4, verwaltet unter claude.ai/directory/manage, Ordner `plugins/stundenwerk`, Branch `main`). Lehrkräfte finden es direkt in Claude.
+- Richtlinien des Verzeichnisses: Im Plugin-Ordner dürfen keine Webadressen, E-Mail-Adressen, Installationsschritte, Shell-Befehle oder Namen von Agenten- und Einstellungsdateien stehen, auch keine Wörter wie „Link“, „Download“ oder „Portal“. Solche Angaben gehören in diese README. Neue Commits auf `main` holt das Verzeichnis etwa alle 6 Stunden ab; mit der Claude GitHub App geht es schneller.
 - Lehrkräfte bekommen den Link zur ZIP (`Code → Download ZIP`) und diese README.
 
 Wer eine eigene Kopie für seine Schule betreibt, trägt die eigene Repo-Adresse in `vorlage/einrichtung/marketplace-quelle.txt` ein und passt den `owner` in `.claude-plugin/marketplace.json` an. Veränderte Fassungen brauchen einen eigenen Namen (siehe `MARKE.md`). `scripts/github-einrichten.sh` setzt Beschreibung, Topics und Release eines solchen Repos.
