@@ -1,4 +1,4 @@
-# Roadmap Stundenwerk
+# Roadmap Pultfuchs
 
 Stand: 25. November 2026 · aktuelle Version: 1.3.4 (25 Befehle, 16 Länderprofile)
 
@@ -28,10 +28,10 @@ Korrigieren kostet Lehrkräfte die meiste Zeit. Diese Version soll dabei helfen 
 
 | Neuer Befehl | Wofür | Hinweis |
 |---|---|---|
-| `/stundenwerk:bewertungsraster` | Kriterienraster für offene Aufgaben, Projekte und Portfolios | mit Niveaustufen und Beispielformulierungen |
-| `/stundenwerk:korrektur` | anonymisierte Schülerlösung mit dem Erwartungshorizont abgleichen, Punktevorschlag mit Begründung | die Entscheidung trifft die Lehrkraft |
-| `/stundenwerk:notenschluessel` | Notenschlüssel aus Punkten nach Fachschafts- oder Landesvorgabe, auch im 15-Punkte-System | nutzt `_Schule/Notenschluessel-Fachschaften.md` |
-| `/stundenwerk:rueckmeldung` | schriftliche Rückmeldung zu einer Arbeit: Stärken und nächster Schritt | ergänzt `feedback` |
+| `/pultfuchs:bewertungsraster` | Kriterienraster für offene Aufgaben, Projekte und Portfolios | mit Niveaustufen und Beispielformulierungen |
+| `/pultfuchs:korrektur` | anonymisierte Schülerlösung mit dem Erwartungshorizont abgleichen, Punktevorschlag mit Begründung | die Entscheidung trifft die Lehrkraft |
+| `/pultfuchs:notenschluessel` | Notenschlüssel aus Punkten nach Fachschafts- oder Landesvorgabe, auch im 15-Punkte-System | nutzt `_Schule/Notenschluessel-Fachschaften.md` |
+| `/pultfuchs:rueckmeldung` | schriftliche Rückmeldung zu einer Arbeit: Stärken und nächster Schritt | ergänzt `feedback` |
 
 ## 1.5.0: Vielfalt und Sprache (März/April 2027)
 
@@ -39,10 +39,10 @@ Material, das auch Kinder mit wenig Deutschkenntnissen oder besonderem Förderbe
 
 | Neuer Befehl | Wofür | Hinweis |
 |---|---|---|
-| `/stundenwerk:sprachsensibel` | Texte und Aufgaben sprachsensibel aufbereiten (Wortspeicher, Satzanfänge, Scaffolding), auch für DaZ | |
-| `/stundenwerk:einfache-sprache` | Texte in einfache Sprache übertragen und Fachbegriffe erklären | der Fachinhalt bleibt gleich |
-| `/stundenwerk:nachteilsausgleich` | Möglichkeiten für Nachteilsausgleich nach Landesvorgabe zusammenstellen | nur mit Quelle, keine Einzelfallentscheidung |
-| `/stundenwerk:foerderplan-vorlage` | leere, landesübliche Struktur für Förderpläne | nur Vorlage, keine Schülerdaten |
+| `/pultfuchs:sprachsensibel` | Texte und Aufgaben sprachsensibel aufbereiten (Wortspeicher, Satzanfänge, Scaffolding), auch für DaZ | |
+| `/pultfuchs:einfache-sprache` | Texte in einfache Sprache übertragen und Fachbegriffe erklären | der Fachinhalt bleibt gleich |
+| `/pultfuchs:nachteilsausgleich` | Möglichkeiten für Nachteilsausgleich nach Landesvorgabe zusammenstellen | nur mit Quelle, keine Einzelfallentscheidung |
+| `/pultfuchs:foerderplan-vorlage` | leere, landesübliche Struktur für Förderpläne | nur Vorlage, keine Schülerdaten |
 
 ## 1.6.0: Das Schuljahr planen (Mai/Juni 2027)
 
@@ -50,20 +50,20 @@ Diese Version erscheint bewusst vor der Planung für das Schuljahr 2027/28.
 
 | Neuer Befehl | Wofür | Hinweis |
 |---|---|---|
-| `/stundenwerk:jahresplan` | Stoffverteilungsplan aus Lehrplan, Stundentafel, Ferien und Klassenarbeitsterminen | Ferientermine je Land aus amtlicher Quelle |
-| `/stundenwerk:fachkonferenz` | Tagesordnung, Beschlussvorlage und Protokoll für Fach- und Klassenkonferenzen | ergänzt `protokoll` |
-| `/stundenwerk:projekt` | Projektwoche oder fächerübergreifendes Projekt planen | |
-| `/stundenwerk:schuljahresende` | Checkliste und Texte zum Schuljahresende, etwa Übergaben | ohne Zeugnisnoten |
+| `/pultfuchs:jahresplan` | Stoffverteilungsplan aus Lehrplan, Stundentafel, Ferien und Klassenarbeitsterminen | Ferientermine je Land aus amtlicher Quelle |
+| `/pultfuchs:fachkonferenz` | Tagesordnung, Beschlussvorlage und Protokoll für Fach- und Klassenkonferenzen | ergänzt `protokoll` |
+| `/pultfuchs:projekt` | Projektwoche oder fächerübergreifendes Projekt planen | |
+| `/pultfuchs:schuljahresende` | Checkliste und Texte zum Schuljahresende, etwa Übergaben | ohne Zeugnisnoten |
 
 ## 1.7.0: Digitales Material und KI-Bildung (Herbst 2027)
 
 | Neuer Befehl | Wofür | Hinweis |
 |---|---|---|
-| `/stundenwerk:ki-unterricht` | Unterrichtsbausteine zu KI: wie sie funktioniert, wo sie irrt, Quellenkritik, Regeln der Schule | passend zu den KI-Vorgaben des Landes |
-| `/stundenwerk:quiz-export` | Quizfragen als Moodle-XML, CSV oder als Text für H5P | Dateien für die Lernplattform |
-| `/stundenwerk:medienkompetenz` | Bezug zum KMK-Kompetenzrahmen „Bildung in der digitalen Welt“ herstellen | |
+| `/pultfuchs:ki-unterricht` | Unterrichtsbausteine zu KI: wie sie funktioniert, wo sie irrt, Quellenkritik, Regeln der Schule | passend zu den KI-Vorgaben des Landes |
+| `/pultfuchs:quiz-export` | Quizfragen als Moodle-XML, CSV oder als Text für H5P | Dateien für die Lernplattform |
+| `/pultfuchs:medienkompetenz` | Bezug zum KMK-Kompetenzrahmen „Bildung in der digitalen Welt“ herstellen | |
 
-## 2.0.0: Stundenwerk auf anderen Plattformen (2028)
+## 2.0.0: Pultfuchs auf anderen Plattformen (2028)
 
 - [ ] Pakete für ChatGPT (Custom GPT), Gemini (Gems), Perplexity und weitere Plattformen, automatisch aus derselben Quelle erzeugt
 - [ ] Fach-Pakete mit vertieften Hinweisen für Mathematik, Deutsch, Englisch, Naturwissenschaften und Gesellschaftswissenschaften: Operatoren, typische Fehlvorstellungen, Aufgabenformate
@@ -74,7 +74,7 @@ Diese Version erscheint bewusst vor der Planung für das Schuljahr 2027/28.
 
 Hausaufgabenplan, Sitzplan-Ideen ohne Namen, Klassenfahrt mit Kostenplan, Lesetagebuch, Experimentieranleitungen mit Gefährdungsbeurteilung, ein Paket fürs Referendariat (Unterrichtsentwurf nach Seminarvorgaben), Präsentation für den Elternabend.
 
-## Was Stundenwerk nicht machen wird
+## Was Pultfuchs nicht machen wird
 
 - Zeugnisnoten berechnen oder Zeugnistexte mit Schülernamen schreiben; dagegen sprechen Datenschutz und rechtliche Verantwortung
 - automatisch bewerten, ohne dass die Lehrkraft das Ergebnis kontrolliert
@@ -82,4 +82,4 @@ Hausaufgabenplan, Sitzplan-Ideen ohne Namen, Klassenfahrt mit Kostenplan, Leseta
 
 ## Mitmachen
 
-Rückmeldungen, Fehler und Wünsche gehen über die [Issues](https://github.com/stundenwerk-skill/Stundenwerk.skill/issues) oder an stundenwerk.skill@gmail.com. Wie Beiträge funktionieren, steht in [CONTRIBUTING.md](CONTRIBUTING.md).
+Rückmeldungen, Fehler und Wünsche gehen über die [Issues](https://github.com/stundenwerk-skill/Stundenwerk.skill/issues) oder an pultfuchs.skill@gmail.com. Wie Beiträge funktionieren, steht in [CONTRIBUTING.md](CONTRIBUTING.md).

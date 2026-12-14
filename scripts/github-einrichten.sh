@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
-# Stundenwerk – GitHub-Repo für gute Auffindbarkeit einrichten.
+# Pultfuchs – GitHub-Repo für gute Auffindbarkeit einrichten.
 # Voraussetzung: gh ist installiert und angemeldet (gh auth login).
-# Aufruf im Repo-Ordner:  bash scripts/github-einrichten.sh NAME/stundenwerk "Urheber (Name oder Schule)"
+# Aufruf im Repo-Ordner:  bash scripts/github-einrichten.sh NAME/pultfuchs "Urheber (Name oder Schule)"
 set -euo pipefail
 
-REPO="${1:?Bitte Repo angeben, z. B.: bash scripts/github-einrichten.sh meine-schule/stundenwerk}"
+REPO="${1:?Bitte Repo angeben, z. B.: bash scripts/github-einrichten.sh meine-schule/pultfuchs}"
 
 AUTOR="${2:-}"
 
-DESCRIPTION="Stundenwerk – KI-Kollegium für Lehrkräfte: Claude-Code-Plugin für Unterrichtsplanung, Klassenarbeiten, Differenzierung, Korrektur und Elternbriefe. Länderprofile für alle 16 Bundesländer, Datenschutz eingebaut, automatische Updates."
+DESCRIPTION="Pultfuchs – KI-Kollegium für Lehrkräfte: Claude-Code-Plugin für Unterrichtsplanung, Klassenarbeiten, Differenzierung, Korrektur und Elternbriefe. Länderprofile für alle 16 Bundesländer, Datenschutz eingebaut, automatische Updates."
 
 TOPICS=(
   claude-code claude-code-plugin claude-plugin agent-skills claude-skills
@@ -31,7 +31,7 @@ for t in "${TOPICS[@]}"; do ARGS+=(--add-topic "$t"); done
 gh repo edit "$REPO" "${ARGS[@]}"
 
 echo "→ Repo-Adresse in den Dateien eintragen"
-sed -i.bak "s#DEIN-GITHUB-NAME/stundenwerk#$REPO#g" \
+sed -i.bak "s#DEIN-GITHUB-NAME/pultfuchs#$REPO#g" \
   vorlage/einrichtung/marketplace-quelle.txt \
   plugins/stundenwerk/.claude-plugin/plugin.json README.md
 rm -f vorlage/einrichtung/marketplace-quelle.txt.bak plugins/stundenwerk/.claude-plugin/plugin.json.bak README.md.bak
@@ -50,9 +50,9 @@ VERSION=$(python3 -c "import json;print(json.load(open('plugins/stundenwerk/.cla
 echo "→ Release v$VERSION anlegen (Notizen aus CHANGELOG.md)"
 NOTES=$(awk -v v="## $VERSION" '$0 ~ "^"v {f=1; next} /^## / && f {exit} f' CHANGELOG.md)
 if git rev-parse "v$VERSION" >/dev/null 2>&1; then
-  gh release create "v$VERSION" --repo "$REPO" --title "Stundenwerk $VERSION" --notes "$NOTES" --verify-tag || true
+  gh release create "v$VERSION" --repo "$REPO" --title "Pultfuchs $VERSION" --notes "$NOTES" --verify-tag || true
 else
-  echo "   Tag v$VERSION fehlt lokal – bitte zuerst: git tag -a v$VERSION -m 'Stundenwerk $VERSION' && git push --tags"
+  echo "   Tag v$VERSION fehlt lokal – bitte zuerst: git tag -a v$VERSION -m 'Pultfuchs $VERSION' && git push --tags"
 fi
 
 cat <<'HINWEIS'

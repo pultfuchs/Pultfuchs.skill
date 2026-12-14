@@ -1,6 +1,6 @@
-# Mitmachen bei Stundenwerk
+# Mitmachen bei Pultfuchs
 
-Danke, dass du Stundenwerk besser machen willst! Du brauchst dafür keine Programmierkenntnisse.
+Danke, dass du Pultfuchs besser machen willst! Du brauchst dafür keine Programmierkenntnisse.
 
 ## Am wertvollsten: Länderprofile verbessern
 In `plugins/stundenwerk/skills/unterricht/laender/` liegt für jedes Bundesland ein Profil. Angaben mit **„[prüfen]“** sind noch nicht sicher belegt.
@@ -20,4 +20,4 @@ Issue **„Neuer Befehl oder Verbesserung“**. Ein eigener Skill-Entwurf (SKILL
 Ablauf für neue Versionen: siehe README, Anhang B (Version erhöhen, CHANGELOG, `neuigkeiten`).
 
 ## Kontakt
-Fragen, Lizenzanfragen, Kooperationen: [stundenwerk.skill@gmail.com](mailto:stundenwerk.skill@gmail.com). Bitte keine personenbezogenen Daten von Schülerinnen und Schülern senden.
+Fragen, Lizenzanfragen, Kooperationen: [pultfuchs.skill@gmail.com](mailto:pultfuchs.skill@gmail.com). Bitte keine personenbezogenen Daten von Schülerinnen und Schülern senden.

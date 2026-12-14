@@ -1,17 +1,19 @@
-# Name und Logo von Stundenwerk
+# Name und Logo von Pultfuchs
 
-Die Inhalte von Stundenwerk sind offen lizenziert (siehe [`LIZENZ.md`](LIZENZ.md)). **Der Name „Stundenwerk“ für dieses Projekt, das Logo, die Wortmarke und das Vorschaubild sind davon ausgenommen.** Die Creative-Commons-Lizenz selbst stellt klar, dass Marken- und Patentrechte nicht mitlizenziert werden (CC BY-NC-SA 4.0, Abschnitt 2 b 2).
+Bis Version 1.3.4 hieß das Projekt „Stundenwerk“. Diesen Namen verwenden wir nicht mehr.
 
-Ziel: Lehrkräfte sollen sich darauf verlassen können, dass „Stundenwerk“ mit diesem Logo die gepflegte Originalfassung ist – mit aktuellen Länderprofilen und Qualitätsregeln.
+Die Inhalte von Pultfuchs sind offen lizenziert (siehe [`LIZENZ.md`](LIZENZ.md)). **Der Name „Pultfuchs“ für dieses Projekt, das Logo, die Wortmarke und das Vorschaubild sind davon ausgenommen.** Die Creative-Commons-Lizenz selbst stellt klar, dass Marken- und Patentrechte nicht mitlizenziert werden (CC BY-NC-SA 4.0, Abschnitt 2 b 2).
+
+Ziel: Lehrkräfte sollen sich darauf verlassen können, dass „Pultfuchs“ mit diesem Logo die gepflegte Originalfassung ist – mit aktuellen Länderprofilen und Qualitätsregeln.
 
 ## Erlaubt, ohne zu fragen
-- Stundenwerk **unverändert** weitergeben (z. B. die ZIP oder den Link zum Repo) und dabei Name und Logo zeigen
-- Über Stundenwerk berichten, es in Fortbildungen, Präsentationen, Artikeln oder Moodle-Kursen vorstellen und dafür Name und Logo verwenden
-- Bei eigenen, veränderten Fassungen sachlich auf die Herkunft hinweisen: „basiert auf Stundenwerk“
+- Pultfuchs **unverändert** weitergeben (z. B. die ZIP oder den Link zum Repo) und dabei Name und Logo zeigen
+- Über Pultfuchs berichten, es in Fortbildungen, Präsentationen, Artikeln oder Moodle-Kursen vorstellen und dafür Name und Logo verwenden
+- Bei eigenen, veränderten Fassungen sachlich auf die Herkunft hinweisen: „basiert auf Pultfuchs“
 
 ## Nicht erlaubt ohne Zustimmung
-- Veränderte Fassungen „Stundenwerk“ nennen oder mit dem Stundenwerk-Logo bzw. einem verwechselbar ähnlichen Logo versehen
-- Den Eindruck erwecken, eine Fassung, ein Produkt oder ein Angebot sei offiziell von Stundenwerk oder von den Verantwortlichen unterstützt
+- Veränderte Fassungen „Pultfuchs“ nennen oder mit dem Pultfuchs-Logo bzw. einem verwechselbar ähnlichen Logo versehen
+- Den Eindruck erwecken, eine Fassung, ein Produkt oder ein Angebot sei offiziell von Pultfuchs oder von den Verantwortlichen unterstützt
 - Name oder Logo für eigene kommerzielle Produkte oder Dienstleistungen verwenden (Ausnahme: im Rahmen einer kommerziellen Lizenz nach Absprache, siehe [`KOMMERZIELL.md`](KOMMERZIELL.md))
 
 ## Eigene Fassung erstellen?

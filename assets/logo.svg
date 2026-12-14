@@ -1,13 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Stundenwerk Logo"><g transform="translate(0 0) scale(1.0)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pultfuchs Logo">
   <rect width="512" height="512" rx="112" fill="#22412F"/>
-  <rect x="64" y="404" width="384" height="16" rx="8" fill="#335A43"/>
-  <g stroke="#F6F1E3" stroke-width="40" stroke-linecap="round" fill="none">
-    <path d="M378 196 A128 128 0 1 1 330 136"/>
-    <path d="M250 236 L250 160"/>
-    <path d="M250 236 L312 270"/>
-  </g>
-  <circle cx="250" cy="236" r="22" fill="#F2C14E"/>
-  <path d="M392 72 C396 100 404 108 432 112 C404 116 396 124 392 152 C388 124 380 116 352 112 C380 108 388 100 392 72 Z" fill="#F2C14E"/>
-  <circle cx="440" cy="176" r="11" fill="#F2C14E"/>
-  <rect x="300" y="384" width="104" height="24" rx="12" fill="#F6F1E3" transform="rotate(-6 352 396)"/>
-</g></svg>
+  <!-- Fuchskopf -->
+  <path d="M146 112 L222 178 Q256 166 290 178 L366 112 Q384 190 378 236 Q372 290 256 330 Q140 290 134 236 Q128 190 146 112 Z" fill="#F2C14E" stroke="#F2C14E" stroke-width="14" stroke-linejoin="round"/>
+  <!-- Innenohren -->
+  <path d="M166 146 L206 184 Q180 196 170 214 Q160 180 166 146 Z" fill="#C98F2A"/>
+  <path d="M346 146 L306 184 Q332 196 342 214 Q352 180 346 146 Z" fill="#C98F2A"/>
+  <!-- helle Wangen -->
+  <path d="M136 246 Q190 250 256 300 Q322 250 376 246 Q366 292 256 330 Q146 292 136 246 Z" fill="#F6F1E3"/>
+  <!-- Augen -->
+  <ellipse cx="210" cy="232" rx="17" ry="12" transform="rotate(-14 210 232)" fill="#22412F"/>
+  <circle cx="215" cy="228" r="4" fill="#F6F1E3"/>
+  <ellipse cx="302" cy="232" rx="17" ry="12" transform="rotate(14 302 232)" fill="#22412F"/>
+  <circle cx="307" cy="228" r="4" fill="#F6F1E3"/>
+  <!-- Nase -->
+  <path d="M238 300 Q256 294 274 300 Q268 316 256 320 Q244 316 238 300 Z" fill="#22412F"/>
+  <!-- Pult -->
+  <rect x="72" y="334" width="368" height="40" rx="20" fill="#F6F1E3"/>
+  <rect x="104" y="388" width="304" height="16" rx="8" fill="#335A43"/>
+  <!-- Pfoten -->
+  <ellipse cx="196" cy="336" rx="26" ry="15" fill="#F2C14E"/>
+  <ellipse cx="316" cy="336" rx="26" ry="15" fill="#F2C14E"/>
+  <!-- Funkeln -->
+  <path d="M414 58 C417 80 424 87 446 90 C424 93 417 100 414 122 C411 100 404 93 382 90 C404 87 411 80 414 58 Z" fill="#F2C14E"/>
+  <circle cx="452" cy="144" r="9" fill="#F2C14E"/>
+</svg>

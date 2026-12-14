@@ -1,11 +1,11 @@
 # Kommerzielle Lizenz und Kooperationen
 
-Stundenwerk ist für **Lehrkräfte kostenlos**. Für kommerzielle Nutzung ist eine **kostenpflichtige Lizenz** nötig; für Schulträger, Behörden und Landesinstitute gibt es **Kooperations- und Supportverträge**.
+Pultfuchs ist für **Lehrkräfte kostenlos**. Für kommerzielle Nutzung ist eine **kostenpflichtige Lizenz** nötig; für Schulträger, Behörden und Landesinstitute gibt es **Kooperations- und Supportverträge**.
 
 ## Wann brauche ich eine kommerzielle Lizenz?
-Wenn du Stundenwerk oder Teile davon **vorrangig mit geschäftlichem Interesse oder gegen Bezahlung** nutzt, zum Beispiel:
+Wenn du Pultfuchs oder Teile davon **vorrangig mit geschäftlichem Interesse oder gegen Bezahlung** nutzt, zum Beispiel:
 - Einbau in ein Produkt, eine App, eine Plattform oder einen KI-Dienst (Edtech, Verlage, Softwareanbieter)
-- kostenpflichtige Kurse, Fortbildungen oder Beratung, die auf Stundenwerk aufbauen
+- kostenpflichtige Kurse, Fortbildungen oder Beratung, die auf Pultfuchs aufbauen
 - Weiterverkauf oder Bündelung mit kostenpflichtigen Angeboten
 - Nutzung der Inhalte ohne die Pflichten aus CC BY-NC-SA (z. B. ohne Weitergabe unter gleichen Bedingungen)
 
@@ -22,6 +22,6 @@ Die nicht-kommerzielle Nutzung ist nach CC BY-NC-SA 4.0 erlaubt. Für den **Eins
 - Laufzeit, Umfang und Preis nach Vereinbarung
 
 ## Kontakt
-[stundenwerk.skill@gmail.com](mailto:stundenwerk.skill@gmail.com) – oder ein Issue „Lizenz-Anfrage“ im Repo (ohne vertrauliche Angaben).
+[pultfuchs.skill@gmail.com](mailto:pultfuchs.skill@gmail.com) – oder ein Issue „Lizenz-Anfrage“ im Repo (ohne vertrauliche Angaben).
 
 *Die Bedingungen werden im Einzelfall schriftlich vereinbart.*

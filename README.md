@@ -1,17 +1,17 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-wordmark-dark.svg">
-    <img src="assets/logo-wordmark.svg" alt="Stundenwerk, KI-Kollegium für Lehrkräfte" width="520">
+    <img src="assets/logo-wordmark.svg" alt="Pultfuchs, KI-Kollegium für Lehrkräfte" width="520">
   </picture>
 </p>
 
-<h1 align="center">Stundenwerk</h1>
+<h1 align="center">Pultfuchs</h1>
 
 <p align="center"><b>Dein KI-Kollegium für den Schulalltag, in allen 16 Bundesländern.</b><br>
 Damit die Vorbereitung am Schreibtisch schneller geht.</p>
 
 <p align="center">
-  <img alt="Version 1.3.4" src="https://img.shields.io/badge/version-1.3.4-2F4A3A">
+  <img alt="Version 2.0.0" src="https://img.shields.io/badge/version-2.0.0-2F4A3A">
   <img alt="Claude Code Plugin" src="https://img.shields.io/badge/Claude%20Code-Plugin-F2C14E">
   <img alt="Im Claude-Verzeichnis" src="https://img.shields.io/badge/Claude--Verzeichnis-gelistet-F2C14E">
   <img alt="16 Bundesländer" src="https://img.shields.io/badge/Bundesl%C3%A4nder-16-2F4A3A">
@@ -23,14 +23,16 @@ Damit die Vorbereitung am Schreibtisch schneller geht.</p>
 
 <p align="center"><i>KI für Lehrerinnen und Lehrer · Unterrichtsvorbereitung · Klassenarbeiten mit Erwartungshorizont · Differenzierung · Vertretungsstunden · Elternbriefe · Lehrplanbezug für alle Bundesländer</i></p>
 
-Stundenwerk ist ein Plugin für Claude Code. Es liest deine Fächer, Klassen, Stoffverteilungspläne und Schulvorgaben und erstellt daraus Klassenarbeiten, Unterrichtsstunden, differenziertes Material, Elternbriefe und mehr. Es gilt für alle Bundesländer, Schularten und Fächer. Programmieren musst du dafür nicht, und neue Versionen kommen automatisch.
+Pultfuchs ist ein Plugin für Claude Code. Es liest deine Fächer, Klassen, Stoffverteilungspläne und Schulvorgaben und erstellt daraus Klassenarbeiten, Unterrichtsstunden, differenziertes Material, Elternbriefe und mehr. Es gilt für alle Bundesländer, Schularten und Fächer. Programmieren musst du dafür nicht, und neue Versionen kommen automatisch.
+
+> **Früher „Stundenwerk“.** Seit Version 2.0.0 heißt das Plugin Pultfuchs, und die Befehle beginnen mit `/pultfuchs:` statt mit `/stundenwerk:`. Wer Stundenwerk schon installiert hat, bekommt den neuen Namen mit dem nächsten Update. Was du danach noch tun musst, steht in [Abschnitt 3](#3-updates-und-neuigkeiten).
 
 ---
 
 ## Inhalt
 
 0. [Was ist in diesem Paket?](#0-was-ist-in-diesem-paket)
-1. [So funktioniert Stundenwerk](#1-so-funktioniert-stundenwerk)
+1. [So funktioniert Pultfuchs](#1-so-funktioniert-pultfuchs)
    - [Qualitätsregeln](#1a-qualitätsregeln)
 2. [Einrichtung in 15 Minuten](#2-einrichtung-in-15-minuten)
    - [Aus dem Claude-Verzeichnis (am einfachsten)](#aus-dem-claude-verzeichnis-am-einfachsten)
@@ -59,7 +61,7 @@ Stundenwerk ist ein Plugin für Claude Code. Es liest deine Fächer, Klassen, St
 | Teil | Was es ist | Für wen |
 |---|---|---|
 | `vorlage/` | Dein künftiger Schulordner: Vorlagen für dich, deine Fächer und Klassen, Regeln, Datenschutz-Einstellungen und der Befehl `/einrichten` | Lehrkräfte; wird in `Schule` umbenannt |
-| `plugins/stundenwerk/` | Das Plugin mit 25 Befehlen (`/stundenwerk:stunde`, `/stundenwerk:klassenarbeit` …). `/einrichten` installiert es, danach aktualisiert es sich selbst | wird installiert, nicht bearbeitet |
+| `plugins/stundenwerk/` | Das Plugin mit 25 Befehlen (`/pultfuchs:stunde`, `/pultfuchs:klassenarbeit` …). `/einrichten` installiert es, danach aktualisiert es sich selbst | wird installiert, nicht bearbeitet |
 | `.claude-plugin/marketplace.json` | Katalog, über den Claude Code das Plugin findet und Updates holt | Verantwortliche |
 | `CHANGELOG.md` | alle Änderungen je Version | alle |
 | `ROADMAP.md` | geplante Versionen und Befehle | alle |
@@ -68,14 +70,14 @@ Stundenwerk ist ein Plugin für Claude Code. Es liest deine Fächer, Klassen, St
 
 ---
 
-## 1. So funktioniert Stundenwerk
+## 1. So funktioniert Pultfuchs
 
-Stundenwerk hat zwei Teile:
+Pultfuchs hat zwei Teile:
 
 | Teil | Wo | Wer ändert ihn |
 |---|---|---|
 | Dein Wissen: Schule, Fächer, Klassen, Logbuch, Stoffverteilung | Schulordner (`CLAUDE.md`-Dateien und deine Dateien) | du |
-| Die Befehle: wie eine Klassenarbeit, Stunde oder Vertretung entsteht | Plugin `stundenwerk` | Updates, automatisch |
+| Die Befehle: wie eine Klassenarbeit, Stunde oder Vertretung entsteht | Plugin `pultfuchs` | Updates, automatisch |
 
 Claude Code liest beim Start die `CLAUDE.md`-Dateien des Ordners, in dem du startest, und die aller übergeordneten Ordner. Startest du in `Mathematik/Klasse-7b`, kennt Claude also drei Ebenen:
 
@@ -88,12 +90,12 @@ Claude Code liest beim Start die `CLAUDE.md`-Dateien des Ordners, in dem du star
 Du tippst nur:
 
 ```text
-/stundenwerk:klassenarbeit Lineare Funktionen 45
+/pultfuchs:klassenarbeit Lineare Funktionen 45
 ```
 
 Claude liest dann Logbuch, Stoffverteilungsplan, Lehrplan-Auszug und deine Beispiele und legt die fertigen Dateien im passenden Ordner ab. Du kannst auch einfach schreiben: *„Mach mir eine Klassenarbeit zu linearen Funktionen, 45 Minuten.“* Claude wählt den Befehl dann selbst.
 
-> Tipp: Tippe `/` und die ersten Buchstaben, z. B. `/stund`. Claude zeigt dir die passenden Befehle zur Auswahl.
+> Tipp: Tippe `/` und die ersten Buchstaben, z. B. `/pult`. Claude zeigt dir die passenden Befehle zur Auswahl.
 
 ---
 
@@ -103,10 +105,10 @@ Jeder Befehl arbeitet nach denselben Regeln (`qualitaet.md`):
 
 | Regel | Was das für dich heißt |
 |---|---|
-| Nichts erfinden | Keine ausgedachten Studien, Zahlen, Lehrplan-Nummern, Paragrafen, Links oder Buchseiten. Was Stundenwerk nicht sicher weiß, sagt es und markiert es mit „[prüfen]“. |
+| Nichts erfinden | Keine ausgedachten Studien, Zahlen, Lehrplan-Nummern, Paragrafen, Links oder Buchseiten. Was Pultfuchs nicht sicher weiß, sagt es und markiert es mit „[prüfen]“. |
 | Herkunft kennzeichnen | Du siehst, worauf eine Aussage beruht: Beleg (mit Quelle), fachlich anerkannt, Vorschlag oder Erfahrungswert, [prüfen]. |
 | Mit Forschung begründen | Methodische Vorschläge stützen sich auf gut belegte Lernforschung, etwa Abrufübung, verteiltes Üben, kognitive Belastung, Lösungsbeispiele und formatives Feedback (Quellen in `evidenz.md`). Schlecht belegte Ideen wie „Lerntypen“ dienen nicht als Begründung. |
-| Erst fragen, dann machen | Fehlen Angaben, die das Ergebnis verändern (Niveau, Thema, Dauer), oder passen Anfrage und Logbuch nicht zusammen, fragt Stundenwerk zuerst nach. Es stellt höchstens 3 kurze Fragen, oft mit Antwortvorschlägen, und fragt nichts, was schon in deinen Dateien steht. |
+| Erst fragen, dann machen | Fehlen Angaben, die das Ergebnis verändern (Niveau, Thema, Dauer), oder passen Anfrage und Logbuch nicht zusammen, fragt Pultfuchs zuerst nach. Es stellt höchstens 3 kurze Fragen, oft mit Antwortvorschlägen, und fragt nichts, was schon in deinen Dateien steht. |
 | Sprache passend zur Klasse | Schülermaterial richtet sich nach Klassenstufe, Niveau und Sprachstand: Operator am Satzanfang, ein Auftrag pro Satz, neue Fachbegriffe werden erklärt und danach gleich benannt. Vereinfacht wird nur die Sprache, nicht der Fachinhalt (Regeln in `sprache.md`, gestützt auf Verständlichkeits- und Sprachbildungsforschung). |
 | Klar schreiben | Texte für Eltern und Kollegium bringen das Ergebnis zuerst und alle Fakten, ohne Floskeln und aufgeblasene Wörter (`schreibstil.md`). |
 | Nachrechnen | Lösungen und Punktsummen werden geprüft. |
@@ -114,26 +116,26 @@ Jeder Befehl arbeitet nach denselben Regeln (`qualitaet.md`):
 
 Keine KI arbeitet fehlerfrei. Die Regeln senken das Risiko und machen Unsicherheiten sichtbar, die fachliche Prüfung und die Verantwortung bleiben aber bei dir.
 
-Lieber Annahmen statt Rückfragen? Schreib „mach einfach“. Stundenwerk trifft dann Annahmen und listet sie am Anfang auf.
+Lieber Annahmen statt Rückfragen? Schreib „mach einfach“. Pultfuchs trifft dann Annahmen und listet sie am Anfang auf.
 
 ---
 
 ## 2. Einrichtung in 15 Minuten
 
-Programmierkenntnisse brauchst du nicht. Am einfachsten installierst du Stundenwerk direkt aus dem offiziellen Claude-Verzeichnis. Der Weg über das Terminal bringt zusätzlich die fertige Ordnervorlage und die Datenschutz-Sperren mit.
+Programmierkenntnisse brauchst du nicht. Am einfachsten installierst du Pultfuchs direkt aus dem offiziellen Claude-Verzeichnis. Der Weg über das Terminal bringt zusätzlich die fertige Ordnervorlage und die Datenschutz-Sperren mit.
 
 ### Aus dem Claude-Verzeichnis (am einfachsten)
 
-Stundenwerk ist im offiziellen Claude-Verzeichnis gelistet, für Claude Code, Cowork und die Claude-Apps. Du brauchst ein bezahltes Claude-Abo, z. B. Pro.
+Pultfuchs ist im offiziellen Claude-Verzeichnis gelistet, für Claude Code, Cowork und die Claude-Apps. Du brauchst ein bezahltes Claude-Abo, z. B. Pro.
 
 In der Claude-Desktop-App:
 1. Oben auf **Code** klicken und als Umgebung **Local** wählen.
 2. Deinen Schulordner auswählen, z. B. `Dokumente/Schule`.
 3. Auf das **+** neben dem Eingabefeld klicken, dann **Plugins → Browse plugins**.
-4. Nach **Stundenwerk** suchen und installieren. Bei der Frage nach dem Umfang „für dich“ wählen, dann gilt Stundenwerk in allen Ordnern.
-5. Testen: `/stund` tippen. Erscheinen die Stundenwerk-Befehle, ist das Plugin eingerichtet.
+4. Nach **Pultfuchs** suchen und installieren. Bei der Frage nach dem Umfang „für dich“ wählen, dann gilt Pultfuchs in allen Ordnern.
+5. Testen: `/pult` tippen. Erscheinen die Pultfuchs-Befehle, ist das Plugin eingerichtet.
 
-Im Terminal geht es genauso: `claude` starten, `/plugin` tippen, im Reiter **Discover** nach Stundenwerk suchen und installieren.
+Im Terminal geht es genauso: `claude` starten, `/plugin` tippen, im Reiter **Discover** nach Pultfuchs suchen und installieren.
 
 Danach weiter wie im nächsten Abschnitt ab „Einmalig danach, im Schulordner“: Profil mit Bundesland anlegen, Klassen anlegen, loslegen.
 
@@ -141,7 +143,7 @@ Unter Windows braucht der Code-Reiter einmalig Git für Windows (von git-scm.com
 
 ### Einrichtung in der Claude-Desktop-App, ohne Konsole
 
-Diesen Weg brauchst du nur, wenn Stundenwerk im Verzeichnis noch nicht angezeigt wird. Er installiert das Plugin direkt aus diesem Repository.
+Diesen Weg brauchst du nur, wenn Pultfuchs im Verzeichnis noch nicht angezeigt wird. Er installiert das Plugin direkt aus diesem Repository.
 
 Du brauchst die Claude-Desktop-App (claude.ai/download) und ein bezahltes Claude-Abo, z. B. Pro. Unter Windows braucht der Code-Reiter einmalig Git für Windows: von git-scm.com herunterladen, mit den Standardeinstellungen installieren, danach die App neu starten.
 
@@ -156,12 +158,12 @@ Dein Schulordner kann beliebig heißen und überall liegen, auch in Google Drive
    ```
 5. Nach der Bestätigung tippen:
    ```text
-   /plugin install stundenwerk@stundenwerk
+   /plugin install pultfuchs@stundenwerk
    ```
-   Bei der Frage nach dem Umfang „für dich“ (user) wählen. Dann gilt Stundenwerk in allen Ordnern.
+   Bei der Frage nach dem Umfang „für dich“ (user) wählen. Dann gilt Pultfuchs in allen Ordnern.
 6. Zeigt `/plugin` ein Menü: Marketplaces → stundenwerk → Enable auto-update. Dann kommen neue Versionen von selbst.
 7. Die App neu starten oder `/reload-plugins` eingeben.
-8. Testen: `/stund` tippen. Erscheinen die Stundenwerk-Befehle, ist das Plugin eingerichtet.
+8. Testen: `/pult` tippen. Erscheinen die Pultfuchs-Befehle, ist das Plugin eingerichtet.
 
 Einmalig danach, im Schulordner:
 
@@ -169,17 +171,17 @@ Einmalig danach, im Schulordner:
 Leg hier eine CLAUDE.md an. Bundesland: …, Schulart: …, meine Fächer: …, meine Klassen: …, Anrede der Schüler: du.
 ```
 
-Ohne die Zeile mit dem Bundesland kennt Stundenwerk weder Lehrplan noch Landesregeln.
+Ohne die Zeile mit dem Bundesland kennt Pultfuchs weder Lehrplan noch Landesregeln.
 
 Für jede Klasse, die du gerade unterrichtest, einen Klassenordner anlegen. Dazu den Schulordner wählen und z. B. tippen:
 
 ```text
-/stundenwerk:neue-klasse Mathematik 7a Realschule 4 Std.
+/pultfuchs:neue-klasse Mathematik 7a Realschule 4 Std.
 ```
 
 Das legt den Fachordner (falls nötig) und darin `Klasse-7a` mit Klassenprofil, Stoffverteilungsplan und Logbuch an. Liegen deine Fächer in einem Unterordner wie `Fächer`, wählst du stattdessen diesen.
 
-Zum Arbeiten wählst du in der App immer den Klassenordner, z. B. `Schule/Mathematik/Klasse-7a`. Dann kennt Claude Schule, Fach und Klasse. Nach jeder Stunde kurz `/stundenwerk:logbuch` mit dem, was ihr gemacht habt.
+Zum Arbeiten wählst du in der App immer den Klassenordner, z. B. `Schule/Mathematik/Klasse-7a`. Dann kennt Claude Schule, Fach und Klasse. Nach jeder Stunde kurz `/pultfuchs:logbuch` mit dem, was ihr gemacht habt.
 
 Schülerdaten gehören nicht in den Schulordner. Willst du Ordner zusätzlich für Claude sperren, schreib im Schulordner: *„Sperr für dich das Lesen der Ordner Schuelerdaten und Noten sowie aller Dateien mit Notenliste oder Foerderplan im Namen.“*
 
@@ -210,7 +212,7 @@ Die Anleitung steht unter https://code.claude.com/docs. Du brauchst ein Claude-K
 
 Claude geht die Einrichtung Schritt für Schritt durch und fragt vor jedem Schritt nach:
 1. Es prüft, ob alles da ist, und hilft, falls das kleine Hilfsprogramm git für Updates fehlt.
-2. Es installiert das Plugin Stundenwerk mit allen Befehlen.
+2. Es installiert das Plugin Pultfuchs mit allen Befehlen.
 3. Es installiert die Regeln für Datenschutz, Klassenarbeiten und Arbeitsblätter.
 4. Es richtet Zugriff und Datenschutz-Sperren ein: Claude darf den Schulordner lesen, Schülerdaten bleiben gesperrt.
 5. Es stellt dir bis zu 9 kurze Fragen, zuerst nach deinem Bundesland, dann nach Schulart, Fächern, Klassen und Klassenleitung.
@@ -228,7 +230,7 @@ Bestätige jeden Schritt mit Ja, wenn Claude fragt.
 3. In einen Klassenordner wechseln, Claude starten und testen:
    ```text
    /memory                         ← zeigt, welche CLAUDE.md-Dateien geladen sind
-   /stundenwerk:einstieg Bruchrechnung
+   /pultfuchs:einstieg Bruchrechnung
    ```
 
 Damit ist die Einrichtung abgeschlossen. Lege danach nach und nach Lehrplan-Auszüge und eigene Beispiele ab (Abschnitt 9); damit werden die Ergebnisse spürbar besser.
@@ -239,7 +241,7 @@ Damit ist die Einrichtung abgeschlossen. Lege danach nach und nach Lehrplan-Ausz
 ```bash
 # Plugin mit Updates
 claude plugin marketplace add stundenwerk-skill/Stundenwerk.skill
-claude plugin install stundenwerk@stundenwerk
+claude plugin install pultfuchs@stundenwerk
 # dann in Claude: /plugin → Marketplaces → stundenwerk → Enable auto-update
 
 # Regeln
@@ -279,7 +281,7 @@ Ist Auto-Update eingeschaltet (Abschnitt 2, Schritt 5), prüft Claude Code nach 
 ### Was ist neu?
 
 ```text
-/stundenwerk:neuigkeiten
+/pultfuchs:neuigkeiten
 ```
 
 zeigt die installierte Version, die Änderungen und ob du etwas tun musst. Claude bietet an, das gleich zu erledigen.
@@ -300,7 +302,8 @@ Danach Claude neu starten.
 - `ROADMAP.md` zeigt, welche Versionen und Befehle als Nächstes geplant sind.
 
 ### Was wird nicht automatisch aktualisiert?
-- Regeln (`~/.claude/rules/`) und Einstellungen. Sie ändern sich selten. Wenn doch, steht es unter `/stundenwerk:neuigkeiten` bei „Zu tun“. Dann die neue ZIP laden, im neuen `vorlage`-Ordner Claude starten, `/einrichten` ausführen und bei den Regeln „ersetzen“ wählen. Deine Daten im bisherigen `Schule`-Ordner bleiben unberührt.
+- **Umbenennung in 2.0.0:** In deinen Regeln (`~/.claude/rules/`) und in den `CLAUDE.md`-Dateien deines Schulordners steht noch `stundenwerk:`. Claude ersetzt das auf Wunsch, z. B. mit: „Ersetze in meinen Regeln und CLAUDE.md-Dateien `stundenwerk:` durch `pultfuchs:`.“
+- Regeln (`~/.claude/rules/`) und Einstellungen. Sie ändern sich selten. Wenn doch, steht es unter `/pultfuchs:neuigkeiten` bei „Zu tun“. Dann die neue ZIP laden, im neuen `vorlage`-Ordner Claude starten, `/einrichten` ausführen und bei den Regeln „ersetzen“ wählen. Deine Daten im bisherigen `Schule`-Ordner bleiben unberührt.
 - Vorlagen im Schulordner (z. B. `_Schule/Vorlagen/`). Das sind deine Dateien; sie bleiben so, wie du sie angepasst hast.
 
 ---
@@ -315,39 +318,39 @@ Schule/                                   ← dein Schulordner (aus „vorlage�
 ├── CLAUDE.local.md                       ← optional, private Notizen
 ├── .claude/                              ← /einrichten, Regeln, Sperren
 ├── einrichtung/                          ← Hilfsdateien für /einrichten
-├── Backup/                             ⚙ /stundenwerk:sichern
+├── Backup/                             ⚙ /pultfuchs:sichern
 │
 ├── _Schule/                              ← schulweite Vorgaben
 │   ├── Notenschluessel-Fachschaften.md
 │   ├── Jahresplan-2026-27.md
 │   ├── Vorlagen/                         ← KA-Kopf, Stundenentwurf, Briefkopf
-│   ├── Protokolle/                     ⚙ /stundenwerk:protokoll
-│   └── Wochenplaene/                   ⚙ /stundenwerk:wochenplan
+│   ├── Protokolle/                     ⚙ /pultfuchs:protokoll
+│   └── Wochenplaene/                   ⚙ /pultfuchs:wochenplan
 │
-├── Mathematik/                         ⚙ /stundenwerk:neue-klasse (ein Ordner pro Fach)
+├── Mathematik/                         ⚙ /pultfuchs:neue-klasse (ein Ordner pro Fach)
 │   ├── CLAUDE.md                         ← Fachregeln, Lehrwerk, Fachschaftsbeschlüsse
 │   ├── _Lehrplan/                    ← Auszüge als Markdown
 │   ├── _Beispiele/                       ← eigene gelungene Arbeiten („Goldstandard“)
-│   └── Klasse-7b/                      ⚙ /stundenwerk:neue-klasse (ein Ordner pro Lerngruppe)
+│   └── Klasse-7b/                      ⚙ /pultfuchs:neue-klasse (ein Ordner pro Lerngruppe)
 │       ├── CLAUDE.md                     ← Klassenprofil (anonym!)
 │       ├── Stoffverteilungsplan.md
-│       ├── Logbuch.md                  ⚙ /stundenwerk:logbuch
+│       ├── Logbuch.md                  ⚙ /pultfuchs:logbuch
 │       ├── Einheiten/
-│       │   └── 03-Lineare-Funktionen/  ⚙ /stundenwerk:einheit
+│       │   └── 03-Lineare-Funktionen/  ⚙ /pultfuchs:einheit
 │       │       ├── Planung.md
-│       │       ├── Stunden/            ⚙ /stundenwerk:stunde, :tafelbild, :exit-ticket
-│       │       └── Arbeitsblaetter/    ⚙ /stundenwerk:stunde, :differenzieren
+│       │       ├── Stunden/            ⚙ /pultfuchs:stunde, :tafelbild, :exit-ticket
+│       │       └── Arbeitsblaetter/    ⚙ /pultfuchs:stunde, :differenzieren
 │       ├── Klassenarbeiten/
-│       │   ├── KA2-Lineare-Funktionen/ ⚙ /stundenwerk:klassenarbeit, :fehleranalyse, :berichtigung, :lernlandkarte
-│       │   └── KT-2026-11-20-Steigung/ ⚙ /stundenwerk:kurztest
-│       ├── Vertretung/                 ⚙ /stundenwerk:vertretung
-│       ├── Praesentation/              ⚙ /stundenwerk:praesentation
-│       └── Pruefung/                   ⚙ /stundenwerk:pruefung
+│       │   ├── KA2-Lineare-Funktionen/ ⚙ /pultfuchs:klassenarbeit, :fehleranalyse, :berichtigung, :lernlandkarte
+│       │   └── KT-2026-11-20-Steigung/ ⚙ /pultfuchs:kurztest
+│       ├── Vertretung/                 ⚙ /pultfuchs:vertretung
+│       ├── Praesentation/              ⚙ /pultfuchs:praesentation
+│       └── Pruefung/                   ⚙ /pultfuchs:pruefung
 │
 └── Klassenleitung-7b/                  ⚙ /einrichten
-    ├── Elternbriefe/                   ⚙ /stundenwerk:elternbrief
-    ├── Elterngespraeche/Vorlagen/      ⚙ /stundenwerk:elterngespraech (nur Vorlagen)
-    └── Ausfluege/                      ⚙ /stundenwerk:ausflug
+    ├── Elternbriefe/                   ⚙ /pultfuchs:elternbrief
+    ├── Elterngespraeche/Vorlagen/      ⚙ /pultfuchs:elterngespraech (nur Vorlagen)
+    └── Ausfluege/                      ⚙ /pultfuchs:ausflug
 ```
 
 > **Schülerdaten gehören nicht in diesen Ordner.** Notenlisten, Namen, Förderpläne, Gutachten und Fotos bleiben im dienstlichen System deiner Schule. Die Sperren sind nur ein zusätzliches Sicherheitsnetz.
@@ -361,7 +364,7 @@ Die Befehle verlassen sich auf diese Namen:
 
 ## 5. Die drei CLAUDE.md-Ebenen
 
-`/einrichten` und `/stundenwerk:neue-klasse` füllen diese Dateien gemeinsam mit dir aus. Es sind einfache Textdateien, die du jederzeit selbst ändern kannst. Du kannst Claude auch bitten: *„Ergänze im Klassenprofil, dass Gruppenarbeit nach der 6. Stunde schlecht klappt.“*
+`/einrichten` und `/pultfuchs:neue-klasse` füllen diese Dateien gemeinsam mit dir aus. Es sind einfache Textdateien, die du jederzeit selbst ändern kannst. Du kannst Claude auch bitten: *„Ergänze im Klassenprofil, dass Gruppenarbeit nach der 6. Stunde schlecht klappt.“*
 
 ### 5.1 `CLAUDE.md` im Schulordner: du und deine Schule
 - Schulart, Ort, Fächer, Klassenleitung, Anrede (du oder Sie)
@@ -403,7 +406,7 @@ Eine eigene Rule legst du an, indem du Claude z. B. sagst: *„Leg eine Rule an:
 
 ## 7. Befehlsreferenz
 
-Ein Befehl ist `/stundenwerk:name`, gefolgt von deinen Angaben. Passt deine Bitte zu einem Befehl, nutzt Claude ihn auch von selbst. Nur `/einrichten` und `/stundenwerk:sichern` laufen ausschließlich, wenn du sie aufrufst.
+Ein Befehl ist `/pultfuchs:name`, gefolgt von deinen Angaben. Passt deine Bitte zu einem Befehl, nutzt Claude ihn auch von selbst. Nur `/einrichten` und `/pultfuchs:sichern` laufen ausschließlich, wenn du sie aufrufst.
 
 Fast alle Befehle startest du im Klassenordner. Wo es anders ist, steht es dabei.
 
@@ -412,39 +415,39 @@ Fast alle Befehle startest du im Klassenordner. Wo es anders ist, steht es dabei
 | Befehl | Start | Was er tut |
 |---|---|---|
 | `/einrichten` | im Schulordner | Ersteinrichtung oder Aktualisierung: Plugin, Regeln, Zugriff und Sperren, Interview, Ordner anlegen |
-| `/stundenwerk:neuigkeiten` | überall | was in der aktuellen Version neu ist und was zu tun ist |
-| `/stundenwerk:neue-klasse [Fach] [Klasse] …` | im Schulordner | z. B. `/stundenwerk:neue-klasse Deutsch 5a Realschule M 5 Std.`: legt das Fach (falls nötig) und den Klassenordner mit Profil, Stoffverteilungsplan und Logbuch an |
-| `/stundenwerk:sichern [Ziel]` | im Schulordner | datierte ZIP-Sicherung in `Backup/`, ohne Schülerdaten-Ordner; die letzten 10 bleiben erhalten |
+| `/pultfuchs:neuigkeiten` | überall | was in der aktuellen Version neu ist und was zu tun ist |
+| `/pultfuchs:neue-klasse [Fach] [Klasse] …` | im Schulordner | z. B. `/pultfuchs:neue-klasse Deutsch 5a Realschule M 5 Std.`: legt das Fach (falls nötig) und den Klassenordner mit Profil, Stoffverteilungsplan und Logbuch an |
+| `/pultfuchs:sichern [Ziel]` | im Schulordner | datierte ZIP-Sicherung in `Backup/`, ohne Schülerdaten-Ordner; die letzten 10 bleiben erhalten |
 
 ### 7.2 Grundlage
 
 | Skill | Was er tut |
 |---|---|
-| `stundenwerk:unterricht` | Grundwissen für alle Länder (KMK-Bildungsstandards, Operatoren und Anforderungsbereiche, Abschlüsse, Datenschutz) und das Länderprofil deines Bundeslandes (Lehrplan, Schularten, Leistungsnachweise). Du musst ihn nicht aufrufen; Claude nutzt ihn automatisch. Mehr in Abschnitt 7.7. |
+| `pultfuchs:unterricht` | Grundwissen für alle Länder (KMK-Bildungsstandards, Operatoren und Anforderungsbereiche, Abschlüsse, Datenschutz) und das Länderprofil deines Bundeslandes (Lehrplan, Schularten, Leistungsnachweise). Du musst ihn nicht aufrufen; Claude nutzt ihn automatisch. Mehr in Abschnitt 7.7. |
 
 ### 7.3 Planung
 
 | Befehl | Beispiel | Liest | Erzeugt |
 |---|---|---|---|
-| `/stundenwerk:einheit [Thema] [Std.]` | `/stundenwerk:einheit Lineare Funktionen 14` | Stoffverteilung, Profil, Lehrplan, Jahresplan | `Einheiten/NN-Thema/Planung.md` mit Stundenfolge, Leistungsfeststellung, Differenzierung |
-| `/stundenwerk:stunde [Thema] [Min.]` | `/stundenwerk:stunde Steigungsdreieck 90` | Profil, Logbuch (letzte 5), Lehrplan, Beispiele | `Stunden/JJJJ-MM-TT_Thema.md` (Verlaufsplan) und `Arbeitsblaetter/AB_Thema.md` mit Lösung |
-| `/stundenwerk:einstieg [Thema]` | `/stundenwerk:einstieg Prozentrechnung` | Profil | nur im Chat: drei Einstiege (Problem, Bild oder Objekt, Provokation) mit Empfehlung |
-| `/stundenwerk:tafelbild [Thema/Datei]` | `/stundenwerk:tafelbild Steigung` | Stundenplanung | `…_Tafelbild.md` mit Merksatz, Beispiel, Farben und Lückentext-Variante |
-| `/stundenwerk:differenzieren [Datei] [Varianten]` | `/stundenwerk:differenzieren Arbeitsblaetter/AB_Steigung.md G E DaZ` | Arbeitsblatt, Profil | `…_G.md`, `…_E.md`, `…_DaZ.md` und eine gemeinsame Lösung |
-| `/stundenwerk:vertretung [Klasse] [Fach] [Dauer]` | `/stundenwerk:vertretung 7b Mathe 45` | Logbuch | `Vertretung/Datum_Klasse/`: Ablaufzettel, Arbeitsblatt, Lösung |
-| `/stundenwerk:wochenplan [KW]` | Start im Schulordner | Jahresplan, alle Logbücher und Stoffverteilungspläne | `_Schule/Wochenplaene/KW-NN.md` mit To-do-Liste und passenden Befehlen |
-| `/stundenwerk:logbuch [Notiz]` | `/stundenwerk:logbuch Steigung geübt, AB4, HA S. 85/6` | nichts | neue Zeile in `Logbuch.md` und ein Hinweis für die nächste Stunde |
+| `/pultfuchs:einheit [Thema] [Std.]` | `/pultfuchs:einheit Lineare Funktionen 14` | Stoffverteilung, Profil, Lehrplan, Jahresplan | `Einheiten/NN-Thema/Planung.md` mit Stundenfolge, Leistungsfeststellung, Differenzierung |
+| `/pultfuchs:stunde [Thema] [Min.]` | `/pultfuchs:stunde Steigungsdreieck 90` | Profil, Logbuch (letzte 5), Lehrplan, Beispiele | `Stunden/JJJJ-MM-TT_Thema.md` (Verlaufsplan) und `Arbeitsblaetter/AB_Thema.md` mit Lösung |
+| `/pultfuchs:einstieg [Thema]` | `/pultfuchs:einstieg Prozentrechnung` | Profil | nur im Chat: drei Einstiege (Problem, Bild oder Objekt, Provokation) mit Empfehlung |
+| `/pultfuchs:tafelbild [Thema/Datei]` | `/pultfuchs:tafelbild Steigung` | Stundenplanung | `…_Tafelbild.md` mit Merksatz, Beispiel, Farben und Lückentext-Variante |
+| `/pultfuchs:differenzieren [Datei] [Varianten]` | `/pultfuchs:differenzieren Arbeitsblaetter/AB_Steigung.md G E DaZ` | Arbeitsblatt, Profil | `…_G.md`, `…_E.md`, `…_DaZ.md` und eine gemeinsame Lösung |
+| `/pultfuchs:vertretung [Klasse] [Fach] [Dauer]` | `/pultfuchs:vertretung 7b Mathe 45` | Logbuch | `Vertretung/Datum_Klasse/`: Ablaufzettel, Arbeitsblatt, Lösung |
+| `/pultfuchs:wochenplan [KW]` | Start im Schulordner | Jahresplan, alle Logbücher und Stoffverteilungspläne | `_Schule/Wochenplaene/KW-NN.md` mit To-do-Liste und passenden Befehlen |
+| `/pultfuchs:logbuch [Notiz]` | `/pultfuchs:logbuch Steigung geübt, AB4, HA S. 85/6` | nichts | neue Zeile in `Logbuch.md` und ein Hinweis für die nächste Stunde |
 
 ### 7.4 Leistungsfeststellung
 
 | Befehl | Beispiel | Liest | Erzeugt |
 |---|---|---|---|
-| `/stundenwerk:klassenarbeit [Thema] [Min.]`<br>(Bayern: Schulaufgabe) | `/stundenwerk:klassenarbeit Lineare Funktionen 45` | Länderprofil, Profil, Stoffverteilung, Logbuch (letzte 10), Lehrplan, Beispiele, Notenschlüssel | `Klassenarbeiten/KAx-Thema/`: `KA.md`, `KA_B.md`, `Erwartungshorizont.md`, `Uebersicht.md` |
-| `/stundenwerk:kurztest [Thema] [Min.]`<br>(BW: Wiederholungsarbeit, BY: Stegreifaufgabe/Kurzarbeit) | `/stundenwerk:kurztest Steigung 15` | Länderprofil, Logbuch (letzte 3–5) | `Klassenarbeiten/KT-Datum-Thema/`: `Test.md`, `Test_B.md`, `Loesung.md` |
-| `/stundenwerk:exit-ticket [Thema]` | `/stundenwerk:exit-ticket Steigung ablesen` | Logbuch oder Stunde | `…_ExitTicket.md`: 3 Fragen, Version A/B, Auswertungshilfe |
-| `/stundenwerk:lernlandkarte [Thema]` | `/stundenwerk:lernlandkarte KA2 Lineare Funktionen` | Stoffverteilung, Logbuch, KA-Übersicht | `Lernlandkarte.md` („Ich kann …“-Tabelle mit Übungsverweisen) |
-| `/stundenwerk:praesentation [Thema] [Form]`<br>(BW: GFS, SN: Komplexe Leistung …) | `/stundenwerk:praesentation Funktionen im Alltag Präsentation` | Länderprofil, Profil, Stoffverteilung, Schulvorgaben | `Praesentation/`: Themenliste, Anforderungen, Bewertungsbogen, Kolloquium-Leitfaden |
-| `/stundenwerk:pruefung [Abschluss] [Fach] [Thema]` | `/stundenwerk:pruefung MSA Mathematik gesamt` | Länderprofil, Lehrplan, Jahresplan, Prüfungsvorgaben | `Pruefung/`: Themenüberblick, Wiederholungsplan, Übungsaufgaben, Lösungen, Tipps |
+| `/pultfuchs:klassenarbeit [Thema] [Min.]`<br>(Bayern: Schulaufgabe) | `/pultfuchs:klassenarbeit Lineare Funktionen 45` | Länderprofil, Profil, Stoffverteilung, Logbuch (letzte 10), Lehrplan, Beispiele, Notenschlüssel | `Klassenarbeiten/KAx-Thema/`: `KA.md`, `KA_B.md`, `Erwartungshorizont.md`, `Uebersicht.md` |
+| `/pultfuchs:kurztest [Thema] [Min.]`<br>(BW: Wiederholungsarbeit, BY: Stegreifaufgabe/Kurzarbeit) | `/pultfuchs:kurztest Steigung 15` | Länderprofil, Logbuch (letzte 3–5) | `Klassenarbeiten/KT-Datum-Thema/`: `Test.md`, `Test_B.md`, `Loesung.md` |
+| `/pultfuchs:exit-ticket [Thema]` | `/pultfuchs:exit-ticket Steigung ablesen` | Logbuch oder Stunde | `…_ExitTicket.md`: 3 Fragen, Version A/B, Auswertungshilfe |
+| `/pultfuchs:lernlandkarte [Thema]` | `/pultfuchs:lernlandkarte KA2 Lineare Funktionen` | Stoffverteilung, Logbuch, KA-Übersicht | `Lernlandkarte.md` („Ich kann …“-Tabelle mit Übungsverweisen) |
+| `/pultfuchs:praesentation [Thema] [Form]`<br>(BW: GFS, SN: Komplexe Leistung …) | `/pultfuchs:praesentation Funktionen im Alltag Präsentation` | Länderprofil, Profil, Stoffverteilung, Schulvorgaben | `Praesentation/`: Themenliste, Anforderungen, Bewertungsbogen, Kolloquium-Leitfaden |
+| `/pultfuchs:pruefung [Abschluss] [Fach] [Thema]` | `/pultfuchs:pruefung MSA Mathematik gesamt` | Länderprofil, Lehrplan, Jahresplan, Prüfungsvorgaben | `Pruefung/`: Themenüberblick, Wiederholungsplan, Übungsaufgaben, Lösungen, Tipps |
 
 > Bei Klassenarbeiten und Kurztests prüft Claude anhand des Logbuchs, ob alles unterrichtet wurde. Begriffe und Regeln deines Landes (Ankündigung, Höchstzahl pro Tag oder Woche) nimmt es aus dem Länderprofil oder aus `_Schule/Landesvorgaben.md`.
 
@@ -452,18 +455,18 @@ Fast alle Befehle startest du im Klassenordner. Wo es anders ist, steht es dabei
 
 | Befehl | Beispiel | Erzeugt |
 |---|---|---|
-| `/stundenwerk:feedback [Stichworte]` | `/stundenwerk:feedback Einleitung gut, Argumente ohne Beispiele, Schluss fehlt` | nur im Chat: Rückmeldetext (Gelungen, Daran arbeiten, Tipp), keine Note |
-| `/stundenwerk:fehleranalyse [KA-Ordner] [Stichworte]` | `/stundenwerk:fehleranalyse Klassenarbeiten/KA2-… A3b: 15/27 verwechseln m und b` | `Fehleranalyse.md`: Fehler nach Ursache, Förderaufgaben, Plan für die nächsten Stunden |
-| `/stundenwerk:berichtigung [KA-Ordner]` | `/stundenwerk:berichtigung Klassenarbeiten/KA2-Lineare-Funktionen` | `Berichtigung.md` (gestufte Tipps und ähnliche Aufgaben) und Lösungen |
+| `/pultfuchs:feedback [Stichworte]` | `/pultfuchs:feedback Einleitung gut, Argumente ohne Beispiele, Schluss fehlt` | nur im Chat: Rückmeldetext (Gelungen, Daran arbeiten, Tipp), keine Note |
+| `/pultfuchs:fehleranalyse [KA-Ordner] [Stichworte]` | `/pultfuchs:fehleranalyse Klassenarbeiten/KA2-… A3b: 15/27 verwechseln m und b` | `Fehleranalyse.md`: Fehler nach Ursache, Förderaufgaben, Plan für die nächsten Stunden |
+| `/pultfuchs:berichtigung [KA-Ordner]` | `/pultfuchs:berichtigung Klassenarbeiten/KA2-Lineare-Funktionen` | `Berichtigung.md` (gestufte Tipps und ähnliche Aufgaben) und Lösungen |
 
 ### 7.6 Klassenleitung und Organisation
 
 | Befehl | Beispiel | Start | Erzeugt |
 |---|---|---|---|
-| `/stundenwerk:elternbrief [Anlass, Fakten]` | `/stundenwerk:elternbrief Elternabend 3.12. 19 Uhr Raum 112` | `Klassenleitung-…` | `Elternbriefe/Datum_Anlass.md` mit Briefkopf und Rückmeldeabschnitt, auf Wunsch in Leichter Sprache oder übersetzt |
-| `/stundenwerk:elterngespraech [Anlass]` | `/stundenwerk:elterngespraech Leistungsabfall, Hausaufgaben fehlen` | `Klassenleitung-…` | im Chat: Leitfaden, Formulierungshilfen, Protokollvorlage, nur Platzhalter |
-| `/stundenwerk:protokoll [Sitzung] [Stichpunkte]` | `/stundenwerk:protokoll Fachkonferenz Mathe: TOP1 …` | Schulordner | `_Schule/Protokolle/Datum_Art.md` (Klassenkonferenzen nur im Chat) |
-| `/stundenwerk:ausflug [Art] [Ziel] [Datum] [Klasse]` | `/stundenwerk:ausflug Exkursion Wilhelma 14.05. 7b` | `Klassenleitung-…` | `Ausfluege/Datum_Ziel/`: Planung, Checkliste, Kosten, Elternbrief, Arbeitsauftrag |
+| `/pultfuchs:elternbrief [Anlass, Fakten]` | `/pultfuchs:elternbrief Elternabend 3.12. 19 Uhr Raum 112` | `Klassenleitung-…` | `Elternbriefe/Datum_Anlass.md` mit Briefkopf und Rückmeldeabschnitt, auf Wunsch in Leichter Sprache oder übersetzt |
+| `/pultfuchs:elterngespraech [Anlass]` | `/pultfuchs:elterngespraech Leistungsabfall, Hausaufgaben fehlen` | `Klassenleitung-…` | im Chat: Leitfaden, Formulierungshilfen, Protokollvorlage, nur Platzhalter |
+| `/pultfuchs:protokoll [Sitzung] [Stichpunkte]` | `/pultfuchs:protokoll Fachkonferenz Mathe: TOP1 …` | Schulordner | `_Schule/Protokolle/Datum_Art.md` (Klassenkonferenzen nur im Chat) |
+| `/pultfuchs:ausflug [Art] [Ziel] [Datum] [Klasse]` | `/pultfuchs:ausflug Exkursion Wilhelma 14.05. 7b` | `Klassenleitung-…` | `Ausfluege/Datum_Ziel/`: Planung, Checkliste, Kosten, Elternbrief, Arbeitsauftrag |
 
 ### 7.7 Bundesländer
 
@@ -493,65 +496,65 @@ Belegte Angaben in den Profilen stehen ohne Zusatz. Was nicht sicher belegt ist,
 So machst du das Profil deines Landes genauer:
 1. Trag geprüfte Regeln mit Quelle in `_Schule/Landesvorgaben.md` ein. Sie haben Vorrang vor dem Länderprofil.
 2. Oder lass Claude helfen: *„Prüfe die [prüfen]-Punkte meines Länderprofils auf den offiziellen Seiten meines Landes und trage die Ergebnisse mit Quelle in Landesvorgaben.md ein.“*
-3. Findest du einen Fehler im Länderprofil, melde ihn der Person, die Stundenwerk pflegt. Mit dem nächsten Update ist er dann für alle korrigiert.
+3. Findest du einen Fehler im Länderprofil, melde ihn der Person, die Pultfuchs pflegt. Mit dem nächsten Update ist er dann für alle korrigiert.
 
 ---
 
 ## 8. Arbeitsabläufe: Befehle kombinieren
 
 ### 8.1 Schuljahresbeginn
-1. Altes Schuljahr sichern: `/stundenwerk:sichern`, dann Claude bitten: *„Verschiebe alle Klassenordner in Archiv/2025-26.“*
+1. Altes Schuljahr sichern: `/pultfuchs:sichern`, dann Claude bitten: *„Verschiebe alle Klassenordner in Archiv/2025-26.“*
 2. `_Schule/Jahresplan-…md` mit Ferien und Terminen füllen (Claude kann eine Vorlage erstellen)
-3. Für jede neue Lerngruppe: `/stundenwerk:neue-klasse Mathematik 5c Gymnasium 4 Std.`
+3. Für jede neue Lerngruppe: `/pultfuchs:neue-klasse Mathematik 5c Gymnasium 4 Std.`
 4. Stoffverteilungsplan: *„Entwirf den Stoffverteilungsplan für die 5c nach Lehrplan und Jahresplan.“*
-5. Erste Einheit: `/stundenwerk:einheit …`
+5. Erste Einheit: `/pultfuchs:einheit …`
 
 ### 8.2 Ablauf einer Unterrichtseinheit
 
 ```text
-/stundenwerk:einheit Lineare Funktionen 14         → Planung.md
+/pultfuchs:einheit Lineare Funktionen 14         → Planung.md
   └─ pro Stunde:
-     /stundenwerk:einstieg …                       → Ideen (Chat)
-     /stundenwerk:stunde …                         → Verlauf + Arbeitsblatt
-     /stundenwerk:differenzieren Arbeitsblaetter/… → G/E/DaZ-Fassungen
-     /stundenwerk:tafelbild …                      → Hefteintrag
-     /stundenwerk:exit-ticket …                    → Lernstandscheck
-     /stundenwerk:logbuch …                        → nach der Stunde eintragen (!)
+     /pultfuchs:einstieg …                       → Ideen (Chat)
+     /pultfuchs:stunde …                         → Verlauf + Arbeitsblatt
+     /pultfuchs:differenzieren Arbeitsblaetter/… → G/E/DaZ-Fassungen
+     /pultfuchs:tafelbild …                      → Hefteintrag
+     /pultfuchs:exit-ticket …                    → Lernstandscheck
+     /pultfuchs:logbuch …                        → nach der Stunde eintragen (!)
 ```
 
 ### 8.3 Ablauf einer Klassenarbeit
 
 ```text
-/stundenwerk:kurztest …                            → zwischendurch Stand prüfen
-/stundenwerk:lernlandkarte …                       → ca. 1 Woche vorher an die Klasse
-/stundenwerk:klassenarbeit …                       → KA, Version B, Erwartungshorizont
+/pultfuchs:kurztest …                            → zwischendurch Stand prüfen
+/pultfuchs:lernlandkarte …                       → ca. 1 Woche vorher an die Klasse
+/pultfuchs:klassenarbeit …                       → KA, Version B, Erwartungshorizont
    (du korrigierst selbst)
-/stundenwerk:feedback …                            → Rückmeldetexte (nacheinander, anonym)
-/stundenwerk:fehleranalyse … [Stichworte]          → was lief schief, Förderaufgaben
-/stundenwerk:berichtigung …                        → Berichtigungsblatt mit Tipps
-/stundenwerk:logbuch KA2 zurückgegeben, Berichtigung als HA
+/pultfuchs:feedback …                            → Rückmeldetexte (nacheinander, anonym)
+/pultfuchs:fehleranalyse … [Stichworte]          → was lief schief, Förderaufgaben
+/pultfuchs:berichtigung …                        → Berichtigungsblatt mit Tipps
+/pultfuchs:logbuch KA2 zurückgegeben, Berichtigung als HA
 ```
 
 ### 8.4 Wochenplanung
 Sonntags im Schulordner:
 ```text
-/stundenwerk:wochenplan
-/stundenwerk:sichern
+/pultfuchs:wochenplan
+/pultfuchs:sichern
 ```
-Du bekommst eine To-do-Liste mit fertigen Befehlen, z. B. „`/stundenwerk:stunde …` für 7b Dienstag“ oder „KA 9a ist angekündigt, aber noch nicht erstellt“.
+Du bekommst eine To-do-Liste mit fertigen Befehlen, z. B. „`/pultfuchs:stunde …` für 7b Dienstag“ oder „KA 9a ist angekündigt, aber noch nicht erstellt“.
 
-Fällt kurzfristig eine Stunde aus: `/stundenwerk:vertretung 7b Mathe 45`, dann den Ablaufzettel weitergeben.
+Fällt kurzfristig eine Stunde aus: `/pultfuchs:vertretung 7b Mathe 45`, dann den Ablaufzettel weitergeben.
 
 ### 8.5 Präsentationsleistung und Abschlussprüfung
-- Präsentationsleistung (z. B. GFS in BW): `/stundenwerk:praesentation` erstellt eine Themenliste für die Klasse, einen Bewertungsbogen für dich und Fragen für das Kolloquium.
-- Abschlussklassen: `/stundenwerk:pruefung MSA Deutsch gesamt`. Claude verwendet die Abschlussbezeichnung deines Landes. Leg die aktuellen Prüfungsvorgaben in `_Lehrplan/` ab.
+- Präsentationsleistung (z. B. GFS in BW): `/pultfuchs:praesentation` erstellt eine Themenliste für die Klasse, einen Bewertungsbogen für dich und Fragen für das Kolloquium.
+- Abschlussklassen: `/pultfuchs:pruefung MSA Deutsch gesamt`. Claude verwendet die Abschlussbezeichnung deines Landes. Leg die aktuellen Prüfungsvorgaben in `_Lehrplan/` ab.
 
 ### 8.6 Klassenleitung
 Im Ordner `Klassenleitung-7b`:
 ```text
-/stundenwerk:ausflug Schullandheim Schwarzwald 22.–24.06. 7b
-/stundenwerk:elternbrief Infoabend Schullandheim 12.03. 19 Uhr
-/stundenwerk:elterngespraech Häufige Verspätungen, Rückzug in der Pause
+/pultfuchs:ausflug Schullandheim Schwarzwald 22.–24.06. 7b
+/pultfuchs:elternbrief Infoabend Schullandheim 12.03. 19 Uhr
+/pultfuchs:elterngespraech Häufige Verspätungen, Rückzug in der Pause
 ```
 
 ---
@@ -587,7 +590,7 @@ entferne alle Namen. Speichere als KA-Beispiel-Kl7-Terme.md.
 ```
 
 ### Das Logbuch
-Fast alle Befehle lesen das Logbuch. Trag nach jeder Stunde eine Zeile ein, am einfachsten mit `/stundenwerk:logbuch`:
+Fast alle Befehle lesen das Logbuch. Trag nach jeder Stunde eine Zeile ein, am einfachsten mit `/pultfuchs:logbuch`:
 
 ```markdown
 - 2026-11-24 | Std. 5–6 | Steigungsdreieck eingeführt, AB3 bis Nr. 4 | HA: S. 84/3a–c | fallende Geraden noch unsicher
@@ -603,7 +606,7 @@ Dann fragen Klassenarbeiten nichts ab, was noch nicht dran war. Folgestunden kn�
 - Persönliche Einstellungen (legt `/einrichten` an): Lesesperren für `Schuelerdaten/`, `Noten/`, `*Notenliste*` und `Foerderplan*` im ganzen Schulordner, egal wo du startest
 - Schulordner: `.claude/settings.json` enthält dieselben Sperren als zweite Absicherung
 - Rule `datenschutz.md`: Claude weist auf eingefügte Namen hin und arbeitet mit Platzhaltern weiter
-- `/stundenwerk:sichern` lässt diese Ordner in jeder Sicherung weg
+- `/pultfuchs:sichern` lässt diese Ordner in jeder Sicherung weg
 
 ### 10.2 Was die Befehle tun
 
@@ -629,19 +632,19 @@ Die Datenschutzerklärung des Plugins steht in [`DATENSCHUTZ.md`](DATENSCHUTZ.md
 
 ## 11. Befehle anpassen und eigene schreiben
 
-> **Wichtig:** Jedes Update ersetzt die Plugin-Befehle (`/stundenwerk:…`). Was du direkt im Plugin änderst, geht dabei verloren. Leg eigene Varianten deshalb als persönliche Skills an; die bleiben bei Updates erhalten.
+> **Wichtig:** Jedes Update ersetzt die Plugin-Befehle (`/pultfuchs:…`). Was du direkt im Plugin änderst, geht dabei verloren. Leg eigene Varianten deshalb als persönliche Skills an; die bleiben bei Updates erhalten.
 
 Am einfachsten sagst du Claude, was du willst:
 
 ```text
 Erstelle mir einen persönlichen Skill /meine-klassenarbeit auf Basis von
-/stundenwerk:klassenarbeit, der zusätzlich immer eine Variante mit Hilfekarten
+/pultfuchs:klassenarbeit, der zusätzlich immer eine Variante mit Hilfekarten
 für den Nachteilsausgleich erstellt. Speichere ihn in ~/.claude/skills/.
 ```
 
 ```text
 Schreib mir einen persönlichen Skill /quiz nach dem Muster von
-/stundenwerk:exit-ticket: 10 Multiple-Choice-Fragen zum aktuellen Thema, als Tabelle.
+/pultfuchs:exit-ticket: 10 Multiple-Choice-Fragen zum aktuellen Thema, als Tabelle.
 ```
 
 Persönliche Skills liegen in `~/.claude/skills/NAME/SKILL.md` (Windows: `C:\Users\NAME\.claude\skills\`) und heißen ohne Vorsilbe, also z. B. `/quiz`.
@@ -678,16 +681,16 @@ Ist dein Skill auch für andere nützlich, schick ihn an die Person, die das Pak
 ## 12. Tipps für bessere Ergebnisse
 
 1. Beantworte die Rückfragen. Je genauer deine Antwort, desto besser passt das Ergebnis.
-2. Lies den Abschnitt „Bitte prüfen:“. Dort stehen die Punkte, die Stundenwerk nicht sicher belegen konnte.
+2. Lies den Abschnitt „Bitte prüfen:“. Dort stehen die Punkte, die Pultfuchs nicht sicher belegen konnte.
 3. Starte im Klassenordner. Dann sind Schule, Fach und Klasse automatisch geladen.
 4. Zwei gute eigene Klassenarbeiten in `_Beispiele/` bringen mehr als zehn Regeln.
-5. Führ das Logbuch: 30 Sekunden mit `/stundenwerk:logbuch` nach jeder Stunde.
+5. Führ das Logbuch: 30 Sekunden mit `/pultfuchs:logbuch` nach jeder Stunde.
 6. Lass Ergebnisse als Dateien speichern. So wächst dein Materialarchiv nebenbei.
 7. Mach aus Korrekturen Regeln. Gefällt dir etwas nicht, sag: *„Nimm das als Regel in die Fach-CLAUDE.md auf.“*
 8. Halte jede CLAUDE.md unter 200 Zeilen.
-9. Sichere regelmäßig mit `/stundenwerk:sichern` und kopier die neueste Sicherung ab und zu auf ein anderes Speichermedium.
+9. Sichere regelmäßig mit `/pultfuchs:sichern` und kopier die neueste Sicherung ab und zu auf ein anderes Speichermedium.
 10. Für Druck oder Word: *„Mach aus KA.md eine Word-Datei mit Schulkopf.“*
-11. Schau ab und zu in `/stundenwerk:neuigkeiten`, damit du neue Befehle mitbekommst.
+11. Schau ab und zu in `/pultfuchs:neuigkeiten`, damit du neue Befehle mitbekommst.
 12. Prüf alles. Fachliche Richtigkeit, Lehrplanbezug und Bewertung verantwortest du.
 
 ---
@@ -696,17 +699,18 @@ Ist dein Skill auch für andere nützlich, schick ihn an die Person, die das Pak
 
 | Problem | Lösung |
 |---|---|
-| `/stundenwerk:…`-Befehle erscheinen nicht | Claude nach `/einrichten` neu starten. Dann unter `/plugin` → Installed prüfen, ob `stundenwerk` aktiviert ist. Sonst `/einrichten` erneut ausführen. |
+| `/pultfuchs:…`-Befehle erscheinen nicht | Claude nach `/einrichten` neu starten. Dann unter `/plugin` → Installed prüfen, ob `pultfuchs` aktiviert ist. Sonst `/einrichten` erneut ausführen. |
+| `/stundenwerk:…`-Befehle gibt es nicht mehr | Seit Version 2.0.0 heißen sie `/pultfuchs:…`. Das Update stellt die Installation automatisch um; danach Claude neu starten oder `/reload-plugins` eingeben. |
 | `/einrichten` erscheint nicht | Claude wurde nicht im Schulordner (dem umbenannten Ordner `vorlage`) gestartet. Dort starten (Anhang A). |
 | `/einrichten` meldet, dass git fehlt | Claude hilft bei der Installation. Alternativ geht die Einrichtung auch ohne Updates; Claude bietet das an. |
-| Updates kommen nicht an | Unter `/plugin` → Marketplaces → stundenwerk prüfen, ob auto-update an ist. Sonst `/plugin marketplace update stundenwerk` und neu starten. `/stundenwerk:neuigkeiten` zeigt die Version. |
+| Updates kommen nicht an | Unter `/plugin` → Marketplaces → stundenwerk prüfen, ob auto-update an ist. Sonst `/plugin marketplace update stundenwerk` und neu starten. `/pultfuchs:neuigkeiten` zeigt die Version. |
 | Claude kennt mein Klassenprofil nicht | Claude wurde nicht im Klassenordner gestartet. Mit `/memory` prüfen. |
 | Claude fragt ständig, ob es `_Schule/` oder `_Lehrplan/` lesen darf | Der Zugriff fehlt oder der Schulordner wurde verschoben. `/einrichten` erneut ausführen und den Zugriffs-Schritt bestätigen. |
 | Lehrplan-Nummern stimmen nicht | Der Auszug fehlt in `_Lehrplan/`. Claude markiert dann mit „[Lehrplanbezug prüfen]“. |
-| Begriffe oder Regeln passen nicht zu meinem Land | Bundesland in der `CLAUDE.md` prüfen. Richtige Angaben in `_Schule/Landesvorgaben.md` eintragen (sie haben Vorrang) und der Person melden, die Stundenwerk pflegt. |
+| Begriffe oder Regeln passen nicht zu meinem Land | Bundesland in der `CLAUDE.md` prüfen. Richtige Angaben in `_Schule/Landesvorgaben.md` eintragen (sie haben Vorrang) und der Person melden, die Pultfuchs pflegt. |
 | Klassenarbeit fragt Unbehandeltes ab | Das Logbuch hat Lücken. Nachtragen und neu erzeugen lassen. |
 | Ergebnisse zu lang oder zu schwer | Beispiele in `_Beispiele/` ablegen und eine Regel in die Fach-CLAUDE.md schreiben. |
-| Befehl doppelt (`/klassenarbeit` und `/stundenwerk:klassenarbeit`) | Alte Kopie aus Version 1.0. `/einrichten` bietet an, sie zu entfernen. |
+| Befehl doppelt (`/klassenarbeit` und `/pultfuchs:klassenarbeit`) | Alte Kopie aus Version 1.0. `/einrichten` bietet an, sie zu entfernen. |
 | Meldung „Settings Error“ beim Start | Die Einstellungsdatei ist beschädigt. „Mit Claude reparieren“ wählen. |
 | Datei versehentlich überschrieben | Aus dem neuesten ZIP in `Backup/` wiederherstellen. |
 
@@ -718,22 +722,22 @@ Ist dein Skill auch für andere nützlich, schick ihn an die Person, die das Pak
 - [ ] Ordner `vorlage` in `Schule` umbenannt und an einen festen Platz verschoben
 - [ ] Im Schulordner `/einrichten` vollständig durchlaufen
 - [ ] Claude neu gestartet, Auto-Update eingeschaltet (`/plugin` → Marketplaces → stundenwerk)
-- [ ] Im Klassenordner `/memory` und `/stundenwerk:einstieg …` getestet
+- [ ] Im Klassenordner `/memory` und `/pultfuchs:einstieg …` getestet
 - [ ] Notenschlüssel der Fachschaft eingetragen
 - [ ] Pro Fach: Lehrplan-Auszug und 1–2 eigene Beispiele
 - [ ] Pro Klasse: Stoffverteilungsplan
-- [ ] Routinen: `/stundenwerk:logbuch` nach jeder Stunde, `/stundenwerk:sichern` jede Woche
+- [ ] Routinen: `/pultfuchs:logbuch` nach jeder Stunde, `/pultfuchs:sichern` jede Woche
 
 ---
 
 ## Lizenz, Name und Logo
 
-- Für Lehrkräfte ist Stundenwerk kostenlos. Die Inhalte (Befehle, Länderprofile, Regeln, Vorlagen, Anleitungen) stehen unter CC BY-NC-SA 4.0: Du darfst sie für nicht-kommerzielle Zwecke teilen und anpassen, mit Namensnennung und unter gleichen Bedingungen. Volltext in [`LICENSE`](LICENSE), Kurzfassung in [`LIZENZ.md`](LIZENZ.md).
+- Für Lehrkräfte ist Pultfuchs kostenlos. Die Inhalte (Befehle, Länderprofile, Regeln, Vorlagen, Anleitungen) stehen unter CC BY-NC-SA 4.0: Du darfst sie für nicht-kommerzielle Zwecke teilen und anpassen, mit Namensnennung und unter gleichen Bedingungen. Volltext in [`LICENSE`](LICENSE), Kurzfassung in [`LIZENZ.md`](LIZENZ.md).
 - Lehrkräfte bekommen auf Anfrage kostenlos eine Zusatzerlaubnis ohne „Weitergabe unter gleichen Bedingungen“ (CC BY-NC 4.0), über das Issue „Lizenz-Anfrage“.
-- Unternehmen dürfen Stundenwerk kommerziell nur mit kostenpflichtiger Lizenz nutzen. Schulträger, Behörden und Landesinstitute, die es landes- oder trägerweit einsetzen wollen, melden sich bitte; dafür gibt es kostenpflichtige Kooperations- und Supportverträge. Details in [`KOMMERZIELL.md`](KOMMERZIELL.md), Kontakt: [stundenwerk.skill@gmail.com](mailto:stundenwerk.skill@gmail.com)
+- Unternehmen dürfen Pultfuchs kommerziell nur mit kostenpflichtiger Lizenz nutzen. Schulträger, Behörden und Landesinstitute, die es landes- oder trägerweit einsetzen wollen, melden sich bitte; dafür gibt es kostenpflichtige Kooperations- und Supportverträge. Details in [`KOMMERZIELL.md`](KOMMERZIELL.md), Kontakt: [pultfuchs.skill@gmail.com](mailto:pultfuchs.skill@gmail.com)
 - Die Skripte (`scripts/`) stehen unter MIT, siehe [`scripts/LICENSE`](scripts/LICENSE).
-- Der Name „Stundenwerk“, das Logo und die Wortmarke sind nicht frei lizenziert. Unveränderte Weitergabe und Berichte sind erlaubt; veränderte Fassungen brauchen einen eigenen Namen und ein eigenes Logo. Siehe [`MARKE.md`](MARKE.md).
-- Was du mit Stundenwerk erstellst (Klassenarbeiten, Arbeitsblätter, Briefe), gehört dir.
+- Der Name „Pultfuchs“, das Logo und die Wortmarke sind nicht frei lizenziert. Unveränderte Weitergabe und Berichte sind erlaubt; veränderte Fassungen brauchen einen eigenen Namen und ein eigenes Logo. Siehe [`MARKE.md`](MARKE.md).
+- Was du mit Pultfuchs erstellst (Klassenarbeiten, Arbeitsblätter, Briefe), gehört dir.
 
 ---
 
@@ -757,7 +761,7 @@ Nützlich in Claude:
 | Eingabe | Wirkung |
 |---|---|
 | `/` | Liste aller Befehle, weitertippen zum Filtern |
-| `/stundenwerk:neuigkeiten` | was ist neu? |
+| `/pultfuchs:neuigkeiten` | was ist neu? |
 | `/memory` | geladene CLAUDE.md-Dateien |
 | `/plugin` | Plugins und Updates verwalten |
 | `/status` | aktive Einstellungen |
@@ -776,13 +780,13 @@ Du kannst Claude auch in normaler Sprache sagen, was es tun soll, etwa *„Zeig 
 ### B.1 Aufbau
 
 ```text
-Stundenwerk.skill/                       ← dieses Repo = Plugin-Marketplace
-├── .claude-plugin/marketplace.json      ← Katalog: Marketplace „stundenwerk“, Plugin „stundenwerk“
+Pultfuchs.skill/                       ← dieses Repo = Plugin-Marketplace
+├── .claude-plugin/marketplace.json      ← Katalog: Marketplace „stundenwerk“, Plugin „pultfuchs“
 ├── plugins/stundenwerk/
 │   ├── .claude-plugin/plugin.json       ← Name, VERSION, Beschreibung, Links fürs Verzeichnis
 │   ├── .claude-plugin/icon.png          ← Icon im Claude-Verzeichnis
 │   ├── README.md, LICENSE               ← Beschreibung und Lizenz fürs Verzeichnis
-│   └── skills/<name>/SKILL.md           ← die Befehle (/stundenwerk:<name>)
+│   └── skills/<name>/SKILL.md           ← die Befehle (/pultfuchs:<name>)
 ├── vorlage/                             ← Schulordner-Vorlage inkl. /einrichten, Rules, Settings
 │   └── einrichtung/marketplace-quelle.txt  ← Repo-Adresse für /einrichten
 ├── CHANGELOG.md, ROADMAP.md
@@ -798,9 +802,9 @@ Die Aufteilung hat drei Gründe:
 - Rules und Settings liegen in der Vorlage, weil Plugins keine Rules oder CLAUDE.md mitbringen können und aus der Plugin-`settings.json` nur wenige Schlüssel übernommen werden. `/einrichten` installiert sie deshalb einmalig.
 - `/einrichten` ist ein Projekt-Skill der Vorlage und funktioniert deshalb schon, bevor das Plugin installiert ist.
 
-### B.2 Wo Stundenwerk veröffentlicht ist
+### B.2 Wo Pultfuchs veröffentlicht ist
 - GitHub: https://github.com/stundenwerk-skill/Stundenwerk.skill (öffentlich). Lehrkräfte brauchen kein GitHub-Konto, Updates laufen ohne Anmeldung. Das Repo enthält keine personenbezogenen Daten.
-- Claude-Verzeichnis: Das Plugin ist seit 14.12.2026 veröffentlicht (Version 1.3.4, verwaltet unter claude.ai/directory/manage, Ordner `plugins/stundenwerk`, Branch `main`). Lehrkräfte finden es direkt in Claude.
+- Claude-Verzeichnis: Das Plugin ist seit 14.12.2026 veröffentlicht (seit Version 2.0.0 als „Pultfuchs“, vorher „Stundenwerk“; verwaltet unter claude.ai/directory/manage, Ordner `plugins/stundenwerk`, Branch `main`). Lehrkräfte finden es direkt in Claude.
 - Richtlinien des Verzeichnisses: Im Plugin-Ordner dürfen keine Webadressen, E-Mail-Adressen, Installationsschritte, Shell-Befehle oder Namen von Agenten- und Einstellungsdateien stehen, auch keine Wörter wie „Link“, „Download“ oder „Portal“. Solche Angaben gehören in diese README. Neue Commits auf `main` holt das Verzeichnis etwa alle 6 Stunden ab; mit der Claude GitHub App geht es schneller.
 - Lehrkräfte bekommen den Link zur ZIP (`Code → Download ZIP`) und diese README.
 
@@ -809,7 +813,7 @@ Wer eine eigene Kopie für seine Schule betreibt, trägt die eigene Repo-Adresse
 ### B.3 Neue Version veröffentlichen
 1. Skills in `plugins/stundenwerk/skills/` ändern oder hinzufügen.
 2. Die Version in `plugins/stundenwerk/.claude-plugin/plugin.json` erhöhen (z. B. `1.3.0` → `1.4.0`). **Ohne neue Versionsnummer bekommen die Lehrkräfte die Änderung nicht.**
-3. `CHANGELOG.md` ergänzen und `plugins/stundenwerk/skills/neuigkeiten/SKILL.md` aktualisieren; das sehen die Lehrkräfte unter `/stundenwerk:neuigkeiten`. Was sie selbst tun müssen, gehört unter „Zu tun“.
+3. `CHANGELOG.md` ergänzen und `plugins/stundenwerk/skills/neuigkeiten/SKILL.md` aktualisieren; das sehen die Lehrkräfte unter `/pultfuchs:neuigkeiten`. Was sie selbst tun müssen, gehört unter „Zu tun“.
 4. `claude plugin validate .` ausführen, dann committen und pushen.
 5. Optional ein GitHub-Release mit Versionsnummer anlegen. Wer das Repo mit „Watch → Releases“ beobachtet, bekommt eine E-Mail.
 6. Kurz über den üblichen Kanal informieren (E-Mail, Moodle, Konferenz).
@@ -830,10 +834,12 @@ Nutzt die Schule Claude über eine Organisation, kann ein Admin über verwaltete
     }
   },
   "enabledPlugins": {
-    "stundenwerk@stundenwerk": true
+    "pultfuchs@stundenwerk": true
   }
 }
 ```
+
+Wer das schon für `stundenwerk@stundenwerk` eingerichtet hat, ändert den Eintrag unter `enabledPlugins` auf `pultfuchs@stundenwerk`. Verwaltete Einstellungen kann Claude Code bei der Umbenennung nicht selbst umschreiben; bis zur Änderung erscheint ein Hinweis.
 
 Details: [Manage plugins for your organization](https://code.claude.com/docs/en/plugins/org)
 
@@ -847,7 +853,7 @@ Details: [Manage plugins for your organization](https://code.claude.com/docs/en/
 ```bash
 claude plugin validate .
 claude plugin marketplace add ./          # lokaler Test-Marketplace
-claude plugin install stundenwerk@stundenwerk
+claude plugin install pultfuchs@stundenwerk
 ```
 Bei lokal hinzugefügten Marketplaces wirken Änderungen beim nächsten Start oder mit `/reload-plugins`.
 
@@ -856,6 +862,6 @@ Bei lokal hinzugefügten Marketplaces wirken Änderungen beim nächsten Start od
 Offizielle Dokumentation:
 [CLAUDE.md & Rules](https://code.claude.com/docs/en/memory) · [Skills](https://code.claude.com/docs/en/skills) · [Settings](https://code.claude.com/docs/en/settings) · [Permissions](https://code.claude.com/docs/en/permissions) · [Plugins](https://code.claude.com/docs/en/plugins) · [Marketplace erstellen](https://code.claude.com/docs/en/plugin-marketplaces) · [Marketplace hosten & Updates](https://code.claude.com/docs/en/plugins/host-marketplace)
 
-*Stundenwerk © 2026 Nedim Boztepe und Mitwirkende · Inhalte: CC BY-NC-SA 4.0 (kostenlos für Lehrkräfte, kommerziell nur mit Lizenz) · Skripte: MIT · Name und Logo: siehe MARKE.md*
+*Pultfuchs © 2026 Nedim Boztepe und Mitwirkende · Inhalte: CC BY-NC-SA 4.0 (kostenlos für Lehrkräfte, kommerziell nur mit Lizenz) · Skripte: MIT · Name und Logo: siehe MARKE.md*
 
 *Alle Inhalte sind Arbeitshilfen ohne Gewähr. Maßgeblich sind die jeweils gültigen Vorschriften (Schulgesetze, Verordnungen, Lehrpläne deines Landes) und die Vorgaben deiner Schule.*

@@ -3,12 +3,23 @@ name: neuigkeiten
 description: Zeigt, was in der aktuellen Version der Schul-Befehle neu ist und ob etwas zu tun ist. Nutzen, wenn die Lehrkraft fragt, was neu ist, was sich geändert hat oder welche Version installiert ist.
 ---
 
-> **Qualität (verbindlich):** Nichts erfinden – keine Studien, Zahlen, Lehrplan-Nummern, Paragrafen oder Quellen ohne Beleg; Unsicheres offen sagen und mit „[prüfen]“ kennzeichnen. Fehlen Angaben, die das Ergebnis inhaltlich verändern, oder widersprechen sich Anfrage und Dateien: **zuerst nachfragen** (max. 3 kurze Fragen), statt zu raten. Pädagogische Begründungen nur mit gut belegten Prinzipien (Skill `stundenwerk:unterricht`, `evidenz.md`). Verständlich für die Zielgruppe schreiben, Lösungen nachrechnen, am Ende „Bitte prüfen:“ mit offenen Punkten. Sprache: Schülermaterial passend zur Klassenstufe nach `sprache.md`, Texte für Erwachsene nach `schreibstil.md`. Ausführlich: `qualitaet.md` im Skill `stundenwerk:unterricht`.
+> **Qualität (verbindlich):** Nichts erfinden – keine Studien, Zahlen, Lehrplan-Nummern, Paragrafen oder Quellen ohne Beleg; Unsicheres offen sagen und mit „[prüfen]“ kennzeichnen. Fehlen Angaben, die das Ergebnis inhaltlich verändern, oder widersprechen sich Anfrage und Dateien: **zuerst nachfragen** (max. 3 kurze Fragen), statt zu raten. Pädagogische Begründungen nur mit gut belegten Prinzipien (Skill `pultfuchs:unterricht`, `evidenz.md`). Verständlich für die Zielgruppe schreiben, Lösungen nachrechnen, am Ende „Bitte prüfen:“ mit offenen Punkten. Sprache: Schülermaterial passend zur Klassenstufe nach `sprache.md`, Texte für Erwachsene nach `schreibstil.md`. Ausführlich: `qualitaet.md` im Skill `pultfuchs:unterricht`.
 
 Zeige der Lehrkraft in einfacher Sprache, was neu ist. Nutze genau die Angaben unten, erfinde nichts dazu.
 Danach: Wenn unter „Zu tun“ etwas steht, biete an, es direkt zu erledigen.
 
-## Aktuelle Version: 1.3.4 (14.12.2026)
+## Aktuelle Version: 2.0.0 (14.12.2026)
+
+**Neuer Name: Pultfuchs**
+- Die Befehle hießen bisher „Stundenwerk“ und heißen jetzt **Pultfuchs**. Der alte Name ist bereits für jemand anderen als Marke angemeldet.
+- Alle Befehle beginnen jetzt mit `pultfuchs:` statt mit `stundenwerk:`, zum Beispiel `/pultfuchs:klassenarbeit`. Tipp: `/pult` tippen und den Befehl auswählen.
+- Was die Befehle tun, bleibt gleich. Deine eigenen Dateien (Profile, Logbücher, Klassenarbeiten) ändern sich nicht.
+
+**Zu tun (2.0.0)**
+- In den Regeln und Profilen, die bei der Einrichtung in deinem Schulordner angelegt wurden, steht an einigen Stellen noch `stundenwerk:`. Ersetze es dort durch `pultfuchs:`. Claude kann das für dich erledigen. Wo diese Dateien liegen, steht in der Anleitung des Projekts im Abschnitt „Updates und Neuigkeiten“.
+- Verteilt deine Schule die Befehle zentral, muss die Person, die das betreut, den neuen Namen dort eintragen (Anleitung des Projekts, Anhang B).
+
+## Version 1.3.4 (14.12.2026)
 
 Kleine technische Anpassungen für das Claude-Verzeichnis. Für dich ändert sich nichts.
 
@@ -32,9 +43,9 @@ Kleine technische Anpassungen für das Claude-Verzeichnis. Für dich ändert sic
 ## Version 1.3.0 (25.11.2026)
 
 **Neu: Qualitätsregeln**
-- Stundenwerk erfindet nichts: keine Studien, Zahlen, Lehrplan-Nummern oder Paragrafen ohne Beleg. Unsicheres wird mit „[prüfen]“ markiert.
+- Pultfuchs erfindet nichts: keine Studien, Zahlen, Lehrplan-Nummern oder Paragrafen ohne Beleg. Unsicheres wird mit „[prüfen]“ markiert.
 - Pädagogische Vorschläge werden mit gut belegten Lernprinzipien begründet (z. B. Abrufübung, verteiltes Üben).
-- Fehlen wichtige Angaben, fragt Stundenwerk zuerst nach (höchstens 3 kurze Fragen), statt zu raten.
+- Fehlen wichtige Angaben, fragt Pultfuchs zuerst nach (höchstens 3 kurze Fragen), statt zu raten.
 - Am Ende längerer Ergebnisse steht „Bitte prüfen:“ mit den Punkten, die du gegenlesen solltest.
 
 **Zu tun (1.3.0)**
@@ -42,10 +53,10 @@ Kleine technische Anpassungen für das Claude-Verzeichnis. Für dich ändert sic
 
 ## Version 1.2.0 (25.11.2026)
 
-**Neu: Stundenwerk gilt für alle 16 Bundesländer**
+**Neu: Pultfuchs gilt für alle 16 Bundesländer**
 - Länderprofile mit Lehrplan, Schularten, Abschlüssen und Regeln für Leistungsnachweise (z. B. Schulaufgabe in Bayern).
 - Eigene, geprüfte Angaben in `_Schule/Landesvorgaben.md` haben Vorrang.
-- Umbenannt: `/stundenwerk:kurztest` (vorher Wiederholungsarbeit), `/stundenwerk:praesentation` (vorher GFS), Ordner `_Lehrplan/` (vorher `_Bildungsplan/`).
+- Umbenannt: `/pultfuchs:kurztest` (vorher Wiederholungsarbeit), `/pultfuchs:praesentation` (vorher GFS), Ordner `_Lehrplan/` (vorher `_Bildungsplan/`).
 
 **Zu tun (1.2.0)**
 - Im Schulprofil die Zeile „Bundesland: …“ ergänzen, falls sie fehlt.
@@ -55,10 +66,10 @@ Kleine technische Anpassungen für das Claude-Verzeichnis. Für dich ändert sic
 
 **Neu**
 - Die Befehle aktualisieren sich jetzt automatisch, wenn Auto-Update eingeschaltet ist.
-- `/stundenwerk:neuigkeiten` (dieser Befehl) zeigt Änderungen an.
-- `/stundenwerk:neue-klasse` legt neue Klassen- oder Kursordner an.
-- `/stundenwerk:sichern` erstellt eine Sicherungskopie des Schulordners.
-- Das Paket heißt jetzt **Stundenwerk**. Alle Befehle beginnen mit `stundenwerk:`, z. B. `/stundenwerk:klassenarbeit`. Tipp: `/` tippen und den Anfang des Namens eingeben.
+- `/pultfuchs:neuigkeiten` (dieser Befehl) zeigt Änderungen an.
+- `/pultfuchs:neue-klasse` legt neue Klassen- oder Kursordner an.
+- `/pultfuchs:sichern` erstellt eine Sicherungskopie des Schulordners.
+- Alle Befehle bekamen eine gemeinsame Vorsilbe (heute `pultfuchs:`), z. B. `/pultfuchs:klassenarbeit`. Tipp: `/` tippen und den Anfang des Namens eingeben.
 
 **Zu tun**
 - Falls noch nicht geschehen: automatische Updates einschalten (siehe Anleitung des Projekts).
@@ -68,4 +79,4 @@ Kleine technische Anpassungen für das Claude-Verzeichnis. Für dich ändert sic
 - 1.0.0 (24.11.2026): erste Version mit 22 Befehlen (nur Baden-Württemberg).
 
 ## Schreibstil (verbindlich)
-Texte für Eltern, Kollegium oder die Lehrkraft nach `schreibstil.md` (Skill `stundenwerk:unterricht`) schreiben: Ergebnis zuerst, alle Fakten (Was? Wann? Wo? Wer? Was ist zu tun, bis wann?), aktiv formulieren, keine Floskeln und keine aufgeblasenen Wörter, Fettdruck nur für Fristen, Beträge und Treffpunkte. Vor der Ausgabe die Prüfschritte aus `schreibstil.md` durchgehen.
+Texte für Eltern, Kollegium oder die Lehrkraft nach `schreibstil.md` (Skill `pultfuchs:unterricht`) schreiben: Ergebnis zuerst, alle Fakten (Was? Wann? Wo? Wer? Was ist zu tun, bis wann?), aktiv formulieren, keine Floskeln und keine aufgeblasenen Wörter, Fettdruck nur für Fristen, Beträge und Treffpunkte. Vor der Ausgabe die Prüfschritte aus `schreibstil.md` durchgehen.

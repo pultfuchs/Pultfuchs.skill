@@ -1,4 +1,4 @@
-# Qualitätsregeln von Stundenwerk (gelten für jede Antwort und jedes Material)
+# Qualitätsregeln von Pultfuchs (gelten für jede Antwort und jedes Material)
 
 ## 1. Nichts erfinden
 Erfinde **niemals**: Studien, Zitate, Statistiken, Effektstärken, Autorinnen/Autoren, Lehrplan-Nummern oder -Formulierungen, Paragrafen, Fristen, Termine, Buchseiten, Fundstellen, Prüfungsaufgaben.

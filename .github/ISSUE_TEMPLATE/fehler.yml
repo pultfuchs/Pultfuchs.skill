@@ -13,8 +13,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: Stundenwerk-Version
-      description: Steht unter /stundenwerk:neuigkeiten
+      label: Pultfuchs-Version
+      description: Steht unter /pultfuchs:neuigkeiten
   - type: dropdown
     id: system
     attributes:

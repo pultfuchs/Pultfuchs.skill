@@ -1,15 +1,18 @@
 {
   "name": "stundenwerk",
-  "description": "Stundenwerk – KI-Kollegium für Lehrkräfte in allen 16 Bundesländern",
+  "description": "Pultfuchs – KI-Kollegium für Lehrkräfte in allen 16 Bundesländern",
   "owner": {
     "name": "Nedim Boztepe",
-    "email": "stundenwerk.skill@gmail.com"
+    "email": "pultfuchs.skill@gmail.com"
   },
   "plugins": [
     {
-      "name": "stundenwerk",
+      "name": "pultfuchs",
       "source": "./plugins/stundenwerk",
-      "description": "25 Skills für Lehrkräfte in Deutschland mit Länderprofilen für alle 16 Bundesländer: /stundenwerk:stunde, /stundenwerk:klassenarbeit, /stundenwerk:vertretung u. v. m."
+      "description": "25 Skills für Lehrkräfte in Deutschland mit Länderprofilen für alle 16 Bundesländer: /pultfuchs:stunde, /pultfuchs:klassenarbeit, /pultfuchs:vertretung u. v. m."
     }
-  ]
+  ],
+  "renames": {
+    "stundenwerk": "pultfuchs"
+  }
 }
