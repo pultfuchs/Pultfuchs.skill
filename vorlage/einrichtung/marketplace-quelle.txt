@@ -1,1 +1,1 @@
-stundenwerk-skill/Stundenwerk.skill
+pultfuchs/Pultfuchs.skill

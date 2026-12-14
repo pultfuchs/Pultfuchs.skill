@@ -2,7 +2,7 @@
 
 Stand: 25. November 2026 · aktuelle Version: 1.3.4 (25 Befehle, 16 Länderprofile)
 
-Das ist ein Plan, kein Versprechen. Reihenfolge und Inhalt richten sich auch danach, was Lehrkräfte zurückmelden. Wünsche bitte als [Issue „Befehl-Wunsch“](https://github.com/stundenwerk-skill/Stundenwerk.skill/issues/new/choose) einreichen.
+Das ist ein Plan, kein Versprechen. Reihenfolge und Inhalt richten sich auch danach, was Lehrkräfte zurückmelden. Wünsche bitte als [Issue „Befehl-Wunsch“](https://github.com/pultfuchs/Pultfuchs.skill/issues/new/choose) einreichen.
 
 ## Was für jede neue Version gilt
 
@@ -82,4 +82,4 @@ Hausaufgabenplan, Sitzplan-Ideen ohne Namen, Klassenfahrt mit Kostenplan, Leseta
 
 ## Mitmachen
 
-Rückmeldungen, Fehler und Wünsche gehen über die [Issues](https://github.com/stundenwerk-skill/Stundenwerk.skill/issues) oder an pultfuchs.skill@gmail.com. Wie Beiträge funktionieren, steht in [CONTRIBUTING.md](CONTRIBUTING.md).
+Rückmeldungen, Fehler und Wünsche gehen über die [Issues](https://github.com/pultfuchs/Pultfuchs.skill/issues) oder an pultfuchs.skill@gmail.com. Wie Beiträge funktionieren, steht in [CONTRIBUTING.md](CONTRIBUTING.md).

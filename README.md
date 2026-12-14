@@ -154,7 +154,7 @@ Dein Schulordner kann beliebig heißen und überall liegen, auch in Google Drive
 3. Deinen Schulordner auswählen, z. B. `Dokumente/Schule`.
 4. Ins Eingabefeld tippen und abschicken:
    ```text
-   /plugin marketplace add stundenwerk-skill/Stundenwerk.skill
+   /plugin marketplace add pultfuchs/Pultfuchs.skill
    ```
 5. Nach der Bestätigung tippen:
    ```text
@@ -240,7 +240,7 @@ Damit ist die Einrichtung abgeschlossen. Lege danach nach und nach Lehrplan-Ausz
 
 ```bash
 # Plugin mit Updates
-claude plugin marketplace add stundenwerk-skill/Stundenwerk.skill
+claude plugin marketplace add pultfuchs/Pultfuchs.skill
 claude plugin install pultfuchs@stundenwerk
 # dann in Claude: /plugin → Marketplaces → stundenwerk → Enable auto-update
 
@@ -803,7 +803,7 @@ Die Aufteilung hat drei Gründe:
 - `/einrichten` ist ein Projekt-Skill der Vorlage und funktioniert deshalb schon, bevor das Plugin installiert ist.
 
 ### B.2 Wo Pultfuchs veröffentlicht ist
-- GitHub: https://github.com/stundenwerk-skill/Stundenwerk.skill (öffentlich). Lehrkräfte brauchen kein GitHub-Konto, Updates laufen ohne Anmeldung. Das Repo enthält keine personenbezogenen Daten.
+- GitHub: https://github.com/pultfuchs/Pultfuchs.skill (öffentlich). Lehrkräfte brauchen kein GitHub-Konto, Updates laufen ohne Anmeldung. Das Repo enthält keine personenbezogenen Daten.
 - Claude-Verzeichnis: Das Plugin ist seit 14.12.2026 veröffentlicht (seit Version 2.0.0 als „Pultfuchs“, vorher „Stundenwerk“; verwaltet unter claude.ai/directory/manage, Ordner `plugins/stundenwerk`, Branch `main`). Lehrkräfte finden es direkt in Claude.
 - Richtlinien des Verzeichnisses: Im Plugin-Ordner dürfen keine Webadressen, E-Mail-Adressen, Installationsschritte, Shell-Befehle oder Namen von Agenten- und Einstellungsdateien stehen, auch keine Wörter wie „Link“, „Download“ oder „Portal“. Solche Angaben gehören in diese README. Neue Commits auf `main` holt das Verzeichnis etwa alle 6 Stunden ab; mit der Claude GitHub App geht es schneller.
 - Lehrkräfte bekommen den Link zur ZIP (`Code → Download ZIP`) und diese README.
@@ -829,7 +829,7 @@ Nutzt die Schule Claude über eine Organisation, kann ein Admin über verwaltete
 {
   "extraKnownMarketplaces": {
     "stundenwerk": {
-      "source": { "source": "github", "repo": "stundenwerk-skill/Stundenwerk.skill" },
+      "source": { "source": "github", "repo": "pultfuchs/Pultfuchs.skill" },
       "autoUpdate": true
     }
   },

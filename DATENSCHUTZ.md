@@ -24,4 +24,4 @@ Pultfuchs ist für Lehrkräfte gedacht, nicht für Schülerinnen und Schüler. B
 
 Nedim Boztepe, pultfuchs.skill@gmail.com
 
-Fragen zum Datenschutz kannst du per E-Mail oder als Issue im Repository stellen: https://github.com/stundenwerk-skill/Stundenwerk.skill/issues
+Fragen zum Datenschutz kannst du per E-Mail oder als Issue im Repository stellen: https://github.com/pultfuchs/Pultfuchs.skill/issues
