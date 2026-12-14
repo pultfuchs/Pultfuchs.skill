@@ -12,7 +12,7 @@ Wenn ein Dateipfad genannt ist: die Stundenplanung lesen und das Tafelbild darau
 
 Anforderungen:
 - Überschrift mit Datum-Platzhalter
-- klare Gliederung (links: Problem/Beispiel, Mitte: Erkenntnis, rechts: Übung – oder passend zum Fach)
+- klare Gliederung (Spalte 1: Problem/Beispiel, Spalte 2: Erkenntnis, Spalte 3: Übung – oder passend zum Fach)
 - ein eingerahmter **Merksatz** (max. 2 Sätze, Fachbegriffe fett)
 - ein durchgerechnetes bzw. ausgeführtes Beispiel
 - Farbhinweise in Klammern (z. B. [rot], [blau]) für die Tafel

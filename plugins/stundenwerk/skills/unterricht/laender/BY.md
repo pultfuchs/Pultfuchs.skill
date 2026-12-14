@@ -1,7 +1,7 @@
 # Bayern (BY)
 
 ## Lehrpläne
-- **LehrplanPLUS** für alle allgemeinbildenden Schularten, kompetenzorientiert, mit Serviceteil (illustrierende Aufgaben, Materialien). Portal: LehrplanPLUS-Website (Herausgeber: ISB – Staatsinstitut für Schulqualität und Bildungsforschung)
+- **LehrplanPLUS** für alle allgemeinbildenden Schularten, kompetenzorientiert, mit Serviceteil (illustrierende Aufgaben, Materialien). (Herausgeber: ISB – Staatsinstitut für Schulqualität und Bildungsforschung)
 - Zentral: **15 fächerübergreifende Bildungs- und Erziehungsziele** (z. B. Werteerziehung, Medienbildung) – Bezug wie Leitperspektiven ausweisen
 - Neues Erscheinungsbild des LehrplanPLUS ab 2026/27
 

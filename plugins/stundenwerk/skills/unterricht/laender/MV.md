@@ -1,7 +1,7 @@
 # Mecklenburg-Vorpommern (MV)
 
 ## Lehrpläne
-- **Rahmenpläne** für allgemeinbildende und berufliche Schulen; Download über den Bildungsserver Mecklenburg-Vorpommern
+- **Rahmenpläne** für allgemeinbildende und berufliche Schulen; veröffentlicht vom Bildungsserver Mecklenburg-Vorpommern
 
 ## Schularten Sek I
 Regionale Schule, Gesamtschule, Gymnasium; Orientierungsstufe Klassen 5/6 [prüfen].

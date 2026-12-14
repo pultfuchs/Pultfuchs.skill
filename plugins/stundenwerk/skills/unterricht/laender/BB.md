@@ -2,7 +2,7 @@
 
 ## Lehrpläne
 - **Rahmenlehrplan 1–10 Berlin-Brandenburg** (gemeinsam mit Berlin), Teile A, B (Sprach- und Medienbildung), C (Fächer)
-- Portal: Bildungsserver Berlin-Brandenburg (Rahmenlehrplan online)
+- Herausgeber: Bildungsserver Berlin-Brandenburg
 
 ## Schularten Sek I
 Oberschule, Gesamtschule, Gymnasium; Grundschule Klassen 1–6.

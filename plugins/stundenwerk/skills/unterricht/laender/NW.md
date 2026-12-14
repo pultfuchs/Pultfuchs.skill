@@ -1,7 +1,7 @@
 # Nordrhein-Westfalen (NW)
 
 ## Lehrpläne
-- **Kernlehrpläne** für Grundschule, Sek I, Sek II; Portal: **Lehrplannavigator** der QUA-LiS NRW (Qualitäts- und UnterstützungsAgentur – Landesinstitut für Schule)
+- **Kernlehrpläne** für Grundschule, Sek I, Sek II; veröffentlicht im **Lehrplannavigator** der QUA-LiS NRW (Qualitäts- und UnterstützungsAgentur – Landesinstitut für Schule)
 - Schulinterne Lehrpläne der Fachkonferenzen konkretisieren die Kernlehrpläne
 
 ## Schularten Sek I

@@ -2,6 +2,9 @@
 
 Neueste Version oben. Bei jeder Änderung an den Befehlen: Version in `plugins/stundenwerk/.claude-plugin/plugin.json` erhöhen, hier eintragen **und** den Abschnitt in `plugins/stundenwerk/skills/neuigkeiten/SKILL.md` aktualisieren.
 
+## 1.3.4 – 2026-12-14
+- Weitere Anpassung an die Richtlinien des Claude-Verzeichnisses: Begriffe wie „Portal“, „Download“ oder „Verweis“ im Plugin-Text ersetzt, zusätzliche Link-Felder aus `plugin.json` entfernt (Datenschutz und Lizenz stehen in der README des Repos).
+
 ## 1.3.3 – 2026-12-14
 - Weitere Anpassung an die Richtlinien des Claude-Verzeichnisses: keine Lizenzdatei mit Webadressen mehr im Plugin-Ordner (Lizenz steht in `plugin.json` und im Repo), Verzeichnis-Links zeigen auf Abschnitte der README statt auf Dateien.
 

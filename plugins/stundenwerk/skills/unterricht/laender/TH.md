@@ -1,7 +1,7 @@
 # Thüringen (TH)
 
 ## Lehrpläne
-- **Lehrpläne** für allgemeinbildende und berufsbildende Schulen in der Mediothek des **Thüringer Schulportals**
+- **Lehrpläne** für allgemeinbildende und berufsbildende Schulen in der Mediothek des Landes Thüringen
 
 ## Schularten Sek I
 Regelschule, Gemeinschaftsschule, Gesamtschule, Gymnasium.

@@ -1,7 +1,7 @@
 # Baden-Württemberg (BW)
 
 ## Lehrpläne
-- **Bildungsplan 2016** (teils überarbeitete Fassungen), getrennt für Grundschule, Gymnasium und Gemeinsamen Bildungsplan der Sekundarstufe I. Portal: Bildungsplan-Portal des Landes
+- **Bildungsplan 2016** (teils überarbeitete Fassungen), getrennt für Grundschule, Gymnasium und Gemeinsamen Bildungsplan der Sekundarstufe I. Herausgeber: Land Baden-Württemberg
 - Aufbau eines Fachplans: Leitgedanken → prozessbezogene Kompetenzen → Standards für inhaltsbezogene Kompetenzen (nummeriert, z. B. 3.1.2.1 (3))
 - **Leitperspektiven**: BNE (Bildung für nachhaltige Entwicklung), BTV (Toleranz und Akzeptanz von Vielfalt), PG (Prävention und Gesundheitsförderung), BO (Berufliche Orientierung), MB (Medienbildung), VB (Verbraucherbildung); dazu Leitfaden Demokratiebildung
 - **Gymnasium G9 neu**: seit 2025/26 aufwachsend ab Klasse 5/6. Fachpläne werden schrittweise überarbeitet; bis dahin Bildungsplan 2016 plus „Lesehilfen“ des Kultusministeriums
@@ -22,7 +22,7 @@ Hauptschulabschluss (ESA), Realschulabschluss (MSA), Abitur.
 - Grundschule Kl. 3/4: keine Klassenarbeiten direkt nach Ferien bzw. nach Sonn-/Feiertagen
 
 ## Landeseigene KI-Werkzeuge
-F13 (im Landesportal SCHULE at BW), fAIrChat (Moodle), fobizz-Freigabe [Stand prüfen]
+F13 (über das Landesangebot SCHULE at BW), fAIrChat (in der Lernumgebung des Landes), fobizz-Freigabe [Stand prüfen]
 
 ## Sonstiges
 Halbjahresinformation statt Halbjahreszeugnis (außer Oberstufe Gymnasium). Rechtsgrundlage Schule: Schulgesetz für Baden-Württemberg (SchG), Ordnungsmaßnahmen § 90 SchG.

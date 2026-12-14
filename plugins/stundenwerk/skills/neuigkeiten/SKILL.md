@@ -8,7 +8,7 @@ description: Zeigt, was in der aktuellen Version der Schul-Befehle neu ist und o
 Zeige der Lehrkraft in einfacher Sprache, was neu ist. Nutze genau die Angaben unten, erfinde nichts dazu.
 Danach: Wenn unter „Zu tun“ etwas steht, biete an, es direkt zu erledigen.
 
-## Aktuelle Version: 1.3.3 (14.12.2026)
+## Aktuelle Version: 1.3.4 (14.12.2026)
 
 Kleine technische Anpassungen für das Claude-Verzeichnis. Für dich ändert sich nichts.
 
@@ -43,7 +43,7 @@ Kleine technische Anpassungen für das Claude-Verzeichnis. Für dich ändert sic
 ## Version 1.2.0 (25.11.2026)
 
 **Neu: Stundenwerk gilt für alle 16 Bundesländer**
-- Länderprofile mit Lehrplan-Portal, Schularten, Abschlüssen und Regeln für Leistungsnachweise (z. B. Schulaufgabe in Bayern).
+- Länderprofile mit Lehrplan, Schularten, Abschlüssen und Regeln für Leistungsnachweise (z. B. Schulaufgabe in Bayern).
 - Eigene, geprüfte Angaben in `_Schule/Landesvorgaben.md` haben Vorrang.
 - Umbenannt: `/stundenwerk:kurztest` (vorher Wiederholungsarbeit), `/stundenwerk:praesentation` (vorher GFS), Ordner `_Lehrplan/` (vorher `_Bildungsplan/`).
 

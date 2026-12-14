@@ -24,14 +24,14 @@ Alle Befehle folgen denselben Regeln. Stundenwerk erfindet keine Studien, Zahlen
 ## Was das Plugin tut und was nicht
 
 - Es besteht nur aus Anleitungen (Skills) in Textform und enthält keine Programme oder Zusatzdienste.
-- Es sendet keine Daten an Dienste außerhalb von Claude und lädt nichts aus dem Internet.
+- Es sendet keine Daten an Dienste außerhalb von Claude und lädt nichts nach.
 - Es liest und schreibt nur Dateien in dem Ordner, in dem die Lehrkraft arbeitet, etwa Stoffverteilungspläne, Logbuch und Klassenarbeiten.
 - `/stundenwerk:sichern` legt auf Wunsch eine Sicherungskopie des eigenen Schulordners an.
 - Personenbezogene Daten von Schülerinnen und Schülern gehören nicht hinein. Die Befehle arbeiten mit Kürzeln oder anonymisierten Angaben und weisen darauf hin.
 
 ## Einrichtung
 
-Die ausführliche Anleitung und die Ordnervorlage für den Schulordner stehen im Repository des Projekts (siehe „Repository“ im Verzeichniseintrag).
+Die ausführliche Anleitung und die Ordnervorlage für den Schulordner gehören zum Projekt. Wo sie zu finden sind, steht im Verzeichniseintrag.
 
 ## Lizenz
 

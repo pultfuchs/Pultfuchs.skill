@@ -18,7 +18,7 @@ Aufbau als Tabelle in Schülersprache (du-Form):
 
 - 6–12 Zeilen, vom Einfachen zum Schwierigen
 - Formulierungen konkret und überprüfbar („Ich kann die Steigung aus einem Steigungsdreieck ablesen“ statt „Ich verstehe Steigung“)
-- Spalte „Hier kann ich üben“: Buchseiten (falls Lehrwerk bekannt) oder Verweis auf ein Übungsblatt
+- Spalte „Hier kann ich üben“: Buchseiten (falls Lehrwerk bekannt) oder der Name eines Übungsblatts
 - Optional erstelle `Uebungen_Lernlandkarte.md` mit je 2 Übungen und Lösungen pro Zeile
 
 Speichern in der Einheit bzw. im Klassenarbeitsordner als `Lernlandkarte.md`.

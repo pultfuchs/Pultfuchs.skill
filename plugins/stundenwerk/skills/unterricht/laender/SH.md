@@ -3,7 +3,7 @@
 ## Lehrpläne
 - Die Lehrpläne heißen **Fachanforderungen**. Sie legen Kompetenzen bis zu bestimmten Jahrgangsstufen fest und verzichten auf kleinschrittige Detailvorgaben. Inhaltlich sollen sich Lernende in allen Fächern mit **Kernproblemen des gesellschaftlichen Lebens** auseinandersetzen.
 - Die Fachkonferenzen entwickeln daraus **schulinterne Fachcurricula** – diese immer mit einbeziehen.
-- Portal: Fachportal SH (Grundschule, Förderzentren, weiterführende Schulen)
+- Veröffentlicht vom Land Schleswig-Holstein (Grundschule, Förderzentren, weiterführende Schulen)
 
 ## Schularten Sek I
 Gemeinschaftsschule, Gymnasium; Förderzentren.

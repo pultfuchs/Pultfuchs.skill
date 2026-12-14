@@ -1,7 +1,7 @@
 {
   "name": "stundenwerk",
   "displayName": "Stundenwerk",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "description": "Stundenwerk – KI-Kollegium für Lehrkräfte in allen 16 Bundesländern: Unterrichtsplanung, Klassenarbeiten nach Landesvorgaben, Differenzierung, Korrektur, Klassenleitung. Länderprofile, Lehrplanbezug und Datenschutz eingebaut.",
   "author": {
     "name": "Nedim Boztepe"
@@ -22,9 +22,5 @@
     "germany"
   ],
   "license": "CC-BY-NC-SA-4.0",
-  "homepage": "https://github.com/stundenwerk-skill/Stundenwerk.skill",
-  "documentationUrl": "https://github.com/stundenwerk-skill/Stundenwerk.skill#readme",
-  "supportUrl": "https://github.com/stundenwerk-skill/Stundenwerk.skill/issues",
-  "privacyPolicyUrl": "https://github.com/stundenwerk-skill/Stundenwerk.skill#10-datenschutz",
-  "termsOfServiceUrl": "https://github.com/stundenwerk-skill/Stundenwerk.skill#lizenz-name-und-logo"
+  "homepage": "https://github.com/stundenwerk-skill/Stundenwerk.skill"
 }

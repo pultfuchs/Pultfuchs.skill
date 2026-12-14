@@ -2,7 +2,7 @@
 
 ## Lehrpläne
 - **Rahmenlehrplan 1–10 Berlin-Brandenburg** (gemeinsam mit Brandenburg), Teil A (Bildung und Erziehung), Teil B (fachübergreifende Kompetenzentwicklung: Sprachbildung, Medienbildung), Teil C (Fächer)
-- Portal: Bildungsserver Berlin-Brandenburg (Rahmenlehrplan online)
+- Herausgeber: Bildungsserver Berlin-Brandenburg
 - Gymnasiale Oberstufe: eigene Rahmenlehrpläne
 
 ## Schularten Sek I
