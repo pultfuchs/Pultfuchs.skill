@@ -8,7 +8,7 @@ argument-hint: "[Thema oder Themenbereich] [Form: Referat/Präsentation/Projekt/
 
 Erstelle Material für eine Präsentationsleistung zu: $ARGUMENTS
 
-Vorher lesen: Länderprofil (über den Skill `unterricht`), Klassenprofil (CLAUDE.md der Klasse), Stoffverteilungsplan.md, ggf. `_Schule/` (schulinterne Regeln).
+Vorher lesen: Länderprofil (über den Skill `unterricht`), Klassenprofil, Stoffverteilungsplan.md, ggf. `_Schule/` (schulinterne Regeln).
 - Verwende den **Begriff des Landes** (z. B. GFS in Baden-Württemberg, Komplexe Leistung in Sachsen, Referat/Präsentation in Bayern). Ist er unklar: „Präsentationsleistung“ schreiben.
 - Anzahl, Gewichtung und Rahmen regeln Landesvorgaben und Schule – nichts davon erfinden; wenn unbekannt, als „[Schulvorgabe prüfen]“ markieren.
 

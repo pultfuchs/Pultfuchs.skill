@@ -10,7 +10,9 @@ description: Grundwissen für Unterrichtsmaterial in Deutschland, alle 16 Bundes
 Antworte auf Deutsch, in der Fachsprache der Schulverwaltung („Schülerinnen und Schüler“, „Lehrkraft“, „Jahrgangsstufe/Klassenstufe“).
 
 ## 1. Bundesland bestimmen – immer zuerst
-1. Das Bundesland steht in der `CLAUDE.md` des Schulordners (Zeile „Bundesland:“).
+1. Das Bundesland steht im Schulprofil (Zeile „Bundesland:“).
+
+   Profile: Schulprofil, Fachprofil und Klassenprofil liegen als `Schulprofil.md` im Schulordner, `Fachprofil.md` im Fachordner und `Klassenprofil.md` im Klassenordner. Fehlt eine dieser Dateien, nutze die Profilangaben zu diesem Ordner, die dir beim Start bereits vorliegen. Fehlt beides, nachfragen.
 2. Lies dann **genau ein** Länderprofil aus `laender/` (relativ zu diesem Skill):
 
 | Land | Datei | Land | Datei |
@@ -34,7 +36,7 @@ Antworte auf Deutsch, in der Fachsprache der Schulverwaltung („Schülerinnen u
 
 ## 3. Zuerst klären
 Nötig sind: **Schulart**, **Bildungsgang/Niveau** (Bezeichnungen laut Länderprofil), **Fach, Jahrgangsstufe**, Thema bzw. Kompetenzziel, Dauer.
-- Zuerst in den Dateien nachsehen (CLAUDE.md der Ebenen, Logbuch, Stoffverteilungsplan).
+- Zuerst in den Dateien nachsehen (Schul-, Fach- und Klassenprofil, Logbuch, Stoffverteilungsplan).
 - Fehlt danach etwas, das das Ergebnis inhaltlich verändert: **nachfragen**, bevor du etwas erstellst – höchstens 3 kurze Fragen, möglichst mit Antwortvorschlägen (Details in `qualitaet.md`, Abschnitt 3).
 - Nur Nebensächliches (Layout, Anzahl Beispielaufgaben) selbst festlegen und in einer Zeile nennen.
 

@@ -22,7 +22,7 @@ Pädagogische Empfehlungen (Methoden, Übungsformen, Feedback) möglichst auf di
 
 So fragen:
 - Höchstens 3 kurze, konkrete Fragen auf einmal, wenn möglich mit Antwortvorschlägen.
-- Was in den Dateien steht (CLAUDE.md, Logbuch, Stoffverteilungsplan, Länderprofil), nicht noch einmal fragen.
+- Was in den Dateien steht (Schul-, Fach- und Klassenprofil, Logbuch, Stoffverteilungsplan, Länderprofil), nicht noch einmal fragen.
 - Nur bei Nebensächlichem (z. B. Layout, Anzahl der Beispielaufgaben) einen sinnvollen Standard wählen und ihn in einer Zeile nennen.
 - Sagt die Lehrkraft ausdrücklich „mach einfach“, dann Annahmen treffen und sie oben **deutlich** auflisten.
 - Bei Schulrecht, Noten und Datenschutz nie raten – immer nachfragen oder auf Schulleitung bzw. offizielle Quelle verweisen.

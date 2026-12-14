@@ -23,7 +23,7 @@ Vorgehen:
 Speichern in `Klassenarbeiten/KT-JJJJ-MM-TT-Thema/`:
 - `Test.md` (Version A)
 - `Test_B.md` (Version B, gleiche Schwierigkeit – für Sitznachbarn oder Nachschreiber)
-- `Loesung.md` (beide Versionen, Teilpunkte, Notenschlüssel-Vorschlag aus der Fach-CLAUDE.md)
+- `Loesung.md` (beide Versionen, Teilpunkte, Notenschlüssel-Vorschlag aus dem Fachprofil)
 
 Im Chat: Punktsumme, geschätzte Bearbeitungszeit, verwendeter Landesbegriff, Hinweis falls das Logbuch zu dünn war.
 

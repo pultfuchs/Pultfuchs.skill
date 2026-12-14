@@ -4,11 +4,11 @@ Gilt für alles, was Schülerinnen und Schüler lesen: Arbeitsblätter, Aufgaben
 
 ## 1. Zuerst die Lerngruppe bestimmen
 
-Vor dem Schreiben aus dem Klassenprofil (CLAUDE.md der Klasse) und dem Länderprofil ablesen:
+Vor dem Schreiben aus dem Klassenprofil und dem Länderprofil ablesen:
 - Klassenstufe, Schulart, Bildungsgang oder Niveau (G/M/E, Kurs, Zug)
 - Sprachstand: Anteil DaZ, Leseschwierigkeiten, Förderschwerpunkte (nur auf Klassenebene)
 - Welche Fachbegriffe die Klasse laut Logbuch und Stoffverteilungsplan schon kennt
-- Anrede laut Schulordner-CLAUDE.md (in der Sekundarstufe I meist „du“; in der Oberstufe richtet sich das nach der Schule)
+- Anrede laut Schulprofil (in der Sekundarstufe I meist „du“; in der Oberstufe richtet sich das nach der Schule)
 
 Fehlt die Klassenstufe oder das Niveau, nachfragen (siehe `qualitaet.md`). Nicht raten.
 

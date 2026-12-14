@@ -8,7 +8,12 @@ description: Zeigt, was in der aktuellen Version der Schul-Befehle neu ist und o
 Zeige der Lehrkraft in einfacher Sprache, was neu ist. Nutze genau die Angaben unten, erfinde nichts dazu.
 Danach: Wenn unter „Zu tun“ etwas steht, biete an, es direkt zu erledigen.
 
-## Aktuelle Version: 1.3.1 (25.11.2026)
+## Aktuelle Version: 1.3.2 (14.12.2026)
+
+**Geändert**
+- Neue Klassen bekommen ihr Profil jetzt in der Datei `Klassenprofil.md`, neue Fächer in `Fachprofil.md`. Deine bisherigen Profile funktionieren weiter, du musst nichts ändern.
+
+## Version 1.3.1 (25.11.2026)
 
 **Neu: Sprache passend zur Klasse**
 - Arbeitsblätter, Klassenarbeiten und Tests richten sich jetzt nach Klassenstufe, Niveau und Sprachstand deiner Klasse: kurze, klare Arbeitsaufträge mit dem Operator am Anfang, ein Auftrag pro Satz.
@@ -18,7 +23,7 @@ Danach: Wenn unter „Zu tun“ etwas steht, biete an, es direkt zu erledigen.
 - Elternbriefe und andere Texte für Erwachsene sind knapper und klarer, ohne Floskeln.
 
 **Zu tun (1.3.1)**
-- Die Regeln für normale Gespräche wurden angepasst. Wenn du sie auf dem neuesten Stand willst: neue ZIP laden, im neuen `vorlage`-Ordner `/einrichten` ausführen und bei den Regeln **ersetzen** wählen. Die Befehle selbst aktualisieren sich automatisch.
+- Die Regeln für normale Gespräche wurden angepasst. Wie du sie aktualisierst, steht in der Anleitung des Projekts im Abschnitt „Updates und Neuigkeiten“. Die Befehle selbst aktualisieren sich automatisch.
 
 ## Version 1.3.0 (25.11.2026)
 
@@ -29,7 +34,7 @@ Danach: Wenn unter „Zu tun“ etwas steht, biete an, es direkt zu erledigen.
 - Am Ende längerer Ergebnisse steht „Bitte prüfen:“ mit den Punkten, die du gegenlesen solltest.
 
 **Zu tun (1.3.0)**
-- Damit die Regeln auch in normalen Gesprächen ohne Befehl gelten: neue ZIP laden, im neuen `vorlage`-Ordner `/einrichten` ausführen und bei den Regeln **ersetzen** wählen.
+- Damit die Regeln auch in normalen Gesprächen ohne Befehl gelten: siehe Anleitung des Projekts, Abschnitt „Updates und Neuigkeiten“.
 
 ## Version 1.2.0 (25.11.2026)
 
@@ -39,7 +44,7 @@ Danach: Wenn unter „Zu tun“ etwas steht, biete an, es direkt zu erledigen.
 - Umbenannt: `/stundenwerk:kurztest` (vorher Wiederholungsarbeit), `/stundenwerk:praesentation` (vorher GFS), Ordner `_Lehrplan/` (vorher `_Bildungsplan/`).
 
 **Zu tun (1.2.0)**
-- In der `CLAUDE.md` des Schulordners die Zeile `- Bundesland: …` ergänzen, falls sie fehlt.
+- Im Schulprofil die Zeile „Bundesland: …“ ergänzen, falls sie fehlt.
 - Ordner `_Bildungsplan/` in den Fächern in `_Lehrplan/` umbenennen (Claude kann das für dich tun).
 
 ## Version 1.1.0 (24.11.2026)
@@ -52,8 +57,8 @@ Danach: Wenn unter „Zu tun“ etwas steht, biete an, es direkt zu erledigen.
 - Das Paket heißt jetzt **Stundenwerk**. Alle Befehle beginnen mit `stundenwerk:`, z. B. `/stundenwerk:klassenarbeit`. Tipp: `/` tippen und den Anfang des Namens eingeben.
 
 **Zu tun**
-- Falls noch nicht geschehen: Auto-Update einschalten (`/plugin` → Marketplaces → `stundenwerk` → Enable auto-update).
-- Wer vorher Version 1.0 hatte: Alte Kopien der Befehle in `~/.claude/skills/` entfernen. `/einrichten` im Schulordner bietet das an.
+- Falls noch nicht geschehen: automatische Updates einschalten (siehe Anleitung des Projekts).
+- Wer vorher Version 1.0 hatte: doppelte alte Befehle ohne Vorsilbe entfernen (siehe Anleitung des Projekts).
 
 ## Frühere Versionen
 - 1.0.0 (24.11.2026): erste Version mit 22 Befehlen (nur Baden-Württemberg).

@@ -1,6 +1,6 @@
 ---
 name: sichern
-description: Erstellt eine datierte Sicherungskopie (ZIP) des gesamten Schulordners und räumt alte Sicherungen auf – einfacher Ersatz für Git, ohne Vorkenntnisse.
+description: Erstellt eine datierte Sicherungskopie (ZIP) des gesamten Schulordners und räumt alte Sicherungen auf, ohne Vorkenntnisse.
 argument-hint: "[optional: Zielordner für die Sicherung]"
 disable-model-invocation: true
 ---
@@ -12,8 +12,8 @@ Erstelle eine Sicherung des Schulordners. Ziel: $ARGUMENTS (ohne Angabe: `Backup
 Vorgehen:
 1. Schulordner finden (der Ordner mit `_Schule/`, aktuell oder übergeordnet).
 2. ZIP-Datei erstellen: `Schule_JJJJ-MM-TT_HHMM.zip`
-   - macOS/Linux: `zip -r` ; Windows: PowerShell `Compress-Archive`
-   - **Ausschließen:** den Backup-Ordner selbst, `.git/`, Ordner `Schuelerdaten/`, `Noten/`, Dateien `*Notenliste*`, `Foerderplan*`
+   - mit den Bordmitteln des Betriebssystems
+   - **Ausschließen:** den Backup-Ordner selbst, versteckte Systemordner, Ordner `Schuelerdaten/`, `Noten/`, Dateien `*Notenliste*`, `Foerderplan*`
 3. Größe und Anzahl der Dateien melden.
 4. Aufräumen: Wenn mehr als 10 Sicherungen im Zielordner liegen, die ältesten auflisten und **nach Bestätigung** löschen. Ist Löschen nicht erlaubt: Bescheid geben, die Lehrkraft löscht selbst.
 5. In einfacher Sprache erinnern:

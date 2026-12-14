@@ -10,14 +10,14 @@ Erstelle eine Klassenarbeit zum Thema: $ARGUMENTS
 
 Vorgehen:
 1. Länderprofil lesen (über den Skill `unterricht`): **Begriff** (z. B. Schulaufgabe in Bayern) und **Regeln** des Landes übernehmen (Ankündigung, Höchstzahl pro Tag/Woche, Anzahl je Fach). Mit „[prüfen]“ markierte Regeln nur als Hinweis nennen.
-2. Klassenprofil (CLAUDE.md der Klasse), Stoffverteilungsplan.md und die letzten 10 Einträge im Logbuch.md lesen.
+2. Klassenprofil, Stoffverteilungsplan.md und die letzten 10 Einträge im Logbuch.md lesen.
 3. Passende Lehrplan-Auszüge in `../_Lehrplan/` und Beispiele in `../_Beispiele/` lesen.
 4. Prüfen: Wurde alles, was abgefragt wird, laut Logbuch auch unterrichtet? Wenn nicht: nachfragen.
 5. Im Ordner `Klassenarbeiten/` einen neuen Unterordner `KAx-Thema/` anlegen mit:
    - `KA.md` (Version A)
    - `KA_B.md` (Version B, gleiche Schwierigkeit)
    - `Erwartungshorizont.md` (beide Versionen, Teilpunkte)
-   - `Uebersicht.md` (Tabelle: Aufgabe | Kompetenz/Lehrplanbezug | AFB | Punkte; dazu Zeitbedarf und Notenschlüssel-Vorschlag aus der Fach-CLAUDE.md)
+   - `Uebersicht.md` (Tabelle: Aufgabe | Kompetenz/Lehrplanbezug | AFB | Punkte; dazu Zeitbedarf und Notenschlüssel-Vorschlag aus dem Fachprofil)
 6. Jede Aufgabe: Operator, AFB (I/II/III), Punkte. Punktsumme prüfen.
    - Kopf: Fach, Klasse, Datum, Bearbeitungszeit, erlaubte Hilfsmittel, Gesamtpunktzahl (Vorlage `_Schule/Vorlagen/Kopf-Klassenarbeit.md`, falls vorhanden).
    - Aufgaben nach Schwierigkeit ordnen, Teilaufgaben a, b, c mit eigenen Punkten, Materialien als M1, M2 … benennen.

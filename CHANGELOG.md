@@ -2,6 +2,11 @@
 
 Neueste Version oben. Bei jeder Änderung an den Befehlen: Version in `plugins/stundenwerk/.claude-plugin/plugin.json` erhöhen, hier eintragen **und** den Abschnitt in `plugins/stundenwerk/skills/neuigkeiten/SKILL.md` aktualisieren.
 
+## 1.3.2 – 2026-12-14
+- Anpassung an die Richtlinien des Claude-Verzeichnisses: Der Plugin-Ordner enthält keine Installationsschritte, Shell-Befehle, Webadressen, E-Mail-Adressen oder Namen von Agenten- und Einstellungsdateien mehr. Installation und Links stehen weiter in der README des Repos.
+- Profile heißen jetzt `Schulprofil.md`, `Fachprofil.md` und `Klassenprofil.md`; `/stundenwerk:neue-klasse` legt sie so an. Bestehende Profile aus der Ordnervorlage funktionieren weiter.
+- `sichern` beschreibt die Sicherung ohne konkrete Befehle.
+
 ## 1.3.1 – 2026-11-25
 - **Sprache passend zur Klassenstufe:** neue Datei `unterricht/sprache.md` mit Richtwerten von Klasse 1 bis zur Oberstufe, Regeln für Arbeitsaufträge, Operatoren in Schülersprache, Aufbau von Fach- und Bildungssprache, Unterschied Einfache/Leichte Sprache (DIN 8581-1, DIN SPEC 33429), Lesbarkeits-Abschätzung (Wiener Sachtextformel) und Sprach-Check
 - **Klarer Schreibstil:** neue Datei `unterricht/schreibstil.md` für Texte an Eltern und Kollegium (ohne Floskeln, aufgeblasene Wörter und typische KI-Muster)

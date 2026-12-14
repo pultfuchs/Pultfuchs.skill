@@ -23,16 +23,16 @@ Alle Befehle folgen denselben Regeln. Stundenwerk erfindet keine Studien, Zahlen
 
 ## Was das Plugin tut und was nicht
 
-- Es besteht nur aus Anleitungen (Skills) in Textform. Es enthält keine Programme, keine Hooks und keine MCP-Server.
+- Es besteht nur aus Anleitungen (Skills) in Textform und enthält keine Programme oder Zusatzdienste.
 - Es sendet keine Daten an Dienste außerhalb von Claude und lädt nichts aus dem Internet.
 - Es liest und schreibt nur Dateien in dem Ordner, in dem die Lehrkraft arbeitet, etwa Stoffverteilungspläne, Logbuch und Klassenarbeiten.
-- `/stundenwerk:sichern` legt auf Wunsch eine ZIP-Sicherungskopie des eigenen Schulordners an.
+- `/stundenwerk:sichern` legt auf Wunsch eine Sicherungskopie des eigenen Schulordners an.
 - Personenbezogene Daten von Schülerinnen und Schülern gehören nicht hinein. Die Befehle arbeiten mit Kürzeln oder anonymisierten Angaben und weisen darauf hin.
 
 ## Einrichtung
 
-Die ausführliche Anleitung und die Ordnervorlage für den Schulordner stehen im Repository: https://github.com/stundenwerk-skill/Stundenwerk.skill
+Die ausführliche Anleitung und die Ordnervorlage für den Schulordner stehen im Repository des Projekts (Link „Repository“ im Verzeichniseintrag).
 
 ## Lizenz
 
-Die Inhalte stehen unter CC BY-NC-SA 4.0 und sind für Lehrkräfte kostenlos. Kommerzielle Nutzung ist nur mit Lizenz erlaubt; Kontakt: stundenwerk.skill@gmail.com. Der Name „Stundenwerk“ und das Logo gehören nicht zur freien Lizenz. © 2026 Nedim Boztepe.
+Die Inhalte stehen unter CC BY-NC-SA 4.0 und sind für Lehrkräfte kostenlos. Kommerzielle Nutzung ist nur mit Lizenz erlaubt; Kontakt über den Support-Link im Verzeichniseintrag. Der Name „Stundenwerk“ und das Logo gehören nicht zur freien Lizenz. © 2026 Nedim Boztepe.
