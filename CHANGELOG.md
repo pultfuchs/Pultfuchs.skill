@@ -5,7 +5,9 @@ Neueste Version oben. Bei jeder Änderung an den Befehlen: Version in `plugins/s
 ## 2.0.0 – 2026-12-14
 - **Neuer Name: Pultfuchs** (bisher Stundenwerk). Grund: Die Wortmarke „Stundenwerk“ wurde am 08.07.2026 von Dritten beim DPMA angemeldet (Klassen 9, 35, 42).
 - Plugin heißt `pultfuchs`, Befehle `/pultfuchs:…`. `marketplace.json` enthält `renames: { "stundenwerk": "pultfuchs" }`, damit bestehende Installationen automatisch umziehen.
-- Marketplace-Name (`stundenwerk`), Repository und Plugin-Ordner (`plugins/stundenwerk`) bleiben vorerst gleich, damit Updates und die Listung im Claude-Verzeichnis nicht abreißen. Installation jetzt: `pultfuchs@stundenwerk`.
+- Marketplace-Name (`stundenwerk`) und Plugin-Ordner (`plugins/stundenwerk`) bleiben vorerst gleich, damit Updates und die Listung im Claude-Verzeichnis nicht abreißen. Installation jetzt: `pultfuchs@stundenwerk`.
+- Repository umgezogen: jetzt `pultfuchs/Pultfuchs.skill`. Die alte Adresse `stundenwerk-skill/Stundenwerk.skill` leitet weiter.
+- Im Claude-Verzeichnis ist 2.0.0 noch nicht live: Die Namensänderung braucht eine Freigabe durch Anthropic (beantragt). Bis dahin bleibt dort Stundenwerk 1.3.4.
 - Neues Logo und neue Wortmarke.
 - Vorlage (`/einrichten`, Regeln, `CLAUDE.md`) auf den neuen Namen umgestellt. Bereits installierte Regeln aktualisieren sich nicht von selbst, siehe `neuigkeiten` unter „Zu tun“.
 

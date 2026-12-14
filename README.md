@@ -128,14 +128,16 @@ Programmierkenntnisse brauchst du nicht. Am einfachsten installierst du Pultfuch
 
 Pultfuchs ist im offiziellen Claude-Verzeichnis gelistet, für Claude Code, Cowork und die Claude-Apps. Du brauchst ein bezahltes Claude-Abo, z. B. Pro.
 
+> **Hinweis:** Im Verzeichnis steht das Plugin noch unter seinem alten Namen **Stundenwerk** (Version 1.3.4), bis Anthropic die Umbenennung freigibt. Wer den neuen Namen sofort haben will, nimmt den Weg [ohne Konsole](#einrichtung-in-der-claude-desktop-app-ohne-konsole).
+
 In der Claude-Desktop-App:
 1. Oben auf **Code** klicken und als Umgebung **Local** wählen.
 2. Deinen Schulordner auswählen, z. B. `Dokumente/Schule`.
 3. Auf das **+** neben dem Eingabefeld klicken, dann **Plugins → Browse plugins**.
-4. Nach **Pultfuchs** suchen und installieren. Bei der Frage nach dem Umfang „für dich“ wählen, dann gilt Pultfuchs in allen Ordnern.
-5. Testen: `/pult` tippen. Erscheinen die Pultfuchs-Befehle, ist das Plugin eingerichtet.
+4. Nach **Stundenwerk** suchen (nach der Umstellung: **Pultfuchs**) und installieren. Bei der Frage nach dem Umfang „für dich“ wählen, dann gilt Pultfuchs in allen Ordnern.
+5. Testen: `/stund` tippen (nach der Umstellung: `/pult`). Erscheinen die Befehle, ist das Plugin eingerichtet.
 
-Im Terminal geht es genauso: `claude` starten, `/plugin` tippen, im Reiter **Discover** nach Pultfuchs suchen und installieren.
+Im Terminal geht es genauso: `claude` starten, `/plugin` tippen, im Reiter **Discover** nach Stundenwerk (nach der Umstellung: Pultfuchs) suchen und installieren.
 
 Danach weiter wie im nächsten Abschnitt ab „Einmalig danach, im Schulordner“: Profil mit Bundesland anlegen, Klassen anlegen, loslegen.
 
@@ -804,7 +806,7 @@ Die Aufteilung hat drei Gründe:
 
 ### B.2 Wo Pultfuchs veröffentlicht ist
 - GitHub: https://github.com/pultfuchs/Pultfuchs.skill (öffentlich). Lehrkräfte brauchen kein GitHub-Konto, Updates laufen ohne Anmeldung. Das Repo enthält keine personenbezogenen Daten.
-- Claude-Verzeichnis: Das Plugin ist seit 14.12.2026 veröffentlicht (seit Version 2.0.0 als „Pultfuchs“, vorher „Stundenwerk“; verwaltet unter claude.ai/directory/manage, Ordner `plugins/stundenwerk`, Branch `main`). Lehrkräfte finden es direkt in Claude.
+- Claude-Verzeichnis: Das Plugin ist seit 14.12.2026 als „Stundenwerk“ (Version 1.3.4) veröffentlicht, verwaltet unter claude.ai/directory/manage, Ordner `plugins/stundenwerk`, Branch `main`. Version 2.0.0 mit dem neuen Namen hat das Verzeichnis abgelehnt („Name changed after publishing“); die Umbenennung ist bei Anthropic beantragt. Die Einreichung liest noch von der alten Adresse `stundenwerk-skill/Stundenwerk.skill`, die GitHub auf dieses Repository weiterleitet. Lehrkräfte finden es direkt in Claude.
 - Richtlinien des Verzeichnisses: Im Plugin-Ordner dürfen keine Webadressen, E-Mail-Adressen, Installationsschritte, Shell-Befehle oder Namen von Agenten- und Einstellungsdateien stehen, auch keine Wörter wie „Link“, „Download“ oder „Portal“. Solche Angaben gehören in diese README. Neue Commits auf `main` holt das Verzeichnis etwa alle 6 Stunden ab; mit der Claude GitHub App geht es schneller.
 - Lehrkräfte bekommen den Link zur ZIP (`Code → Download ZIP`) und diese README.
 
