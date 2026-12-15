@@ -440,3 +440,60 @@ Der wichtigste Punkt zuerst: Das Entfernen eines Markers ändert das Verhalten d
 Fehlerquelle ist weniger das einzelne Land als die Vorlage. Das Muster „max. 1 pro Tag, max. 3 pro Woche“ findet sich in Regelwerken der Jahre 2009 bis 2012 (RP 2009, HE 2011 mit einem Vorläufer von 2000, NI 2012, ST 2012) und in den sächsischen Schulordnungen. Die drei seit 2024 neu erlassenen Regelwerke zu Leistungsnachweisen in SL (2024), SH (2025) und MV (2026) setzen dagegen alle die Wochengrenze bei zwei. Bei jeder Neuregelung eines Landes ist deshalb damit zu rechnen, dass die geerbte Dreiergrenze falsch wird. Noch wichtiger als die Zahlen sind für die Skills die Begriffe: SL kennt keine „Klassenarbeit“, die bayerische Mittelschule keine „Schulaufgabe“, Thüringen zählt über zwei Tage statt über eine Woche, Hamburg über einen Monat. Ein Skill, der „Klassenarbeit, max. 1 pro Tag“ schreibt, liegt in diesen Ländern auch dann falsch, wenn die Wochenzahl stimmt.
 
 Daraus folgen zwei Änderungen am Profilschema. Jede Regelzeile sollte neben dem Paragrafen ein Stand-Datum tragen, etwa „(Stand 1.8.2026)“. Nur so lässt sich beim nächsten Durchgang erkennen, welche Zeilen ein Reformschuljahr überholt hat. Allein 2026/27 hat in BY, BB, MV und SN die hier geprüften Normen neu gefasst oder geändert. Außerdem sollte jedes Profil eine feste Zeile „Kürzere schriftliche Überprüfungen:“ bekommen. Die Prüfung hat für BE, BB, MV, SN und SL eigene amtliche Begriffe ergeben, die der `kurztest`-Skill bisher nicht findet. Die KI-Zeilen veralten am schnellsten: Alle sechzehn tragen „[Stand prüfen]“, und der Namenswechsel im Mai 2026 hat die vierzehn mit „telli“ auf einen Schlag überholt.
+
+
+---
+
+## Nachtrag 15.12.2026: Gegenlesen am amtlichen Text
+
+Im eingebauten Browser direkt in den Landesrechtsdatenbanken bzw. amtlichen Veröffentlichungen nachgelesen. Ergebnis je Land:
+
+### BE – amtlich gegengelesen 15.12.2026
+Quelle: gesetze.berlin.de, Sek I-VO Aktuelle Gesamtausgabe, letzte berücksichtigte Änderung: VO vom 31.07.2026 (GVBl. S. 787)
+§ 19 Abs. 2 Nr. 1: schriftliche Leistungen insb. Klassenarbeiten, schriftliche Kurzkontrollen, schriftliche Teile von Projektarbeiten, Schulleistungstests (wenn nach § 58 Abs. 6 SchulG als KA anerkannt)
+§ 19 Abs. 3: Fächer, Mindestzahl, Dauer: Anlage 4; Termine + inhaltliche Schwerpunkte spätestens 1 Woche vorher; an einem Tag nur eine KA; Gesamtkonferenz beschließt Grundsätze über Art, Umfang, Verteilung, Dauer; Fremdsprachen: 1 KA/Jahr durch mündl. Form ersetzbar; Nachschreibtermin.
+§ 19 Abs. 4: Kurzkontrollen schriftlich/mündlich/praktisch mind. 1x je Halbjahr in allen Fächern (Soll); Anzahl/Umfang: Fachkonferenz im Rahmen der GK-Grundsätze. (KEINE Sport-Ausnahme im aktuellen Text)
+
+### BW – amtlich gegengelesen 15.12.2026
+Quelle: landesrecht-bw.de, NVO Aktuelle Gesamtausgabe, "zuletzt geändert durch Artikel 15 der Verordnung vom 8. April 2026 (GBl. 2026 Nr. 48)"
+§ 9 Abs. 5: "gleichwertige Feststellung von Leistungen (GFS)"; Formen: schriftliche Hausarbeiten, Jahresarbeiten, Projekte (auch experimentell), Freiarbeit, Referate, mündliche (ggf. außerhalb Unterrichtszeit) Prüfungen, andere Präsentationen.
+S. 3: Leistung ganz/teilweise außerhalb des Unterrichts -> Präsentation + Reflexionsgespräch mit der Lehrkraft = wesentliche Bewertungsgrundlage.
+S. 4: Klassenlehrkraft koordiniert (Klassenkonferenz).
+S. 6: Pflicht 1 GFS/Schuljahr in Fach nach Wahl: Gymnasium Normalform ab Kl. 7, berufliche Gymnasien, Aufbaugymnasium mit Internat ab Kl. 8. Kl. 8 und 9 WRS, RS, GMS, SBBZ: BERECHTIGT (nicht verpflichtet).
+Kursstufe 3 GFS: nicht in NVO (AGVO/Leitfaden) – nicht amtlich gegengelesen.
+
+### HE – amtlich gegengelesen 15.12.2026
+Quelle: rv.hessenrecht.hessen.de, VOGSV Aktueller Gesamttext "Zum 15.12.2026 aktuellste verfügbare Fassung", letzte berücksichtigte Änderung: Art. 7 Gesetz vom 22. Juni 2026 (GVBl. 2026 Nr. 38); Fassung gültig ab 01.08.2026
+§ 28 Abs. 2 S. 3: grundsätzlich an einem Tag nur eine, in einer Unterrichtswoche nicht mehr als drei (Grundschule: zwei) schriftliche Arbeiten nach § 32 Abs. 2 je Schülerin/Schüler (außer berufliche Schulen mit Teilzeitunterricht); S. 4: gilt nicht in den Fällen des § 29 Abs. 1 Satz 1 (Nachholen versäumter LN).
+§ 28 Abs. 2 S. 1-2: gleichmäßig verteilen, Häufung vor Ferien vermeiden. Abs. 3: Schulkonferenz Grundsätze (§ 129 Nr. 5 HSchG).
+§ 33 Abs. 1: inhaltlicher Rahmen + Termine mind. 5 Unterrichtstage vorher (Vollzeit); Abs. 2: Rückgabe i. d. R. spätestens nach 3 Unterrichtswochen; vor Rückgabe/am Rückgabetag keine neue Arbeit im selben Fach; Abs. 3 Notenspiegel.
+
+### MV – amtlich gegengelesen 15.12.2026
+Quelle: landesrecht-mv.de, SchulG M-V Fassung vom 24.03.2025, gültig ab 01.08.2025
+§ 15 Abs. 1: An Regionalen Schulen und Integrierten und Kooperativen Gesamtschulen bilden Jgst. 5 und 6 die schulartunabhängige Orientierungsstufe; ausnahmsweise mit Grundschule verbunden.
+§ 15 Abs. 3: Schullaufbahnempfehlung Halbjahr 6; Gymnasium-Empfehlung bei Schnitt D/M/1. FS <= 2,5.
+§ 19 Abs. 1: Gymnasium umfasst Jgst. 7 bis 12. Abs. 2: Sport-/Musikgymnasien können Jgst. 5/6 als schulartunabhängige OS führen; Abs. 3: entsprechend je Schulamtsbereich ein Gymnasium mit Förderklassen für Hochbegabte.
+
+### NI – gegengelesen 15.12.2026
+- VORIS (voris.wolterskluwer-online.de): Erlass "Schriftliche Arbeiten in den allgemein bildenden Schulen" NICHT als geltendes Recht auffindbar; andere Erlasse verweisen auf den "jeweils geltenden RdErl." (z. B. KGS-Erlass, Rechtsstand 01.08.2023).
+- MK-Synopsen zu "Die Arbeit in der Oberschule"/"Realschule" (Stand 13.04.2026): RdErl. v. 22.3.2012 "außer Kraft getreten zum 31.07.2017".
+- MK: Entwurf Neufassung (Anhörungsfassung Stand 20.04.2026, Az. 36-83201), Anhörungsfrist bis 05.06.2026; Nr. 4 (1/Tag, 3/Woche) und Nr. 6 (Korrekturzeiten) inhaltsgleich. Verkündung nicht festgestellt.
+=> Grenzen und Korrekturzeiten derzeit ohne geltende Rechtsgrundlage; Orientierung an Erlass 2012 / Entwurf 2026.
+
+### SH – amtlich gegengelesen 15.12.2026
+Quelle: schleswig-holstein.de, PDF "Leistungsnachweise in der Sekundarstufe I", Erlass des MBWFK vom 4. Juni 2025 - III 3 - (amtliche Veröffentlichung; Hinweis im NBl. MBWFK 2025 S. 34)
+Ziff. 2: verweist auf § 2 ZVO vom 18. Juni 2018, zuletzt geändert durch Art. 4 VO vom 29. November 2024; Ziff. 5: § 63 Abs. 1 SchulG (Schulkonferenz)
+Ziff. 3 d: je Schülerin/Schüler max. 1 Klassenarbeit pro Tag, max. 2 pro Woche; Schulleitung koordiniert; Ausnahmen bei der Wochenzahl nur mit Genehmigung der Schulleiterin/des Schulleiters.
+Ziff. 3 f: Korrekturzeit max. 4 Unterrichtswochen (Ausnahmen mit Genehmigung SL); nächste KA im Fach erst nach Rückgabe/Besprechung, i. d. R. nicht vor 2 Wochen.
+Ziff. 3 g: >= 1/3 schlechter als ausreichend -> Genehmigung SL.
+Ziff. 6: in Kraft 1. August 2025, außer Kraft mit Ablauf 31. Juli 2030.
+
+### TH – amtlich gegengelesen 15.12.2026
+Quelle: landesrecht.thueringen.de, ThürSchulO, Aktuelle Gesamtausgabe, "zuletzt geändert durch Verordnung vom 6. Juni 2025 (GVBl. S. 179)"
+§ 58 Abs. 1: LN nach § 48 Abs. 1 S. 2 ThürSchulG; Art, Zahl, Umfang, Schwierigkeit, Gewichtung nach Schulart, Klassenstufe, Anforderungsebene/Kursart, Fach; nähere Festlegungen: Fachkonferenzen auf Grundlage der Lehrpläne, soweit Ministerium nichts geregelt.
+§ 58 Abs. 2: LN in Form von Klassenarbeiten und vergleichbaren komplexen Leistungen sowie anderen Formen; andere Formen i. d. R. Kurzkontrollen und sonstige Leistungen; komplexe Leistungen = Projekt; anerkannte Wettbewerbsleistungen.
+§ 58 Abs. 3: Anzahl je Halbjahr orientiert an Wochenstunden; mind. 3 LN (Soll); Sek I: D, M, 1. FS je mind. 1 Klassenarbeit (je Halbjahr); Nachholen entscheidet Lehrer.
+§ 58 Abs. 4: anzukündigen; an zwei aufeinanderfolgenden Unterrichtstagen insgesamt nur eine Klassenarbeit; Nachschreibarbeiten bleiben unberücksichtigt.
+
+### SL
+Amtsblatt-Server (amtsblatt.saarland.de) lieferte nur Fehler, auch für bekannte Ausgaben. Nr. 3.4.1 und 3.1.x über den Abdruck der Amtsblattseiten (Teil I vom 25.7.2024, S. 506 ff.) geprüft: Zahlen stimmen mit dem Profil überein; zusätzlich: ein weiterer GLN außerhalb des Klassenverbands zulässig, Ankündigungsfrist per Schulkonferenzbeschluss abänderbar. Marker bleibt.

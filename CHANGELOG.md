@@ -2,6 +2,14 @@
 
 Neueste Version oben. Bei jeder Änderung an den Befehlen: Version in `plugins/stundenwerk/.claude-plugin/plugin.json` erhöhen, hier eintragen **und** den Abschnitt in `plugins/stundenwerk/skills/neuigkeiten/SKILL.md` aktualisieren.
 
+## 2.0.2 – 2026-12-15
+- **Gegenlesen am amtlichen Text** (Landesrechtsdatenbanken BE, BW, HE, MV, TH; amtliche PDF SH; MK-Unterlagen NI): 10 von 12 nur aus Abdrucken belegten Stellen bestätigt bzw. berichtigt, „[prüfen]“ gestrichen. Offen bleiben SL (Amtsblatt-Server nicht erreichbar) und NI (Neufassung des Erlasses nicht verkündet).
+- **BW:** GFS amtlich „gleichwertige Feststellung von Leistungen“; Pflicht nur am Gymnasium ab Kl. 7 (Aufbaugymnasium ab Kl. 8, berufliches Gymnasium), an WRS/RS/GMS Kl. 8/9 freiwillig; Präsentation und Reflexionsgespräch bei Leistungen außerhalb des Unterrichts (§ 9 Abs. 5 NVO, Stand 8.4.2026). `praesentation` entsprechend berichtigt. Dazu § 8 NVO: Klassenarbeiten max. 1 pro Tag und 3 pro Woche (Soll), Wiederholungsarbeiten i. d. R. bis 20 Minuten; die frühere Angabe „ohne Ankündigung“ steht nicht in der NVO und ist gestrichen.
+- **TH:** § 58 ThürSchulO in der Fassung vom 6.6.2025: Klassenarbeiten und komplexe Leistungen, Kurzkontrollen; mind. 3 Leistungsnachweise je Halbjahr und Fach; Sek I mind. 1 Klassenarbeit je Halbjahr in D, M, 1. Fremdsprache; max. 1 Klassenarbeit an zwei aufeinanderfolgenden Unterrichtstagen.
+- **NI:** RdErl. „Schriftliche Arbeiten“ (2012) laut MK seit 31.7.2017 außer Kraft; Grenzen nur noch als Orientierung.
+- **HE:** VOGSV zuletzt geändert 22.6.2026; Ankündigung 5 Unterrichtstage, Rückgabe i. d. R. nach spätestens 3 Unterrichtswochen. **SH:** Korrekturzeit max. 4 Unterrichtswochen. **MV:** Gymnasium Jgst. 7–12. **BE:** keine Sport-Ausnahme bei Kurzkontrollen; § 20 GsVO bestätigt.
+- Belege: Nachtrag in `docs/pruefung-laenderprofile-2026-12.md`.
+
 ## 2.0.1 – 2026-12-15
 - **Länderprofile geprüft:** Alle 36 „[prüfen]“-Stellen am 14./15.12.2026 gegen Landesrecht abgeglichen: 11 bestätigt, 25 korrigiert oder ergänzt. Fundstellen mit Fassung stehen jetzt in den Zeilen.
 - **Wochenhöchstzahlen korrigiert:** BB, MV, SH und SL max. 2 pro Woche (vorher 3 bzw. offen); HH max. 2 pro Woche und 7 pro Monat, keine Tagesgrenze in der Sek I; TH max. 1 Klassenarbeit an zwei aufeinanderfolgenden Tagen.

@@ -23,7 +23,7 @@ Erstelle im Ordner `Praesentation/` der Klasse:
    - Hinweise zu KI-Nutzung und Eigenständigkeit (eigene Erklärung, Quellen offenlegen)
 
 3. `Bewertungsbogen.md`
-   - Kriterien in vier Bereichen: Inhalt/Fachlichkeit · Aufbau/Struktur · Präsentation/Medien · Kolloquium/Fachgespräch (nur wenn Land oder Schule es vorsehen; für die GFS in BW steht es nicht in der NVO, daher „[Schulvorgabe prüfen]“)
+   - Kriterien in vier Bereichen: Inhalt/Fachlichkeit · Aufbau/Struktur · Präsentation/Medien · Kolloquium/Fachgespräch (BW-GFS: Entsteht die Leistung ganz oder teilweise außerhalb des Unterrichts, verlangt § 9 Abs. 5 NVO Präsentation und Reflexionsgespräch als wesentliche Bewertungsgrundlage; andere Länder: nur, wenn Land oder Schule es vorsehen)
    - je Kriterium: Beschreibung, Punkte, kurzer Kommentarplatz
    - Gewichtung als Vorschlag kennzeichnen
 

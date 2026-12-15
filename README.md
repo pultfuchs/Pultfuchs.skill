@@ -11,7 +11,7 @@
 Damit die Vorbereitung am Schreibtisch schneller geht.</p>
 
 <p align="center">
-  <img alt="Version 2.0.1" src="https://img.shields.io/badge/version-2.0.1-2F4A3A">
+  <img alt="Version 2.0.2" src="https://img.shields.io/badge/version-2.0.2-2F4A3A">
   <img alt="Claude Code Plugin" src="https://img.shields.io/badge/Claude%20Code-Plugin-F2C14E">
   <img alt="Im Claude-Verzeichnis" src="https://img.shields.io/badge/Claude--Verzeichnis-gelistet-F2C14E">
   <img alt="16 Bundesländer" src="https://img.shields.io/badge/Bundesl%C3%A4nder-16-2F4A3A">

@@ -6,7 +6,7 @@ Stand: 15.12.2026. Abschnitt „Leistungsnachweise“ am 15.12.2026 gegen Landes
 - **Rahmenpläne** für allgemeinbildende und berufliche Schulen; veröffentlicht vom Bildungsserver Mecklenburg-Vorpommern
 
 ## Schularten Sek I
-Regionale Schule, Gesamtschule (integriert/kooperativ), Gymnasium (i. d. R. ab Kl. 7); schulartunabhängige Orientierungsstufe Kl. 5/6 an Regionalen Schulen und Gesamtschulen (§ 15 SchulG M-V); Ausnahmen ab Kl. 5: Sport-/Musikgymnasien, Hochbegabtenklassen. [prüfen]
+Regionale Schule, Gesamtschule (integriert/kooperativ), Gymnasium (Jgst. 7–12); schulartunabhängige Orientierungsstufe Kl. 5/6 an Regionalen Schulen und Gesamtschulen (§ 15 SchulG M-V); Kl. 5/6 am Gymnasium nur an Sport-/Musikgymnasien und je Schulamtsbereich einem Gymnasium mit Hochbegabtenklassen (§ 19 Abs. 2, 3 SchulG M-V; Fassung vom 24.3.2025).
 
 ## Abschlüsse
 Berufsreife (ESA), Mittlere Reife (MSA), Abitur.

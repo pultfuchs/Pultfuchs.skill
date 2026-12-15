@@ -12,9 +12,9 @@ Hauptschule, Realschule, Oberschule, Integrierte und Kooperative Gesamtschule, G
 Hauptschulabschluss (nach Jg. 9; ESA), Sekundarabschluss I – Hauptschulabschluss (nach Jg. 10), Sekundarabschluss I – Realschulabschluss (MSA), Erweiterter Sekundarabschluss I, Abitur (AVO-Sek I, Lesefassung Stand 13.9.2023).
 
 ## Leistungsnachweise
-- Rechtsgrundlage: Niedersächsisches Schulgesetz, Erlasse zu schriftlichen Arbeiten [aktuelle Fassung prüfen]
-- Klassenarbeiten bzw. bewertete schriftliche Arbeiten: max. **1 pro Schultag**, max. **3 pro Kalenderwoche**; gilt im Regelfall auch beim Nachholen versäumter Arbeiten (RdErl. „Schriftliche Arbeiten in den allgemein bildenden Schulen“ v. 22.3.2012, Nr. 4) [prüfen]
-- Korrekturzeiten (Soll-Höchstwerte): Primarbereich 1 Woche, Sek I 2 Wochen, Sek II 3 Wochen (RdErl. 2012 Nr. 6; unverändert im Entwurf der Neufassung 2026) [prüfen]
+- Rechtsgrundlage: Niedersächsisches Schulgesetz; Erlasse der Schulformen. Der RdErl. „Schriftliche Arbeiten in den allgemein bildenden Schulen“ v. 22.3.2012 ist laut Kultusministerium am 31.7.2017 außer Kraft getreten; eine Neufassung lag 2026 als Entwurf vor (Anhörung bis 5.6.2026)
+- Klassenarbeiten: Erlass 2012 und Entwurf 2026 sehen je max. **1 pro Schultag** und max. **3 pro Kalenderwoche** vor, im Regelfall auch beim Nachholen. Derzeit keine geltende Landesregel festgestellt: als Orientierung nennen, nicht als Vorschrift [prüfen: Neufassung in Kraft?]
+- Korrekturzeiten nach Erlass 2012 und Entwurf 2026 (Soll-Höchstwerte): Primarbereich 1 Woche, Sek I 2 Wochen, Sek II 3 Wochen; als Orientierung nennen [prüfen: Neufassung in Kraft?]
 
 ## Landeseigene KI-Werkzeuge
 AIS.chat (bis Mai 2026 „telli“) seit Februar 2026 [Stand prüfen]

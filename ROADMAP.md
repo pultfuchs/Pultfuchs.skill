@@ -1,6 +1,6 @@
 # Roadmap Pultfuchs
 
-Stand: 15. Dezember 2026 · aktuelle Version: 2.0.1 (25 Befehle, 16 Länderprofile)
+Stand: 15. Dezember 2026 · aktuelle Version: 2.0.2 (25 Befehle, 16 Länderprofile)
 
 Das ist ein Plan, kein Versprechen. Reihenfolge und Inhalt richten sich auch danach, was Lehrkräfte zurückmelden. Wünsche bitte als [Issue „Befehl-Wunsch“](https://github.com/pultfuchs/Pultfuchs.skill/issues/new/choose) einreichen.
 
@@ -18,7 +18,8 @@ In dieser Phase kommen keine neuen Befehle. Es geht darum, dass das Verzeichnis-
 
 - [ ] Aufnahme ins Claude-Verzeichnis abschließen: Rückfragen beantworten, erste Version veröffentlichen, Claude GitHub App für schnelle Updates verbinden
 - [x] Die „[prüfen]“-Stellen der Länderprofile gegen Landesrecht prüfen (2.0.1, 15.12.2026: 36 Stellen, 11 bestätigt, 25 korrigiert)
-- [ ] Die 12 Stellen, die nur aus Abdrucken belegt sind, am amtlichen Text gegenlesen und „[prüfen]“ streichen; KI-Zeilen der Länder prüfen
+- [x] Die 12 nur aus Abdrucken belegten Stellen am amtlichen Text gegenlesen (2.0.2: 10 bestätigt bzw. berichtigt)
+- [ ] Saarland (Leistungsbewertungserlass 2024) am Amtsblatt bestätigen; Niedersachsen: Neufassung des Erlasses „Schriftliche Arbeiten“ abwarten; KI-Zeilen der Länder prüfen
 - [ ] Die Quellen in `evidenz.md` einzeln gegenprüfen (Autor, Jahr, Kernaussage)
 - [ ] Für jedes Bundesland eine Lehrkraft finden, die das Profil gegenliest
 - [ ] Beispielanfragen mit erwarteten Ergebnissen für die wichtigsten Befehle anlegen, als Grundlage für Tests

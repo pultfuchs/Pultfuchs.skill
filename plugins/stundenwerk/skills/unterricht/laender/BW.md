@@ -18,9 +18,10 @@ Hauptschulabschluss (ESA), Realschulabschluss (MSA), Abitur.
 
 ## Leistungsnachweise
 - Rechtsgrundlage: **Notenbildungsverordnung (NVO)**
-- **Klassenarbeiten** und **schriftliche Wiederholungsarbeiten** (kürzer, zum unmittelbar vorangegangenen Stoff, ohne Ankündigung)
-- Klassenarbeiten i. d. R. ankündigen; max. **1 pro Tag**, möglichst **≤ 3 pro Woche**
-- **GFS** (gleichwertige Feststellung von Schülerleistungen, § 9 Abs. 5 NVO): 1 GFS pro Schuljahr in einem Fach nach Wahl – Gymnasium ab Kl. 7, Haupt-/Werkrealschule und Realschule Kl. 8 und 9; Kursstufe: 3 GFS in den ersten drei Halbjahren in drei zu wählenden Fächern (4. freiwillig). Formen z. B. Hausarbeit, Projekt, Referat, mündliche Prüfung. Ein Kolloquium steht nicht in der NVO (Schulpraxis); die Gewichtung gibt die Fachlehrkraft zu Unterrichtsbeginn bekannt [prüfen]
+- **Klassenarbeiten** und **schriftliche Wiederholungsarbeiten** (zum Stoff der unmittelbar vorangegangenen Stunden, i. d. R. bis zu 20 Minuten; § 8 Abs. 2 NVO)
+- Klassenarbeiten: an einem Tag soll max. **1**, in einer Woche sollen max. **3** geschrieben werden; vor Rückgabe und Besprechung keine neue schriftliche Arbeit im selben Fach (§ 8 Abs. 3 NVO, Stand 8.4.2026). Eine Ankündigungsfrist nennt die NVO nicht; Schulvorgaben beachten
+- **GFS** (gleichwertige Feststellung von Leistungen, § 9 Abs. 5 NVO, zuletzt geändert 8.4.2026): **Pflicht** 1 GFS pro Schuljahr in einem Fach nach Wahl am Gymnasium ab Kl. 7 (Aufbaugymnasium mit Internat ab Kl. 8) und am beruflichen Gymnasium; in Kl. 8 und 9 von Werkrealschule, Realschule und Gemeinschaftsschule **freiwillig** (Recht, keine Pflicht). Formen: schriftliche Hausarbeit, Jahresarbeit, Projekt, Referat, mündliche Prüfung, andere Präsentationen. Entsteht die Leistung ganz oder teilweise außerhalb des Unterrichts: Präsentation und Reflexionsgespräch mit der Lehrkraft, beide wesentliche Grundlage der Bewertung. Die Klassenlehrkraft koordiniert die Termine.
+- Kursstufe: 3 GFS in den ersten drei Halbjahren (4. freiwillig) – steht nicht in der NVO, sondern in den Abiturregeln (KM-Leitfaden Abitur 2028) [prüfen]
 - Grundschule Kl. 3/4: keine Klassenarbeiten direkt nach Ferien bzw. nach Sonn-/Feiertagen
 
 ## Landeseigene KI-Werkzeuge

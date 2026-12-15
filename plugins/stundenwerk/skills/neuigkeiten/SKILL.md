@@ -8,7 +8,16 @@ description: Zeigt, was in der aktuellen Version der Schul-Befehle neu ist und o
 Zeige der Lehrkraft in einfacher Sprache, was neu ist. Nutze genau die Angaben unten, erfinde nichts dazu.
 Danach: Wenn unter „Zu tun“ etwas steht, biete an, es direkt zu erledigen.
 
-## Aktuelle Version: 2.0.1 (15.12.2026)
+## Aktuelle Version: 2.0.2 (15.12.2026)
+
+**Länderregeln am amtlichen Text bestätigt**
+- Die noch offenen Angaben für Berlin, Baden-Württemberg, Hessen, Mecklenburg-Vorpommern, Schleswig-Holstein und Thüringen wurden direkt in den amtlichen Gesetzesdatenbanken der Länder nachgelesen und sind jetzt bestätigt.
+- **Baden-Württemberg:** Die GFS ist nur am Gymnasium Pflicht (ab Klasse 7). In Klasse 8 und 9 von Werkrealschule, Realschule und Gemeinschaftsschule ist sie freiwillig. Entsteht sie außerhalb des Unterrichts, gehören Präsentation und Reflexionsgespräch dazu.
+- **Thüringen:** Die Schulordnung wurde 2025 geändert: mindestens 3 Leistungsnachweise pro Halbjahr und Fach, in Deutsch, Mathematik und erster Fremdsprache mindestens eine Klassenarbeit pro Halbjahr.
+- **Niedersachsen:** Der Erlass zu schriftlichen Arbeiten gilt seit 2017 nicht mehr; eine Neufassung ist in Arbeit. Die bekannten Grenzen (1 pro Tag, 3 pro Woche) nennt Pultfuchs deshalb nur als Orientierung.
+- **Schleswig-Holstein:** Klassenarbeiten müssen nach höchstens 4 Unterrichtswochen korrigiert sein. **Hessen:** spätestens nach 3 Unterrichtswochen zurückgeben.
+
+## Version 2.0.1 (15.12.2026)
 
 **Länderregeln geprüft und korrigiert**
 - Die Angaben zu Klassenarbeiten und anderen Leistungsnachweisen wurden für alle 16 Bundesländer mit den Schulgesetzen, Verordnungen und Erlassen der Länder abgeglichen.

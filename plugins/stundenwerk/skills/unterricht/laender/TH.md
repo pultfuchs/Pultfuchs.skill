@@ -12,9 +12,9 @@ Regelschule, Gemeinschaftsschule, Gesamtschule, Gymnasium.
 Hauptschulabschluss / qualifizierender Hauptschulabschluss (ESA), Realschulabschluss (MSA), Abitur.
 
 ## Leistungsnachweise
-- Rechtsgrundlage: Thüringer Schulgesetz (ThürSchulG), Thüringer Schulordnung (ThürSchulO), v. a. § 58 (Leistungsnachweise), § 59 (Leistungsbewertung) [prüfen]
-- Leistungsnachweise: schriftlich, mündlich, praktisch; Art, Zahl, Umfang und Gewichtung nach Schulart, Klassenstufe, Fach und Lehrplan (§ 58 Abs. 1 ThürSchulO) [prüfen]
-- Klassenarbeiten: an Regelschule, Gymnasium, Gesamtschule angekündigt (Grundschule: kann); an **zwei aufeinanderfolgenden Tagen insgesamt max. 1** Klassenarbeit; keine Wochen-/Jahreshöchstzahl in der ThürSchulO (§ 58 Abs. 2 ThürSchulO) [prüfen]
+- Rechtsgrundlage: Thüringer Schulgesetz (ThürSchulG, § 48), Thüringer Schulordnung (ThürSchulO, zuletzt geändert 6.6.2025), v. a. § 58 (Leistungsnachweise), § 59 (Leistungsbewertung)
+- Leistungsnachweise: **Klassenarbeiten** und vergleichbare **komplexe Leistungen** (Projekte) sowie andere Formen, i. d. R. **Kurzkontrollen** und sonstige Leistungen; mind. 3 Leistungsnachweise je Halbjahr und Fach (Soll), Anzahl nach Wochenstunden; nähere Festlegungen treffen die Fachkonferenzen auf Grundlage der Lehrpläne (§ 58 Abs. 1–3 ThürSchulO)
+- Klassenarbeiten: Sek I in Deutsch, Mathematik und 1. Fremdsprache mind. 1 je Halbjahr; immer anzukündigen; an **zwei aufeinanderfolgenden Unterrichtstagen insgesamt max. 1** Klassenarbeit, Nachschreibarbeiten zählen nicht mit; keine Wochen- oder Jahreshöchstzahl (§ 58 Abs. 3, 4 ThürSchulO)
 
 ## Landeseigene KI-Werkzeuge
 AIS.chat (bis Mai 2026 „telli“) an öffentlichen Schulen (2026) [Stand prüfen]
