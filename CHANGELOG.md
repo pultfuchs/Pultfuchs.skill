@@ -2,6 +2,13 @@
 
 Neueste Version oben. Bei jeder Änderung an den Befehlen: Version in `plugins/stundenwerk/.claude-plugin/plugin.json` erhöhen, hier eintragen **und** den Abschnitt in `plugins/stundenwerk/skills/neuigkeiten/SKILL.md` aktualisieren.
 
+## 2.0.3 – 2026-12-15
+- **BW Kursstufe:** § 7 AGVO (zuletzt geändert 4.2.2025): GFS in drei gewählten Fächern in Halbjahr 1–3, vierte freiwillig; Klassenarbeiten Leistungsfächer mind. 2/Halbjahr (4. HJ: 1), Basisfächer mind. 1/Halbjahr. Marker gestrichen.
+- **BY Mittelschule:** § 12 MSO (Text gilt ab 15.12.2026): keine Zahl je Fach, Festlegungen der Lehrerkonferenz; Projektarbeit Jgst. 5–7. Marker gestrichen.
+- **SN Oberschule:** VwV Klassenarbeiten Oberschulen gilt weiter (Sammel-VwV vom 9.12.2025); Mindestzahlen D/M 4 (Kl. 10: 3), E 3; mind. 2 Komplexe Leistungen je Schuljahr; Rückgabe ≤ 14 Tage (§ 24a Abs. 4 SOOSA, Fassung ab 1.8.2026). Marker gestrichen.
+- **SL:** Erlass vom 9.7.2024 amtlich bestätigt über § 14 GemSVO (Stand 16.6.2026); Höchstzahlen weiter nur aus dem Abdruck der Amtsblattseiten, Marker bleibt.
+- Offen: NI (Erlass „Schriftliche Arbeiten“ nicht in Kraft) und SL-Höchstzahlen. Belege: zweiter Nachtrag in `docs/pruefung-laenderprofile-2026-12.md`.
+
 ## 2.0.2 – 2026-12-15
 - **Gegenlesen am amtlichen Text** (Landesrechtsdatenbanken BE, BW, HE, MV, TH; amtliche PDF SH; MK-Unterlagen NI): 10 von 12 nur aus Abdrucken belegten Stellen bestätigt bzw. berichtigt, „[prüfen]“ gestrichen. Offen bleiben SL (Amtsblatt-Server nicht erreichbar) und NI (Neufassung des Erlasses nicht verkündet).
 - **BW:** GFS amtlich „gleichwertige Feststellung von Leistungen“; Pflicht nur am Gymnasium ab Kl. 7 (Aufbaugymnasium ab Kl. 8, berufliches Gymnasium), an WRS/RS/GMS Kl. 8/9 freiwillig; Präsentation und Reflexionsgespräch bei Leistungen außerhalb des Unterrichts (§ 9 Abs. 5 NVO, Stand 8.4.2026). `praesentation` entsprechend berichtigt. Dazu § 8 NVO: Klassenarbeiten max. 1 pro Tag und 3 pro Woche (Soll), Wiederholungsarbeiten i. d. R. bis 20 Minuten; die frühere Angabe „ohne Ankündigung“ steht nicht in der NVO und ist gestrichen.

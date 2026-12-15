@@ -8,7 +8,15 @@ description: Zeigt, was in der aktuellen Version der Schul-Befehle neu ist und o
 Zeige der Lehrkraft in einfacher Sprache, was neu ist. Nutze genau die Angaben unten, erfinde nichts dazu.
 Danach: Wenn unter „Zu tun“ etwas steht, biete an, es direkt zu erledigen.
 
-## Aktuelle Version: 2.0.2 (15.12.2026)
+## Aktuelle Version: 2.0.3 (15.12.2026)
+
+**Weitere Länderregeln amtlich bestätigt**
+- **Baden-Württemberg, Kursstufe:** GFS in drei selbst gewählten Fächern in den ersten drei Halbjahren, eine vierte ist freiwillig. Dazu die Mindestzahl der Klassenarbeiten in Leistungs- und Basisfächern.
+- **Bayern, Mittelschule:** Eine feste Zahl an Leistungsnachweisen je Fach gibt es nicht; die Lehrerkonferenz legt die Grundsätze vor Schuljahresbeginn fest. In den Jahrgangsstufen 5 bis 7 gibt es jedes Jahr eine Projektarbeit.
+- **Sachsen, Oberschule:** Die Mindestzahlen für Deutsch, Mathematik und Englisch gelten weiter. Klassenarbeiten sollen nach spätestens 14 Tagen zurückgegeben werden.
+- Offen sind jetzt nur noch Niedersachsen (neuer Erlass steht aus) und die Höchstzahlen im Saarland. Pultfuchs nennt sie weiter nur als Hinweis.
+
+## Version 2.0.2 (15.12.2026)
 
 **Länderregeln am amtlichen Text bestätigt**
 - Die noch offenen Angaben für Berlin, Baden-Württemberg, Hessen, Mecklenburg-Vorpommern, Schleswig-Holstein und Thüringen wurden direkt in den amtlichen Gesetzesdatenbanken der Länder nachgelesen und sind jetzt bestätigt.

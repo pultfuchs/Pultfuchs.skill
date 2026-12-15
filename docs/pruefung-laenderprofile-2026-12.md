@@ -497,3 +497,21 @@ Quelle: landesrecht.thueringen.de, ThürSchulO, Aktuelle Gesamtausgabe, "zuletzt
 
 ### SL
 Amtsblatt-Server (amtsblatt.saarland.de) lieferte nur Fehler, auch für bekannte Ausgaben. Nr. 3.4.1 und 3.1.x über den Abdruck der Amtsblattseiten (Teil I vom 25.7.2024, S. 506 ff.) geprüft: Zahlen stimmen mit dem Profil überein; zusätzlich: ein weiterer GLN außerhalb des Klassenverbands zulässig, Ankündigungsfrist per Schulkonferenzbeschluss abänderbar. Marker bleibt.
+
+
+## Zweiter Nachtrag 15.12.2026
+
+### SL – amtlich 15.12.2026
+recht.saarland.de: GemSVO vom 19.11.2024 (gültig ab 1.8.2025), zuletzt geändert durch Art. 6 VO vom 16.6.2026 (Amtsbl. I S. 465, 549); § 14 Abs. 1: Zeugnisnote "entsprechend dem Erlass zur Leistungsbewertung in den Schulen des Saarlandes vom 9. Juli 2024 (Amtsbl. I S. 506) in der jeweils geltenden Fassung". Erlass selbst nicht in der Datenbank; Höchstzahlen nur im Erlass (Nr. 3.4.1), amtlicher Text weiter nicht abrufbar.
+
+### BW Kursstufe – amtlich 15.12.2026
+landesrecht-bw.de: AGVO vom 19.10.2018, zuletzt geändert durch Art. 14 VO vom 4.2.2025 (GBl. 2025 Nr. 7)
+§ 7 Abs. 1: Leistungsfächer (außer Sport) mind. 2 Klassenarbeiten je Halbjahr in HJ 1–3, mind. 1 im 4. HJ. Abs. 2: Basisfächer (außer Sport) mind. 1 je Halbjahr.
+§ 7 Abs. 3: GFS (Hausarbeiten, Projekte, Referate, mündliche Prüfungen, Präsentationen) von jeder Schülerin/jedem Schüler in den ersten drei Halbjahren in drei zu wählenden Fächern; Fächerwahl spätestens 6 Wochen nach Unterrichtsbeginn im 1. HJ; Fachlehrkräfte koordinieren und verteilen auf die Halbjahre; Recht auf eine weitere GFS in einem weiteren Fach (Wahl spätestens mit Eintritt ins 4. HJ).
+
+### BY Mittelschule – amtlich 15.12.2026
+gesetze-bayern.de, MSO, Text gilt ab 15.12.2026: § 12 Abs. 1: Lehrerkonferenz trifft vor Unterrichtsbeginn grundsätzliche Festlegungen zur Erhebung von Leistungsnachweisen einschl. prüfungsfreier Lernphasen; bekannt geben. Abs. 2: angekündigte schriftliche LN mind. 1 Woche vorher; an einem Tag nur einer (muss), pro Woche sollen max. 2; Nachtermin 1 Woche, Ersatzprüfung 2 Wochen vorher. Abs. 4: Jgst. 5–7 je Schuljahr eine Projektarbeit in einem Fach (Klassenkonferenz wählt). Keine Zahl je Fach.
+
+### SN – amtlich 15.12.2026
+revosax: SOOSA Fassung gültig ab 1.8.2026, zuletzt geändert durch VO vom 15.6.2026 (SächsGVBl. S. 230). § 24a Abs. 1: Anzahl Klassenarbeiten und Komplexe Leistungen legt die Fachkonferenz am Schuljahresanfang auf Grundlage der Lehrpläne fest; Abs. 2: Kurzkontrollen bestimmt Fachlehrer; Abs. 3: i. d. R. max. 1/Unterrichtstag, max. 3/Woche, Ankündigung i. d. R. mind. 1 Woche; Abs. 4: Rückgabe soll 14 Tage nicht überschreiten.
+VwV Klassenarbeiten Oberschulen vom 9.6.2016, geändert 11.7.2018, zuletzt enthalten in VwV vom 9.12.2025 (SächsABl. SDr. S. S 255) -> gilt. IV.1: Mindestanzahl (Soll) D und M 4 (Kl. 10: 3), E 3 in Kl. 5–10; je Fach 1 KA/Jahr durch Komplexe Leistung ersetzbar; Ausnahmen Schulleiter. IV.2: i. d. R. 45 Min. V.1: mind. 2 Komplexe Leistungen je Schuljahr (Klassenkonferenz wählt Fächer).

@@ -1,6 +1,6 @@
 # Roadmap Pultfuchs
 
-Stand: 15. Dezember 2026 · aktuelle Version: 2.0.2 (25 Befehle, 16 Länderprofile)
+Stand: 15. Dezember 2026 · aktuelle Version: 2.0.3 (25 Befehle, 16 Länderprofile)
 
 Das ist ein Plan, kein Versprechen. Reihenfolge und Inhalt richten sich auch danach, was Lehrkräfte zurückmelden. Wünsche bitte als [Issue „Befehl-Wunsch“](https://github.com/pultfuchs/Pultfuchs.skill/issues/new/choose) einreichen.
 

@@ -13,10 +13,10 @@ Hauptschulabschluss / qualifizierender Hauptschulabschluss (ESA), Realschulabsch
 
 ## Leistungsnachweise
 - Rechtsgrundlage: Sächsisches Schulgesetz, Schulordnung Ober- und Abendoberschulen (SOOSA; § 24a: Anzahl der Klassenarbeiten legt die Fachkonferenz zu Schuljahresbeginn fest), **VwV Klassenarbeiten Oberschulen** (Klassenarbeiten und **Komplexe Leistungen**)
-- Mindestanzahl Klassenarbeiten an Oberschulen Kl. 5–10: Deutsch und Mathematik je 4 (Kl. 10: 3), Englisch 3 [prüfen: Verhältnis VwV zu § 24a SOOSA; Englisch]
+- Mindestanzahl Klassenarbeiten an Oberschulen Kl. 5–10 (Soll): Deutsch und Mathematik je 4 (Kl. 10: 3), Englisch 3; je Fach 1 Klassenarbeit pro Jahr durch eine Komplexe Leistung ersetzbar; die übrige Anzahl legt die Fachkonferenz fest (VwV Klassenarbeiten Oberschulen Nr. IV.1, gültig laut Sammel-VwV vom 9.12.2025; § 24a Abs. 1 SOOSA)
 - Gymnasium: max. 20 Klassenarbeiten je Schuljahr in Kl. 5–10 (Soll, § 27 Abs. 1 SOGYA)
-- Komplexe Leistungen: z. B. Projektpräsentationen, Jahres-/Facharbeiten, Dokumentationen
-- Klassenarbeiten: i. d. R. max. **1 pro Tag**, max. **3 pro Woche** (§ 24a Abs. 3 SOOSA; § 27 Abs. 5 SOGYA, dort inkl. Klausuren; § 28 Abs. 5 SOGES; Stand 1.8.2026); Ankündigung i. d. R. mind. 1 Woche vorher (§ 24a Abs. 3 SOOSA)
+- Komplexe Leistungen: an Oberschulen mind. 2 je Schuljahr, Fächer wählt die Klassenkonferenz (z. B. Projektpräsentationen, Jahres-/Facharbeiten, Dokumentationen, Experimente; VwV Nr. V.1)
+- Klassenarbeiten: i. d. R. max. **1 pro Tag**, max. **3 pro Woche** (§ 24a Abs. 3 SOOSA; § 27 Abs. 5 SOGYA, dort inkl. Klausuren; § 28 Abs. 5 SOGES; Stand 1.8.2026); Ankündigung i. d. R. mind. 1 Woche vorher (§ 24a Abs. 3 SOOSA); Rückgabe soll 14 Tage nicht überschreiten (§ 24a Abs. 4 SOOSA)
 - Kürzere schriftliche Überprüfungen: **Kurzkontrollen**; Anzahl bestimmt die Fachlehrkraft (§ 24a Abs. 2 SOOSA)
 
 ## Landeseigene KI-Werkzeuge
