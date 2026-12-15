@@ -11,7 +11,7 @@
 Damit die Vorbereitung am Schreibtisch schneller geht.</p>
 
 <p align="center">
-  <img alt="Version 2.0.0" src="https://img.shields.io/badge/version-2.0.0-2F4A3A">
+  <img alt="Version 2.0.1" src="https://img.shields.io/badge/version-2.0.1-2F4A3A">
   <img alt="Claude Code Plugin" src="https://img.shields.io/badge/Claude%20Code-Plugin-F2C14E">
   <img alt="Im Claude-Verzeichnis" src="https://img.shields.io/badge/Claude--Verzeichnis-gelistet-F2C14E">
   <img alt="16 Bundesländer" src="https://img.shields.io/badge/Bundesl%C3%A4nder-16-2F4A3A">
@@ -444,7 +444,7 @@ Fast alle Befehle startest du im Klassenordner. Wo es anders ist, steht es dabei
 
 | Befehl | Beispiel | Liest | Erzeugt |
 |---|---|---|---|
-| `/pultfuchs:klassenarbeit [Thema] [Min.]`<br>(Bayern: Schulaufgabe) | `/pultfuchs:klassenarbeit Lineare Funktionen 45` | Länderprofil, Profil, Stoffverteilung, Logbuch (letzte 10), Lehrplan, Beispiele, Notenschlüssel | `Klassenarbeiten/KAx-Thema/`: `KA.md`, `KA_B.md`, `Erwartungshorizont.md`, `Uebersicht.md` |
+| `/pultfuchs:klassenarbeit [Thema] [Min.]`<br>(Bayern GY/RS: Schulaufgabe) | `/pultfuchs:klassenarbeit Lineare Funktionen 45` | Länderprofil, Profil, Stoffverteilung, Logbuch (letzte 10), Lehrplan, Beispiele, Notenschlüssel | `Klassenarbeiten/KAx-Thema/`: `KA.md`, `KA_B.md`, `Erwartungshorizont.md`, `Uebersicht.md` |
 | `/pultfuchs:kurztest [Thema] [Min.]`<br>(BW: Wiederholungsarbeit, BY: Stegreifaufgabe/Kurzarbeit) | `/pultfuchs:kurztest Steigung 15` | Länderprofil, Logbuch (letzte 3–5) | `Klassenarbeiten/KT-Datum-Thema/`: `Test.md`, `Test_B.md`, `Loesung.md` |
 | `/pultfuchs:exit-ticket [Thema]` | `/pultfuchs:exit-ticket Steigung ablesen` | Logbuch oder Stunde | `…_ExitTicket.md`: 3 Fragen, Version A/B, Auswertungshilfe |
 | `/pultfuchs:lernlandkarte [Thema]` | `/pultfuchs:lernlandkarte KA2 Lineare Funktionen` | Stoffverteilung, Logbuch, KA-Übersicht | `Lernlandkarte.md` („Ich kann …“-Tabelle mit Übungsverweisen) |

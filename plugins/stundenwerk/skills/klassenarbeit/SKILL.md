@@ -1,6 +1,6 @@
 ---
 name: klassenarbeit
-description: "Erstellt eine Klassenarbeit (Bayern: Schulaufgabe, Oberstufe: Klausur) mit Erwartungshorizont, Notenschlüssel-Vorschlag und Version B für die aktuelle Klasse – nach den Vorgaben des jeweiligen Bundeslandes."
+description: "Erstellt eine Klassenarbeit (Bayern GY/RS: Schulaufgabe, Saarland: schriftliche Arbeit, Oberstufe: Klausur) mit Erwartungshorizont, Notenschlüssel-Vorschlag und Version B für die aktuelle Klasse – nach den Vorgaben des jeweiligen Bundeslandes."
 argument-hint: "[Thema] [Dauer in Minuten]"
 ---
 
@@ -9,7 +9,7 @@ argument-hint: "[Thema] [Dauer in Minuten]"
 Erstelle eine Klassenarbeit zum Thema: $ARGUMENTS
 
 Vorgehen:
-1. Länderprofil lesen (über den Skill `unterricht`): **Begriff** (z. B. Schulaufgabe in Bayern) und **Regeln** des Landes übernehmen (Ankündigung, Höchstzahl pro Tag/Woche, Anzahl je Fach). Mit „[prüfen]“ markierte Regeln nur als Hinweis nennen.
+1. Länderprofil lesen (über den Skill `unterricht`): **Begriff** (z. B. Schulaufgabe an Gymnasium und Realschule in Bayern; der Begriff kann je Schulart abweichen) und **Regeln** des Landes übernehmen (Ankündigung, Höchstzahl pro Tag/Woche/Monat, Anzahl je Fach). Mit „[prüfen]“ markierte Regeln nur als Hinweis nennen.
 2. Klassenprofil, Stoffverteilungsplan.md und die letzten 10 Einträge im Logbuch.md lesen.
 3. Passende Lehrplan-Auszüge in `../_Lehrplan/` und Beispiele in `../_Beispiele/` lesen.
 4. Prüfen: Wurde alles, was abgefragt wird, laut Logbuch auch unterrichtet? Wenn nicht: nachfragen.

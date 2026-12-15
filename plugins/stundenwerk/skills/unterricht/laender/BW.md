@@ -1,5 +1,7 @@
 # Baden-Württemberg (BW)
 
+Stand: 15.12.2026. Abschnitt „Leistungsnachweise“ am 15.12.2026 gegen Landesrecht geprüft, Fundstellen mit Fassung in Klammern. Lehrpläne, Schularten und KI-Werkzeuge ohne eigene Prüfung. Angaben mit „[prüfen]“ vor Verwendung am amtlichen Text abgleichen.
+
 ## Lehrpläne
 - **Bildungsplan 2016** (teils überarbeitete Fassungen), getrennt für Grundschule, Gymnasium und Gemeinsamen Bildungsplan der Sekundarstufe I. Herausgeber: Land Baden-Württemberg
 - Aufbau eines Fachplans: Leitgedanken → prozessbezogene Kompetenzen → Standards für inhaltsbezogene Kompetenzen (nummeriert, z. B. 3.1.2.1 (3))
@@ -18,7 +20,7 @@ Hauptschulabschluss (ESA), Realschulabschluss (MSA), Abitur.
 - Rechtsgrundlage: **Notenbildungsverordnung (NVO)**
 - **Klassenarbeiten** und **schriftliche Wiederholungsarbeiten** (kürzer, zum unmittelbar vorangegangenen Stoff, ohne Ankündigung)
 - Klassenarbeiten i. d. R. ankündigen; max. **1 pro Tag**, möglichst **≤ 3 pro Woche**
-- **GFS** (Gleichwertige Feststellung von Schülerleistungen): Präsentation/Referat mit Kolloquium, Anzahl und Gewichtung nach NVO und Schulvorgaben [prüfen]
+- **GFS** (gleichwertige Feststellung von Schülerleistungen, § 9 Abs. 5 NVO): 1 GFS pro Schuljahr in einem Fach nach Wahl – Gymnasium ab Kl. 7, Haupt-/Werkrealschule und Realschule Kl. 8 und 9; Kursstufe: 3 GFS in den ersten drei Halbjahren in drei zu wählenden Fächern (4. freiwillig). Formen z. B. Hausarbeit, Projekt, Referat, mündliche Prüfung. Ein Kolloquium steht nicht in der NVO (Schulpraxis); die Gewichtung gibt die Fachlehrkraft zu Unterrichtsbeginn bekannt [prüfen]
 - Grundschule Kl. 3/4: keine Klassenarbeiten direkt nach Ferien bzw. nach Sonn-/Feiertagen
 
 ## Landeseigene KI-Werkzeuge

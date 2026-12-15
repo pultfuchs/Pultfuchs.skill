@@ -1,11 +1,13 @@
 # Nordrhein-Westfalen (NW)
 
+Stand: 15.12.2026. Abschnitt „Leistungsnachweise“ am 15.12.2026 gegen Landesrecht geprüft, Fundstellen mit Fassung in Klammern. Lehrpläne, Schularten und KI-Werkzeuge ohne eigene Prüfung. Angaben mit „[prüfen]“ vor Verwendung am amtlichen Text abgleichen.
+
 ## Lehrpläne
 - **Kernlehrpläne** für Grundschule, Sek I, Sek II; veröffentlicht im **Lehrplannavigator** der QUA-LiS NRW (Qualitäts- und UnterstützungsAgentur – Landesinstitut für Schule)
 - Schulinterne Lehrpläne der Fachkonferenzen konkretisieren die Kernlehrpläne
 
 ## Schularten Sek I
-Hauptschule, Realschule, Sekundarschule, Gesamtschule, Gymnasium (G9), PRIMUS-Schulen [prüfen].
+Hauptschule, Realschule, Sekundarschule, Gesamtschule, Gymnasium (G9 seit 2019/20; G8 nur ausnahmsweise), PRIMUS-Schulen (Kl. 1–10; ehem. Schulversuch, seit 1.8.2025 nach § 132b Abs. 2 SchulG NRW als PRIMUS-Schulen fortführbar).
 
 ## Abschlüsse
 Erster Schulabschluss (ESA, früher Hauptschulabschluss), Erweiterter Erster Schulabschluss (früher Hauptschulabschluss nach Klasse 10), Mittlerer Schulabschluss (Fachoberschulreife), Abitur.
@@ -19,4 +21,4 @@ Erster Schulabschluss (ESA, früher Hauptschulabschluss), Erweiterter Erster Sch
 - Zentrale Prüfungen am Ende der Klasse 10 (ZP 10)
 
 ## Landeseigene KI-Werkzeuge
-telli für alle Lehrkräfte seit Schuljahr 2025/26 [Stand prüfen]
+AIS.chat (bis Mai 2026 „telli“) für alle Lehrkräfte seit Schuljahr 2025/26 [Stand prüfen]

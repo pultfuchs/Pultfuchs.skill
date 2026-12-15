@@ -2,6 +2,16 @@
 
 Neueste Version oben. Bei jeder Änderung an den Befehlen: Version in `plugins/stundenwerk/.claude-plugin/plugin.json` erhöhen, hier eintragen **und** den Abschnitt in `plugins/stundenwerk/skills/neuigkeiten/SKILL.md` aktualisieren.
 
+## 2.0.1 – 2026-12-15
+- **Länderprofile geprüft:** Alle 36 „[prüfen]“-Stellen am 14./15.12.2026 gegen Landesrecht abgeglichen: 11 bestätigt, 25 korrigiert oder ergänzt. Fundstellen mit Fassung stehen jetzt in den Zeilen.
+- **Wochenhöchstzahlen korrigiert:** BB, MV, SH und SL max. 2 pro Woche (vorher 3 bzw. offen); HH max. 2 pro Woche und 7 pro Monat, keine Tagesgrenze in der Sek I; TH max. 1 Klassenarbeit an zwei aufeinanderfolgenden Tagen.
+- **Neue Regelwerke eingearbeitet:** BY GSO/RSO/MSO ab 1.8.2026, MV LeistBewVO vom 8.6.2026, BB Sek I-V vom 6.8.2026, SH Erlass „Leistungsnachweise in der Sekundarstufe I“ 2025, SL Leistungsbewertungserlass 2024, NRW § 132b SchulG (PRIMUS).
+- **Begriffe für kürzere Überprüfungen** ergänzt: BE schriftliche Kurzkontrollen, BB und MV schriftliche Lernerfolgskontrollen, SN Kurzkontrollen, SL schriftliche Überprüfung; Bayern: Mittelschule kennt keine Schulaufgaben.
+- **Stand-Zeile** mit Datum oben in jedem Länderprofil; `unterricht` kennzeichnet Fristen und Höchstzahlen als „[aktuelle Fassung prüfen]“, wenn der Stand älter als ein Schuljahr ist.
+- **telli heißt AIS.chat** (seit 19.5.2026) in allen Profilen; Microsoft Copilot in BY gestrichen (kein amtlicher Beleg); ST um emuKI ergänzt.
+- 12 Stellen, deren Wortlaut nur aus Abdrucken stammt, behalten „[prüfen]“ bis zum Abgleich am amtlichen Text. Bericht mit allen Quellen: `docs/pruefung-laenderprofile-2026-12.md`.
+- `klassenarbeit`: Begriff „Schulaufgabe“ nur für Gymnasium und Realschule in Bayern; `praesentation`: Kolloquium nur, wenn Land oder Schule es vorsehen.
+
 ## 2.0.0 – 2026-12-14
 - **Neuer Name: Pultfuchs** (bisher Stundenwerk). Grund: Die Wortmarke „Stundenwerk“ wurde am 08.07.2026 von Dritten beim DPMA angemeldet (Klassen 9, 35, 42).
 - Plugin heißt `pultfuchs`, Befehle `/pultfuchs:…`. `marketplace.json` enthält `renames: { "stundenwerk": "pultfuchs" }`, damit bestehende Installationen automatisch umziehen.

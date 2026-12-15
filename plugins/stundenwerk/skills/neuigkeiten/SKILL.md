@@ -8,7 +8,19 @@ description: Zeigt, was in der aktuellen Version der Schul-Befehle neu ist und o
 Zeige der Lehrkraft in einfacher Sprache, was neu ist. Nutze genau die Angaben unten, erfinde nichts dazu.
 Danach: Wenn unter „Zu tun“ etwas steht, biete an, es direkt zu erledigen.
 
-## Aktuelle Version: 2.0.0 (14.12.2026)
+## Aktuelle Version: 2.0.1 (15.12.2026)
+
+**Länderregeln geprüft und korrigiert**
+- Die Angaben zu Klassenarbeiten und anderen Leistungsnachweisen wurden für alle 16 Bundesländer mit den Schulgesetzen, Verordnungen und Erlassen der Länder abgeglichen.
+- Wichtigste Korrekturen: In Brandenburg, Mecklenburg-Vorpommern, Schleswig-Holstein und im Saarland sind höchstens **2** Klassenarbeiten bzw. große Leistungsnachweise pro Woche erlaubt, nicht 3. Hamburg begrenzt auf 2 pro Woche und 7 pro Monat. In Thüringen gilt: höchstens eine Klassenarbeit an zwei aufeinanderfolgenden Tagen. Bayern: neue Regeln der Schulordnungen seit 1.8.2026.
+- Jedes Länderprofil zeigt jetzt oben, auf welchem Stand es ist. Regeln nennen ihre Fundstelle.
+- Der Schul-Chatbot der Länder heißt seit Mai 2026 **AIS.chat** (vorher „telli“).
+- Einige Angaben sind weiter mit „[prüfen]“ markiert. Pultfuchs gibt sie nur als Hinweis aus, bis sie am amtlichen Text bestätigt sind.
+
+**Zu tun (2.0.1)**
+- Hast du in `_Schule/Landesvorgaben.md` eigene Höchstzahlen eingetragen, vergleiche sie mit dem neuen Stand. Deine Datei hat weiter Vorrang.
+
+## Version 2.0.0 (14.12.2026)
 
 **Neuer Name: Pultfuchs**
 - Die Befehle hießen bisher „Stundenwerk“ und heißen jetzt **Pultfuchs**. Der alte Name ist bereits für jemand anderen als Marke angemeldet.
